@@ -13675,6 +13675,7 @@
 {"name":"wechat-service","id":"MAL-2022-7113","aliases":["GHSA-868v-wvx6-25q4"],"published":"2022-06-20T20:12:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wechat-user","id":"MAL-2022-7114","aliases":["GHSA-p2x5-3ffp-crwv"],"published":"2022-06-20T20:12:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wechat-web-login","id":"MAL-2022-7115","aliases":["GHSA-659x-fc2q-35x2"],"published":"2022-06-20T20:12:38Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"wechaty-puppet-bridge","id":"MAL-2026-20747","aliases":["GHSA-wj8q-4753-qc4p"],"versions":["0.17.12","0.17.14","0.17.15","0.17.17"],"published":"2026-11-29T13:54:18Z","modified":"2026-11-29T17:15:11Z"}
 {"name":"wedeli","id":"MAL-2025-39064","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wee-black-tortoise","id":"MAL-2025-71529","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wee-blush-bear","id":"MAL-2025-71530","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
