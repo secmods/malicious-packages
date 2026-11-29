@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-11-29T23:26:08Z","name":"alogrithms","id":"MAL-2026-20748","versions":["1.0.0"],"published":"2026-11-29T16:53:45Z"}
 {"op":"upsert","modified":"2026-11-28T02:19:04Z","name":"audiorig","id":"MAL-2026-20724","versions":["0.2.1","0.2.2"],"published":"2026-11-27T19:39:02Z"}
 {"op":"upsert","modified":"2026-11-28T02:19:04Z","name":"minecho","id":"MAL-2026-20725","versions":["0.2.1","0.2.2","0.3.0"],"published":"2026-11-27T19:35:47Z"}
 {"op":"upsert","modified":"2026-11-28T02:19:04Z","name":"qwen-tts-cpu","id":"MAL-2026-20726","versions":["0.3.0"],"published":"2026-11-27T19:39:00Z"}
