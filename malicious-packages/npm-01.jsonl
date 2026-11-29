@@ -1,3 +1,5 @@
+{"name":"twilio-voice-notification-app","id":"MAL-2022-6695","aliases":["GHSA-q8jv-wj5h-683q"],"published":"2022-06-20T20:13:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"twilio-voice-react-native-reference-server","id":"MAL-2024-12124","versions":["1.1.0"],"published":"2024-12-25T09:38:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-webchat-widget","id":"MAL-2025-5587","aliases":["GHSA-f84c-f5p6-h6w6"],"published":"2025-07-02T08:50:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio.github.io","id":"MAL-2025-1052","aliases":["GHSA-4prq-93xp-p5xw","SNYK-JS-TWILIOGITHUBIO-8689838"],"published":"2025-02-03T17:25:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twiliobox","id":"MAL-2026-10593","versions":["1.0.0"],"published":"2026-07-14T13:59:56Z","modified":"2026-10-02T05:38:49Z"}
