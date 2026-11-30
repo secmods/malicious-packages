@@ -1595,6 +1595,7 @@
 {"name":"d1n0-exploit-aaaa","id":"MAL-2025-191710","versions":["0.0.1"],"published":"2025-11-14T17:23:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"d1n0exploitaaaa","id":"MAL-2025-191711","versions":["0.0.1","0.0.2"],"published":"2025-11-14T17:22:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"d1snakegame","id":"MAL-2025-191712","versions":["0.1.0","0.1.1","0.1.2","0.1.3"],"published":"2025-10-03T16:11:50Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"d42-core-app-saas","id":"MAL-2026-20775","versions":["99.0.0","9999.0.0"],"published":"2026-11-30T13:57:58Z","modified":"2026-11-30T16:20:17Z"}
 {"name":"d4rktg","id":"MAL-2026-3688","versions":["1.2.7"],"published":"2026-05-13T05:33:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"d5e54nc32y1337","id":"MAL-2025-1968","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"d5e54ncy1337","id":"MAL-2025-1969","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
@@ -9774,6 +9775,7 @@
 {"name":"spammingsynonyms","id":"MAL-2023-1411","versions":["3.0.1"],"published":"2023-05-10T12:53:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"spamsynonym","id":"MAL-2023-1412","versions":["1.0.0","1.1.1"],"published":"2023-05-10T11:43:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"spanner-client","id":"MAL-2026-2304","versions":["9.9.9"],"published":"2026-03-30T16:07:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"spaproject","id":"MAL-2026-20774","versions":["0.3.4"],"published":"2026-11-30T11:13:06Z","modified":"2026-11-30T16:20:17Z"}
 {"name":"spark-audit-notify","id":"MAL-2026-1019","versions":["1.30","1.31","1.32"],"published":"2026-02-24T16:18:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"spark-ml-utilities","id":"MAL-2026-1224","versions":["1.0.0","1.0.1"],"published":"2026-03-03T18:13:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sparkk","id":"MAL-2024-6029","versions":["3.0.1"],"published":"2024-06-25T13:42:44Z","modified":"2026-10-02T05:38:49Z"}

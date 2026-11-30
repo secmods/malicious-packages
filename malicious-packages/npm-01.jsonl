@@ -1,3 +1,4 @@
+{"name":"twilio-serverless","id":"MAL-2026-10937","published":"2026-07-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-ts","id":"MAL-2025-49058","aliases":["GHSA-685x-r452-844v"],"published":"2025-10-29T22:49:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-video-app-react","id":"MAL-2022-6693","aliases":["GHSA-6fpq-f494-hg4f"],"published":"2022-06-20T20:13:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-video-diagnostics-react-app","id":"MAL-2022-6694","aliases":["GHSA-rq5r-2wm8-8jjw"],"published":"2022-06-20T20:13:05Z","modified":"2026-10-02T05:38:49Z"}
