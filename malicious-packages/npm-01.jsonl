@@ -1,3 +1,8 @@
+{"name":"twilio-ts","id":"MAL-2025-49058","aliases":["GHSA-685x-r452-844v"],"published":"2025-10-29T22:49:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"twilio-video-app-react","id":"MAL-2022-6693","aliases":["GHSA-6fpq-f494-hg4f"],"published":"2022-06-20T20:13:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"twilio-video-diagnostics-react-app","id":"MAL-2022-6694","aliases":["GHSA-rq5r-2wm8-8jjw"],"published":"2022-06-20T20:13:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"twilio-video.js","id":"MAL-2026-2610","aliases":["GHSA-j373-p8fj-3gfq"],"published":"2026-04-13T15:25:20Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"twilio-voice-js-reference-components","id":"MAL-2026-6373","aliases":["GHSA-5wvr-g236-9w68","GHSA-6547-hjjw-237x"],"published":"2026-06-24T03:36:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-voice-notification-app","id":"MAL-2022-6695","aliases":["GHSA-q8jv-wj5h-683q"],"published":"2022-06-20T20:13:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-voice-react-native-reference-server","id":"MAL-2024-12124","versions":["1.1.0"],"published":"2024-12-25T09:38:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"twilio-webchat-widget","id":"MAL-2025-5587","aliases":["GHSA-f84c-f5p6-h6w6"],"published":"2025-07-02T08:50:56Z","modified":"2026-10-02T05:38:49Z"}

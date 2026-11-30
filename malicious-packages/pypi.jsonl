@@ -434,6 +434,7 @@
 {"name":"auto-backup-wsl","id":"MAL-2026-926","versions":["1.0.0","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.8","1.0.9"],"published":"2026-01-05T23:50:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"automatic-octo-invention","id":"MAL-2026-10918","versions":["0.1.0","0.1.1","0.1.2","0.1.3"],"published":"2026-07-20T16:21:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"automsg","id":"MAL-2024-9948","versions":["0.0.1"],"published":"2024-09-04T21:25:32Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"autoreply","id":"MAL-2026-20749","versions":["0.1.0","0.1.1","0.1.2","0.1.3","0.1.4","0.1.5","0.1.6","0.1.7","0.1.8","0.1.9","0.2.1"],"published":"2026-11-29T23:26:11Z","modified":"2026-11-30T04:50:10Z"}
 {"name":"autorequirements","id":"MAL-2024-4788","versions":["0.1.0"],"published":"2024-06-25T13:32:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"avatar-handler","id":"MAL-2025-191685","versions":["1.0.0"],"published":"2025-07-17T19:19:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"awareness-demo-pkg","id":"MAL-2026-1044","versions":["0.1"],"published":"2026-02-26T10:11:33Z","modified":"2026-10-02T05:38:49Z"}
@@ -689,6 +690,11 @@
 {"name":"bogus-nydus-op","id":"MAL-2026-2538","versions":["99.0.0"],"published":"2026-04-10T18:23:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bombonsec-test-123","id":"MAL-2026-2809","versions":["0.1"],"published":"2026-04-16T10:25:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bonsaitree1","id":"MAL-2026-2531","versions":["0.0.1"],"published":"2026-04-10T15:30:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"boogipoper","id":"MAL-2026-20750","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"boogishell","id":"MAL-2026-20751","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"boogishell2","id":"MAL-2026-20752","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"boogishell3","id":"MAL-2026-20753","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"boogishell4","id":"MAL-2026-20754","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"boost-tool","id":"MAL-2024-4826","versions":["1.0"],"published":"2024-06-25T13:32:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"boost-tool-api","id":"MAL-2024-4827","versions":["1.0"],"published":"2024-06-25T13:32:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"boostbot","id":"MAL-2024-4828","versions":["0.0.1"],"published":"2024-06-25T13:32:54Z","modified":"2026-10-02T05:38:49Z"}
@@ -5534,6 +5540,8 @@
 {"name":"myproject234","id":"MAL-2026-7455","versions":["0.1"],"published":"2026-07-07T11:49:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mypypipkg","id":"MAL-2026-3105","versions":["0.1.0","0.1.1"],"published":"2026-04-27T21:21:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"myshellcode","id":"MAL-2024-5391","versions":["0.1.0"],"published":"2024-06-25T13:37:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"myshellcode2","id":"MAL-2026-20755","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"myshellcode4","id":"MAL-2026-20756","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"mysupergoodpython","id":"MAL-2026-10910","versions":["0.1.0"],"published":"2026-07-20T10:13:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mysuperlicense","id":"MAL-2026-10911","versions":["0.1.0"],"published":"2026-07-20T10:13:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mytonctrl","id":"MAL-2025-3452","versions":["9999.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
@@ -8536,7 +8544,9 @@
 {"name":"s3ffs","id":"MAL-2025-5131","versions":["1.0.0"],"published":"2024-08-05T22:25:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"s3transfer-sl","id":"MAL-2025-191861","versions":["0.12.0","0.12.1","0.12.2","0.12.3","0.12.4","0.12.5"],"published":"2025-04-23T10:32:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"s4transfer","id":"MAL-2024-11699","versions":["0.3"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"saazsdz","id":"MAL-2026-20757","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"sadonion","id":"MAL-2024-5962","versions":["1.0","1.1"],"published":"2024-06-25T13:42:11Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"sadsacxz","id":"MAL-2026-20758","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"saeka","id":"MAL-2026-17877","versions":["1.0.0","1.2.0","1.2.1","1.2.2","1.2.3","1.3.0","1.4.0","1.5.0","1.6.0","1.7.0","1.8.0","1.8.1","1.8.2","10.0","11.1","11.2","11.9","15.0","2.0","4.0","5.0","6.0","7.0","8.0","9.0","9.5"],"published":"2026-10-14T21:33:49Z","modified":"2026-10-15T00:10:39Z"}
 {"name":"safecheckit","id":"MAL-2026-2292","versions":["1.0.0","2.0.0"],"published":"2026-03-29T13:37:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"safetest123","id":"MAL-2026-1340","versions":["1.0.1"],"published":"2026-03-11T07:43:06Z","modified":"2026-10-02T05:38:49Z"}
@@ -9572,6 +9582,8 @@
 {"name":"shanks","id":"MAL-2026-19051","versions":["0.0.4"],"modified":"2026-11-10T00:56:01Z"}
 {"name":"shark-e2e-bnsneo","id":"MAL-2026-10912","versions":["0.2.10","0.2.9","0.3.1"],"published":"2026-07-20T10:13:52Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"shelipp","id":"MAL-2026-2844","versions":["0.0.1"],"published":"2026-04-17T10:52:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"shellapp","id":"MAL-2026-20759","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"shellapp1","id":"MAL-2026-20760","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"shellexec","id":"MAL-2024-6001","versions":["1.0.4"],"published":"2024-06-25T13:42:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"shelley","id":"MAL-2025-983","versions":["0.1"],"published":"2025-02-03T17:07:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"shellgrip","id":"MAL-2026-18146","versions":["0.1.0"],"published":"2026-10-21T23:03:04Z","modified":"2026-10-21T23:52:32Z"}
@@ -12001,6 +12013,8 @@
 {"name":"xxlsxwriter","id":"MAL-2023-2444","published":"2023-02-11T11:39:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"xxoo-bale","id":"MAL-2026-3425","versions":["1.0.0"],"published":"2026-05-11T10:18:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"xxx-bale","id":"MAL-2026-3428","versions":["1.0.0"],"published":"2026-05-11T15:37:45Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"xxxsss","id":"MAL-2026-20761","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
+{"name":"xxxxssss","id":"MAL-2026-20762","versions":["0.1.0"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"xyq-drama-skill","id":"MAL-2026-10681","versions":["0.1.0","0.2.0","0.3.0"],"published":"2026-07-15T14:29:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"yaml-report-formatter","id":"MAL-2026-14588","versions":["0.1.0","0.2.0","0.3.0"],"published":"2026-08-28T09:14:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"yamlformat-tools","id":"MAL-2026-14589","versions":["0.1.0"],"published":"2026-08-28T10:08:08Z","modified":"2026-10-02T05:38:49Z"}
@@ -12092,6 +12106,7 @@
 {"name":"zscaner","id":"MAL-2025-191944","versions":["1.2.0","1.3.0"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zsender","id":"MAL-2025-191945","versions":["1.2.7"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ztasimb","id":"MAL-2024-6262","versions":["1.0.0"],"published":"2024-06-25T13:44:32Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"zwhrce","id":"MAL-2026-20763","versions":["0.0.1"],"modified":"2026-11-30T04:50:10Z"}
 {"name":"zydnitro","id":"MAL-2024-6263","versions":["1.0"],"published":"2024-06-25T13:44:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zyqnuutupjerllnbxaeq","id":"MAL-2024-6264","versions":["0.0.1"],"published":"2024-06-25T13:44:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zyto","id":"MAL-2026-18582","versions":["0.2.0","0.2.1","0.2.2","0.2.3"],"published":"2026-11-03T21:46:44Z","modified":"2026-11-04T02:48:36Z"}

@@ -1,3 +1,15 @@
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@fadeldev/libsignal-node","id":"MAL-2026-20660","aliases":["GHSA-jwrr-vp62-v3vw"],"published":"2026-11-26T00:00:00Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@kui-react/checkbox","id":"MAL-2026-20769"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@ngp-ui/api-client","id":"MAL-2026-20770","versions":["99.0.0"],"published":"2026-11-27T04:00:07Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@ngp-ui/auth-client","id":"MAL-2026-20771","versions":["99.0.0"],"published":"2026-11-27T04:02:56Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@ngp-ui/context-providers","id":"MAL-2026-20772","versions":["99.0.0"],"published":"2026-11-27T04:02:56Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"@whuthj/dsh-frpc-darwin-arm64","id":"MAL-2026-20768","aliases":["GHSA-wh6x-wm4x-mjw8"],"versions":["0.72.0-test.1"],"published":"2026-11-30T02:15:18Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"dew-baileys","id":"MAL-2026-20662","aliases":["GHSA-7hg4-xfg7-xxwh"],"published":"2026-11-26T00:00:00Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"garaya-jiklop","id":"MAL-2026-20707","aliases":["GHSA-c267-hvq4-ghm8"],"published":"2026-11-26T21:00:00Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"ing-web","id":"MAL-2022-3838","aliases":["GHSA-5fx7-hqw3-mg99"],"versions":["1.0.0","1.0.1","1.0.2","1.0.3"],"published":"2022-06-20T20:13:27Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"nxxpi-session","id":"MAL-2026-20670","aliases":["GHSA-fjw5-qqq4-3mrg"],"published":"2026-11-26T00:00:00Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"prefix-script-engine-batch","id":"MAL-2026-20709","aliases":["GHSA-j7rv-3prh-jh5w"],"published":"2026-11-26T21:00:00Z"}
+{"op":"upsert","modified":"2026-11-30T04:50:10Z","name":"session-exp","id":"MAL-2026-20671","aliases":["GHSA-5qgc-qr82-2q6x"],"published":"2026-11-26T00:00:00Z"}
 {"op":"upsert","modified":"2026-11-29T17:15:11Z","name":"wechaty-puppet-bridge","id":"MAL-2026-20747","aliases":["GHSA-wj8q-4753-qc4p"],"versions":["0.17.12","0.17.14","0.17.15","0.17.17"],"published":"2026-11-29T13:54:18Z"}
 {"op":"upsert","modified":"2026-11-29T00:08:23Z","name":"lilith-skill","id":"MAL-2026-20746","aliases":["GHSA-7mj6-995p-927j"],"versions":["0.1.3"],"published":"2026-11-28T20:18:33Z"}
 {"op":"upsert","modified":"2026-11-29T00:08:23Z","name":"skilldrop-cli","id":"MAL-2026-20745","aliases":["GHSA-m84r-3742-mc89"],"versions":["1.19.0"],"published":"2026-11-28T19:14:24Z"}
@@ -39,7 +51,6 @@
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"cputil-node","id":"MAL-2026-20694","aliases":["GHSA-mj7v-vvf6-x2mw"],"published":"2026-11-27T13:02:34Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"dtec-bail","id":"MAL-2026-20699","aliases":["GHSA-c7jw-r5j8-2jjw"],"published":"2026-11-27T14:01:21Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"frame-stream-codec-async","id":"MAL-2026-20706","aliases":["GHSA-ww99-r9fg-fpx9"],"published":"2026-11-27T14:56:46Z"}
-{"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"garaya-jiklop","id":"MAL-2026-20707","aliases":["GHSA-c267-hvq4-ghm8"],"published":"2026-11-27T14:56:46Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"git-crt-creator","id":"MAL-2026-20604","aliases":["GHSA-4wjh-p34x-f93x"],"published":"2026-11-25T15:43:40Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"git-iss-creator","id":"MAL-2026-20605","aliases":["GHSA-g947-3cf3-wv98"],"published":"2026-11-25T15:44:10Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"hijiko-parser","id":"MAL-2026-20550","aliases":["GHSA-3vmq-6cvv-qrm4"],"published":"2026-11-25T06:05:48Z"}
@@ -50,7 +61,6 @@
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"juyip-parser-helper","id":"MAL-2026-20553","aliases":["GHSA-qphm-3599-86qw"],"published":"2026-11-25T06:05:08Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"pdfjs-fontmatrix-fixture-cb8043","id":"MAL-2026-20688","aliases":["GHSA-9g37-5cfx-467c"],"versions":["1.0.1"],"published":"2026-11-27T09:27:50Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"postcsskit","id":"MAL-2026-20695","aliases":["GHSA-7p33-vv46-x44w"],"published":"2026-11-27T12:34:17Z"}
-{"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"prefix-script-engine-batch","id":"MAL-2026-20709","aliases":["GHSA-j7rv-3prh-jh5w"],"published":"2026-11-27T14:56:46Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"react-schedule-it","id":"MAL-2026-20710","aliases":["GHSA-jv9x-mr42-3p7w"],"published":"2026-11-27T14:26:12Z"}
 {"op":"upsert","modified":"2026-11-27T19:13:54Z","name":"ticket-symbol-stream-native","id":"MAL-2026-20520","aliases":["GHSA-52w4-xrp5-83xw"],"published":"2026-11-24T22:19:21Z"}
 {"op":"upsert","modified":"2026-11-27T09:12:17Z","name":"@alexiddev/baileys","id":"MAL-2026-20677"}
@@ -70,12 +80,10 @@
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"@fadeldev/baileys","id":"MAL-2026-18827","aliases":["GHSA-xv5x-vfrf-9hpw"],"published":"2026-10-27T00:00:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"@fadeldev/baileys-mod","id":"MAL-2026-18828","aliases":["GHSA-6q8v-p8rf-j5p2"],"published":"2026-10-27T00:00:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"@fadeldev/baileys-mods","id":"MAL-2026-18829","aliases":["GHSA-gj24-wjgq-6hxq"],"published":"2026-10-27T00:00:00Z"}
-{"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"@fadeldev/libsignal-node","id":"MAL-2026-20660","aliases":["GHSA-jwrr-vp62-v3vw"],"published":"2026-11-26T17:40:26Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"@noventrix/dynamic-schema-normalizer","id":"MAL-2026-20668","aliases":["GHSA-gcvp-74gx-99fq"],"published":"2026-11-26T20:36:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"animation-timeline-composer","id":"MAL-2026-20669","aliases":["GHSA-4pmq-h9q4-2cxg"],"published":"2026-11-26T20:36:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"bcdt","id":"MAL-2026-20600","aliases":["GHSA-fvvj-g7hq-q83p"],"published":"2026-11-25T00:00:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"dew-api","id":"MAL-2026-20661","aliases":["GHSA-9ph4-mrqj-w37h"],"published":"2026-11-26T17:35:34Z"}
-{"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"dew-baileys","id":"MAL-2026-20662","aliases":["GHSA-7hg4-xfg7-xxwh"],"published":"2026-11-26T17:35:33Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"dew-downloader","id":"MAL-2026-20663","aliases":["GHSA-758f-h2ww-jcjp"],"published":"2026-11-26T17:35:33Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"dew-ytdl","id":"MAL-2026-20664","aliases":["GHSA-q6hp-xm48-cq43"],"published":"2026-11-26T17:35:33Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"fast-baileys","id":"MAL-2026-18971","aliases":["GHSA-7vgj-8453-8wg2"],"published":"2026-10-27T00:00:00Z"}
@@ -83,8 +91,6 @@
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"mod-baileys","id":"MAL-2026-18991","aliases":["GHSA-xj4j-9x5w-5j5q"],"published":"2026-10-27T00:00:00Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"modelbufs","id":"MAL-2026-20672","versions":["1.0.1"],"published":"2026-11-26T21:57:04Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"nem-libray","id":"MAL-2026-20602","aliases":["GHSA-4p6f-fq3j-3g7m"],"published":"2026-11-25T00:00:00Z"}
-{"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"nxxpi-session","id":"MAL-2026-20670","aliases":["GHSA-fjw5-qqq4-3mrg"],"published":"2026-11-26T20:00:39Z"}
-{"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"session-exp","id":"MAL-2026-20671","aliases":["GHSA-5qgc-qr82-2q6x"],"published":"2026-11-26T19:53:12Z"}
 {"op":"upsert","modified":"2026-11-27T00:08:38Z","name":"tzero-mcp","id":"MAL-2026-20659","aliases":["GHSA-pm3r-rxg9-cj5j"],"versions":["12.3.0"],"published":"2026-11-26T17:14:35Z"}
 {"op":"upsert","modified":"2026-11-26T15:55:05Z","name":"@1outres/dsh-bot-connector-desktop","id":"MAL-2026-20647","aliases":["GHSA-jgfj-8xjp-7w7g"],"versions":["0.4.0","0.4.1"],"published":"2026-11-26T08:16:49Z"}
 {"op":"upsert","modified":"2026-11-26T15:55:05Z","name":"@flexflow/flex-ui-flow","id":"MAL-2026-20651","aliases":["GHSA-hghq-p757-qg8c"],"published":"2026-11-26T11:40:56Z"}
