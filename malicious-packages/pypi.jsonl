@@ -3215,6 +3215,7 @@
 {"name":"friendly-greeting-tools","id":"MAL-2026-17416","versions":["0.1.0","0.1.1","0.2","0.3","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5","0.3.6","0.3.7"],"published":"2026-09-30T14:38:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"friendly-tools","id":"MAL-2026-17419","versions":["0.1","0.2"],"published":"2026-10-01T12:04:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"friendlyproxies","id":"MAL-2024-5165","versions":["1.0"],"published":"2024-06-25T13:35:37Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"frint","id":"MAL-2026-20896","modified":"2026-12-02T05:07:27Z"}
 {"name":"fromthehotel-poems","id":"MAL-2026-17897","versions":["0.1.0"],"published":"2026-10-16T05:58:04Z","modified":"2026-10-16T10:15:56Z"}
 {"name":"fromwherebitch","id":"MAL-2025-191735","versions":["0.1.3"],"published":"2025-09-03T15:12:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"frqetrade","id":"MAL-2023-1850","published":"2023-02-09T18:42:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -8404,6 +8405,7 @@
 {"name":"reuests-toolbelt","id":"MAL-2023-2184","published":"2023-02-11T11:57:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"reultra","id":"MAL-2023-5930","published":"2023-02-24T16:54:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"reuqests-toolbelt","id":"MAL-2023-2185","published":"2023-02-11T11:57:09Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"reuquests","id":"MAL-2026-20955","versions":["2.28.2"],"published":"2026-12-01T00:00:00Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"reverse-shell","id":"MAL-2024-10155","aliases":["SNYK-PYTHON-REVERSESHELL-5295989"],"versions":["0.1","0.2","0.3","0.5","0.7","0.8","0.9","1.0","1.1","1.2","1.3","1.4","1.5"],"published":"2024-10-16T14:50:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"reverse4343","id":"MAL-2024-11693","versions":["1.0.0"],"published":"2024-11-14T17:07:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"reverse434343","id":"MAL-2024-11694","versions":["1.0.0"],"published":"2024-11-14T17:07:03Z","modified":"2026-10-02T05:38:49Z"}
@@ -9588,6 +9590,7 @@
 {"name":"shellexec","id":"MAL-2024-6001","versions":["1.0.4"],"published":"2024-06-25T13:42:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"shelley","id":"MAL-2025-983","versions":["0.1"],"published":"2025-02-03T17:07:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"shellgrip","id":"MAL-2026-18146","versions":["0.1.0"],"published":"2026-10-21T23:03:04Z","modified":"2026-10-21T23:52:32Z"}
+{"name":"shenghuo2-getshell","id":"MAL-2026-20944","versions":["0.0.1"],"modified":"2026-12-02T05:07:27Z"}
 {"name":"sher-net","id":"MAL-2026-2839","versions":["0.0.1"],"published":"2026-04-17T10:45:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sher-server-tool","id":"MAL-2026-2840","versions":["0.0.1"],"published":"2026-04-17T10:48:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sherm","id":"MAL-2024-6002","versions":["0.0.1","1.0"],"published":"2024-06-25T13:42:31Z","modified":"2026-10-02T05:38:49Z"}
@@ -9661,10 +9664,11 @@
 {"name":"ska-low-cbf-fpga","id":"MAL-2025-2997","versions":["0.0.0.1"],"published":"2025-03-28T13:06:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sketchfab-spinner","id":"MAL-2025-192380","versions":["99.9.10","99.9.11","99.9.9"],"published":"2025-12-09T03:35:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"skills-analyzer","id":"MAL-2026-18427","versions":["0.1.0","0.1.1","0.1.2"],"published":"2026-10-31T12:55:07Z","modified":"2026-10-31T13:57:51Z"}
-{"name":"skillspector","id":"MAL-2026-6561","versions":["0.0.1","0.0.2","0.0.3","0.0.4","2.13.7","2.3.10","2.3.7","2.3.8","2.3.9"],"published":"2026-06-28T21:50:42Z","modified":"2026-11-24T21:38:34Z"}
+{"name":"skillspector","id":"MAL-2026-6561","versions":["0.0.1","0.0.2","0.0.3","0.0.4","2.3.10","2.3.7","2.3.8","2.3.9"],"published":"2026-06-28T21:50:42Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"sklearns","id":"MAL-2024-11708","versions":["0.3"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sklern","id":"MAL-2026-4768","versions":["0.0.10","0.0.11","0.0.6","0.0.7","0.0.8","0.0.9"],"published":"2026-05-22T07:56:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"skydeo","id":"MAL-2026-815","versions":["1.0.0"],"published":"2026-02-09T09:12:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"skytext","id":"MAL-2026-20897","modified":"2026-12-02T05:07:27Z"}
 {"name":"sl-pgp","id":"MAL-2026-5823","versions":["2.2160.0"],"published":"2026-06-15T17:37:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"slana","id":"MAL-2023-2270","published":"2023-02-09T19:03:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"slatejob","id":"MAL-2026-18237","versions":["0.1.0"],"published":"2026-10-23T16:05:03Z","modified":"2026-10-23T19:36:10Z"}
@@ -9672,6 +9676,7 @@
 {"name":"slide-tc","id":"MAL-2025-2998","versions":["0.0.0.1"],"published":"2025-03-28T13:06:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"slintscreen","id":"MAL-2024-6016","versions":["0.1.0"],"published":"2024-06-25T13:42:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sloana","id":"MAL-2023-2272","published":"2023-02-09T19:00:01Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"slogsec","id":"MAL-2026-20898","modified":"2026-12-02T05:07:27Z"}
 {"name":"smart-scheduler","id":"MAL-2025-191661","versions":["0.1.0","0.1.1","0.1.2","0.1.3","0.1.4"],"published":"2025-10-22T17:09:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"smartsheet","id":"MAL-2025-41761","versions":["3.1.0"],"published":"2025-08-28T07:11:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"smiplejson","id":"MAL-2023-2273","published":"2023-02-11T11:48:08Z","modified":"2026-10-02T05:38:49Z"}
