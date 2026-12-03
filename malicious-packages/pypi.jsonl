@@ -835,6 +835,7 @@
 {"name":"calccc","id":"MAL-2024-12226","versions":["1.0.0"],"published":"2024-11-30T09:03:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"calcnotepad","id":"MAL-2024-12227","versions":["1.0.0"],"published":"2024-11-30T09:03:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"calctestchristmas","id":"MAL-2024-12228","versions":["1.0.0"],"published":"2024-11-30T09:03:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"calculates","id":"MAL-2026-21000","versions":["1.0.1","1.0.2"],"published":"2026-12-02T23:46:17Z","modified":"2026-12-03T05:47:12Z"}
 {"name":"calculatingtime","id":"MAL-2024-4843","versions":["0.1.0"],"published":"2024-06-25T13:33:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"calculator-c08d6d50f5964131","id":"MAL-2024-12229","versions":["1000.0.2"],"published":"2024-08-30T21:14:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"calendar-extender","id":"MAL-2024-9958","versions":["0.1","0.2"],"published":"2024-10-16T14:37:20Z","modified":"2026-10-02T05:38:49Z"}
@@ -7605,6 +7606,7 @@
 {"name":"pylint-redis","id":"MAL-2025-958","versions":["0.1.1"],"published":"2025-02-03T17:07:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pylint-sys","id":"MAL-2023-1395","versions":["8.15.6"],"published":"2023-05-20T14:00:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pylioner","id":"MAL-2023-8581","published":"2023-09-18T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pylithium","id":"MAL-2026-21001","versions":["0.0.1","0.0.2","0.1.0","1.0.1"],"published":"2026-12-02T23:34:30Z","modified":"2026-12-03T05:47:12Z"}
 {"name":"pylogfmt","id":"MAL-2026-4231","versions":["0.1.0"],"published":"2026-05-22T00:50:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pylogft","id":"MAL-2026-4253","versions":["0.1.0","0.1.1"],"published":"2026-05-22T01:54:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pylogkt","id":"MAL-2026-4291","versions":["0.1.2"],"published":"2026-05-25T01:25:10Z","modified":"2026-10-02T05:38:49Z"}
