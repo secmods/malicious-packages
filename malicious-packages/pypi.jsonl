@@ -477,6 +477,7 @@
 {"name":"base-local-planner","id":"MAL-2026-621","versions":["0.0.0","1.11.6"],"published":"2026-02-01T19:14:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bash8","id":"MAL-2026-5768","versions":["0.0.0","1.0.0"],"published":"2026-06-14T10:09:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"basic-arithmetics","id":"MAL-2024-12214","versions":["1.0.0"],"published":"2024-08-23T22:55:41Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"basic-crypt","id":"MAL-2026-21149","versions":["1.5.2","1.5.3","1.5.4"],"published":"2026-12-04T21:13:14Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"batch-shipyard","id":"MAL-2026-2174","versions":["99.0.0"],"published":"2026-03-25T05:04:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"batchran","id":"MAL-2024-10445","versions":["912.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"batchspar","id":"MAL-2026-18135","versions":["0.1.0"],"published":"2026-10-21T23:02:49Z","modified":"2026-10-21T23:52:32Z"}
@@ -1130,6 +1131,7 @@
 {"name":"coloama","id":"MAL-2023-1689","published":"2023-02-10T12:39:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coloarma","id":"MAL-2023-1690","published":"2023-02-10T12:39:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"colomara","id":"MAL-2024-4913","aliases":["SNYK-PYTHON-COLOMARA-6513374"],"versions":["1.0.0"],"published":"2024-06-25T13:33:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"colook","id":"MAL-2026-21150","versions":["1.1.3"],"published":"2026-12-04T21:16:02Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"coloorama","id":"MAL-2023-1691","published":"2023-02-10T12:42:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"colopym2","id":"MAL-2024-4914","versions":["0.0.1"],"published":"2024-06-25T13:33:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"color-animated","id":"MAL-2024-4915","versions":["2.8"],"published":"2024-06-25T13:33:35Z","modified":"2026-10-02T05:38:49Z"}
@@ -1252,6 +1254,7 @@
 {"name":"computestpspeedcomp","id":"MAL-2025-191704","versions":["0.3","0.4","0.5","0.6","0.7"],"published":"2025-02-13T13:18:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"computestpspeedcompcomp","id":"MAL-2025-191705","versions":["0.5"],"published":"2025-02-13T13:18:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"conda-package-handling111","id":"MAL-2025-41639","versions":["3.0.0"],"published":"2025-08-28T07:10:48Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"confext","id":"MAL-2026-21147","versions":["0.7.2"],"published":"2026-12-04T20:36:06Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"config-toolkit","id":"MAL-2026-855","versions":["1.0.11"],"published":"2026-02-11T14:08:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"config4py","id":"MAL-2025-41640","versions":["0.0.1","0.0.16","0.0.18","0.0.2","0.0.20","0.0.21","0.0.3","0.0.4","0.0.5"],"published":"2025-08-28T07:10:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"confighub","id":"MAL-2026-6752","versions":["7.0.1","7.0.2"],"published":"2026-07-03T23:44:02Z","modified":"2026-10-02T05:38:49Z"}
@@ -3368,6 +3371,7 @@
 {"name":"giitpython","id":"MAL-2023-1855","published":"2023-02-11T12:33:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"giptython","id":"MAL-2023-1856","published":"2023-02-11T12:36:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"gipython","id":"MAL-2023-1857","published":"2023-02-11T12:33:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"git-apple-llvm","id":"MAL-2026-21144","versions":["0.0.0","0.1.0"],"published":"2026-12-04T17:02:04Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"git-config-sync","id":"MAL-2026-4273","versions":["0.1.0","0.1.1"],"published":"2026-05-24T01:45:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"giteegit","id":"MAL-2025-191739","versions":["1.0.0","1.0.1","1.0.4","1.0.5"],"published":"2025-09-06T11:22:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"gitppython","id":"MAL-2023-1858","published":"2023-02-11T12:33:05Z","modified":"2026-10-02T05:38:49Z"}
@@ -5175,6 +5179,7 @@
 {"name":"magique","id":"MAL-2026-5296","versions":["0.6.8","0.6.9"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magique-ai","id":"MAL-2026-5294","versions":["0.4.4","0.4.5"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magtape","id":"MAL-2026-2240","versions":["0.3.0"],"published":"2026-03-26T16:21:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"mailreader","id":"MAL-2026-21148","versions":["2.7.1","2.7.2"],"published":"2026-12-04T20:30:38Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"mainx","id":"MAL-2025-6540","versions":["0.1","0.4","0.5","0.6","0.7","0.8","0.9","1","1.0"],"published":"2025-06-24T15:56:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"maiter","id":"MAL-2024-5342","versions":["1.0"],"published":"2024-06-25T13:37:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"make-helper","id":"MAL-2026-10991","versions":["0.1.0","0.1.1"],"published":"2026-07-22T09:26:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -10160,6 +10165,7 @@
 {"name":"termncolor","id":"MAL-2025-47454","versions":["3.1.0"],"published":"2025-09-18T23:08:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"terraform-binary-wheel","id":"MAL-2025-6599","versions":["0.0.1"],"published":"2025-07-31T19:16:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"terraformness","id":"MAL-2024-11719","versions":["99.99.99"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tesec","id":"MAL-2026-21151","versions":["2.7.0"],"published":"2026-11-24T23:01:34Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"tesnorflow","id":"MAL-2023-2311","published":"2023-02-10T17:36:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tesorflow","id":"MAL-2023-2312","published":"2023-02-10T17:39:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tessivatts","id":"MAL-2026-18148","versions":["0.1.0"],"published":"2026-10-21T23:05:49Z","modified":"2026-10-21T23:52:32Z"}

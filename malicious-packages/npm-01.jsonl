@@ -1,3 +1,5 @@
+{"name":"tuti-liwet47-miaww","id":"MAL-2025-117553","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-liwet70-breki","id":"MAL-2025-123717","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet86-ruro","id":"MAL-2025-109873","published":"2025-11-11T07:16:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lodeh15-breki","id":"MAL-2025-75774","published":"2025-11-11T02:29:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lodeh30-breki","id":"MAL-2025-123718","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
@@ -7237,6 +7239,7 @@
 {"name":"veli5631","id":"MAL-2025-71426","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vell","id":"MAL-2025-38192","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vellent","id":"MAL-2025-38193","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"velnoric-schema-weaver","id":"MAL-2026-21146","aliases":["GHSA-8fpj-qc37-h6fr"],"published":"2026-12-04T19:56:58Z","modified":"2026-12-04T22:50:34Z"}
 {"name":"velo-docs","id":"MAL-2022-6902","aliases":["GHSA-c7wr-rjxc-89rp"],"published":"2022-06-20T20:21:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"velo-external-database-adapter","id":"MAL-2023-933","aliases":["GHSA-c86j-68rj-jg3c","SNYK-JS-VELOEXTERNALDATABASEADAPTER-5870991"],"published":"2023-07-04T03:03:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"velocity_0cwg7_h1n7q_blossom","id":"MAL-2025-38194","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}

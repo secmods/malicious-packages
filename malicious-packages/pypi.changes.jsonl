@@ -1,3 +1,9 @@
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"basic-crypt","id":"MAL-2026-21149","versions":["1.5.2","1.5.3","1.5.4"],"published":"2026-12-04T21:13:14Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"colook","id":"MAL-2026-21150","versions":["1.1.3"],"published":"2026-12-04T21:16:02Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"confext","id":"MAL-2026-21147","versions":["0.7.2"],"published":"2026-12-04T20:36:06Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"git-apple-llvm","id":"MAL-2026-21144","versions":["0.0.0","0.1.0"],"published":"2026-12-04T17:02:04Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"mailreader","id":"MAL-2026-21148","versions":["2.7.1","2.7.2"],"published":"2026-12-04T20:30:38Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"tesec","id":"MAL-2026-21151","versions":["2.7.0"],"published":"2026-11-24T23:01:34Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"ghraphy","id":"MAL-2026-21038","versions":["1.0.1","1.0.2","1.0.3","1.0.5"],"published":"2026-12-03T09:09:57Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"modern-csv","id":"MAL-2026-21051","versions":["0.1.0","0.5.0"],"published":"2026-12-03T17:34:40Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"saql4l","id":"MAL-2026-21086","versions":["1.0.5","1.1.0","1.1.1","1.1.3"],"published":"2026-12-03T20:36:02Z"}

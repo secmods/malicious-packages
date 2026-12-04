@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"@travaxis/travaxis-motion-engine","id":"MAL-2026-21145","aliases":["GHSA-q257-385v-56jw"],"published":"2026-12-04T19:56:58Z"}
+{"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"velnoric-schema-weaver","id":"MAL-2026-21146","aliases":["GHSA-8fpj-qc37-h6fr"],"published":"2026-12-04T19:56:58Z"}
 {"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"@fliaping/cranibox-desktop-win32-x64","id":"MAL-2026-21131","aliases":["GHSA-f8pj-3c8m-pwrc"],"versions":["1.2.2-dev.383"],"published":"2026-12-04T08:04:29Z"}
 {"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh","id":"MAL-2026-21135","aliases":["GHSA-26rf-jgrx-j3cm"],"published":"2026-12-04T11:27:20Z"}
 {"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_brave_by_adele_bellis_0387y","id":"MAL-2026-21136","aliases":["GHSA-8f45-8x84-g5vm"],"published":"2026-12-04T11:27:21Z"}
