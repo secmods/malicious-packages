@@ -1,2 +1,3 @@
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"entiergo.org/merkletree-basic","id":"MAL-2026-21125","versions":["0.2.0"],"published":"2026-12-02T08:00:00Z"}
 {"op":"upsert","modified":"2026-10-02T07:42:35Z","name":"gocommunity.io/orderedbtree","id":"MAL-2026-17453"}
 {"op":"upsert","modified":"2026-10-02T07:42:35Z","name":"gogets.dev/btreex","id":"MAL-2026-17454"}

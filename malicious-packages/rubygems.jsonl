@@ -1362,6 +1362,14 @@
 {"name":"cocoapods_icemobile-plugin","id":"MAL-2024-6835","aliases":["GHSA-p3x8-r5pg-9fv3"],"versions":["0.0.8"],"published":"2024-06-25T13:50:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"codestats_metrics-reporter","id":"MAL-2024-6836","aliases":["GHSA-phq6-w2rg-39mr"],"versions":["0.1.13"],"published":"2024-06-25T13:50:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"codon","id":"MAL-2024-6837","aliases":["GHSA-xw67-5q7g-2mr8"],"versions":["22.55.2"],"published":"2024-06-25T13:50:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"coincheck","id":"MAL-2026-21028","versions":["19.4.10"],"published":"2026-12-03T05:54:43Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck-api","id":"MAL-2026-21029","versions":["19.4.10"],"published":"2026-12-03T05:54:04Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck-common","id":"MAL-2026-21030","versions":["19.4.10"],"published":"2026-12-03T05:53:58Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck-core","id":"MAL-2026-21031","versions":["19.4.10"],"published":"2026-12-03T05:51:10Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck-main","id":"MAL-2026-21032","versions":["19.4.10"],"published":"2026-12-03T05:54:12Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck-test","id":"MAL-2026-21033","versions":["19.4.10"],"published":"2026-12-03T05:54:35Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck_core","id":"MAL-2026-21034","versions":["19.4.10"],"published":"2026-12-03T05:53:48Z","modified":"2026-12-04T06:29:13Z"}
+{"name":"coincheck_internal","id":"MAL-2026-21035","versions":["19.4.10"],"published":"2026-12-03T05:54:29Z","modified":"2026-12-04T06:29:13Z"}
 {"name":"coinmarket-utils","id":"MAL-2026-17590","published":"2026-10-05T07:15:34Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"comic-vine","id":"MAL-2024-6838","aliases":["GHSA-9xqx-3534-wgjf"],"versions":["0.1.5"],"published":"2024-06-25T13:50:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"commandsy_plugin","id":"MAL-2024-6839","aliases":["GHSA-w7cx-7mf6-v369"],"versions":["0.0.1"],"published":"2024-06-25T13:50:20Z","modified":"2026-10-02T05:38:49Z"}

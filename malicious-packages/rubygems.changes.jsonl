@@ -1,3 +1,11 @@
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck","id":"MAL-2026-21028","versions":["19.4.10"],"published":"2026-12-03T05:54:43Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck-api","id":"MAL-2026-21029","versions":["19.4.10"],"published":"2026-12-03T05:54:04Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck-common","id":"MAL-2026-21030","versions":["19.4.10"],"published":"2026-12-03T05:53:58Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck-core","id":"MAL-2026-21031","versions":["19.4.10"],"published":"2026-12-03T05:51:10Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck-main","id":"MAL-2026-21032","versions":["19.4.10"],"published":"2026-12-03T05:54:12Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck-test","id":"MAL-2026-21033","versions":["19.4.10"],"published":"2026-12-03T05:54:35Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck_core","id":"MAL-2026-21034","versions":["19.4.10"],"published":"2026-12-03T05:53:48Z"}
+{"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"coincheck_internal","id":"MAL-2026-21035","versions":["19.4.10"],"published":"2026-12-03T05:54:29Z"}
 {"op":"upsert","modified":"2026-11-27T09:12:17Z","name":"Dendreo","id":"MAL-2026-20684","versions":["1.1.3","1.1.4"]}
 {"op":"upsert","modified":"2026-11-27T09:12:17Z","name":"fastlane-plugin-run_tests_firebase_testlab","id":"MAL-2026-20685","versions":["0.3.2"]}
 {"op":"upsert","modified":"2026-11-27T09:12:17Z","name":"git_credential_manager","id":"MAL-2026-20686"}
