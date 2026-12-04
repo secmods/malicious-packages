@@ -5065,6 +5065,7 @@
 {"name":"@flexmr/survey-conversation","id":"MAL-2026-17899","aliases":["GHSA-hc8w-gq4q-fr74"],"published":"2026-10-16T06:55:02Z","modified":"2026-10-27T18:26:57Z"}
 {"name":"@flexmr/ui","id":"MAL-2026-17879","versions":["99.99.99"],"published":"2026-10-13T20:15:56Z","modified":"2026-10-15T05:22:29Z"}
 {"name":"@flexmr/utils","id":"MAL-2026-17888","aliases":["GHSA-hpc9-fxqh-hhf8"],"published":"2026-10-14T03:01:21Z","modified":"2026-10-27T18:26:57Z"}
+{"name":"@fliaping/cranibox-desktop-win32-x64","id":"MAL-2026-21131","aliases":["GHSA-f8pj-3c8m-pwrc"],"versions":["1.2.2-dev.383"],"published":"2026-12-04T08:04:29Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"@flight-common/components","id":"MAL-2025-42122","versions":["1.2.9213"],"published":"2025-08-27T07:40:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@flight-common/models","id":"MAL-2025-42123","versions":["1.2.9213"],"published":"2025-08-27T07:40:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@flight-common/services","id":"MAL-2025-42124","versions":["1.2.9213"],"published":"2025-08-27T07:45:29Z","modified":"2026-10-02T05:38:49Z"}
@@ -61260,6 +61261,7 @@
 {"name":"dowload_ebok_14_la_autobiografia_by_johan_cruyff_8x4mz","id":"MAL-2026-19298","aliases":["GHSA-2wcp-42ww-f2h9"],"published":"2026-11-13T21:14:58Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_160_questions_on_the_kabbalah_by_raphael_afilalo_i85ul","id":"MAL-2026-19299","aliases":["GHSA-crx8-22jv-j53f"],"published":"2026-11-13T20:29:53Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_1917_une_passion_russe_by_max_gallo_d2xeh","id":"MAL-2025-47476","aliases":["GHSA-36px-p2j9-v4qx"],"published":"2025-09-22T05:56:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh","id":"MAL-2026-21135","aliases":["GHSA-26rf-jgrx-j3cm"],"published":"2026-12-04T11:27:20Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_1_and_2_thessalonians_by_andy_johnson_7yj6d","id":"MAL-2026-19671","aliases":["GHSA-573f-mx88-4gr6"],"published":"2026-11-13T21:28:31Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_21_ways_to_increase_employee_engagement_by_pat_heydlauff_bcp71","id":"MAL-2026-19300","aliases":["GHSA-qx85-mvq8-jc5c"],"published":"2026-11-13T20:29:53Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_5_histoires_de_petit_ours_brun_les_loisirs_by_marie_aubinais_daniele_bour_1ed5t","id":"MAL-2026-19301","aliases":["GHSA-5vxr-j98g-2xhf"],"published":"2026-11-13T21:05:37Z","modified":"2026-11-13T23:59:17Z"}
@@ -61322,6 +61324,7 @@
 {"name":"dowload_ebok_body_of_water_by_chris_dombrowski_gyjxr","id":"MAL-2026-19329","aliases":["GHSA-j326-97hp-rq3g"],"published":"2026-11-13T20:50:06Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_bound_to_surrender_a_doms_of_genesis_novella_by_jenna_jacob_qisab","id":"MAL-2026-19689","aliases":["GHSA-h4mw-qwpp-h362"],"published":"2026-11-13T21:30:36Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_bound_todliche_erinnerung_by_cynthia_eden_xnw3s","id":"MAL-2026-19330","aliases":["GHSA-w3cc-8mgp-q6j5"],"published":"2026-11-13T21:01:49Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_brave_by_adele_bellis_0387y","id":"MAL-2026-21136","aliases":["GHSA-8f45-8x84-g5vm"],"published":"2026-12-04T11:27:21Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_bread_toast_crumbs_by_alexandra_stafford_31rd1","id":"MAL-2026-19331","aliases":["GHSA-pvpp-r3pr-2gjc"],"published":"2026-11-13T20:54:54Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_built_on_bones_by_brenna_hassett_zr43f","id":"MAL-2026-19332","aliases":["GHSA-w2cw-v4v4-88c3"],"published":"2026-11-13T20:21:22Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_c_programmieren_lernen_fur_dummies_by_dan_gookin_obrev","id":"MAL-2026-19690","aliases":["GHSA-cxmh-4jgj-h4g2"],"published":"2026-11-13T21:19:20Z","modified":"2026-11-13T23:59:17Z"}
@@ -61394,6 +61397,7 @@
 {"name":"dowload_ebok_detalles_que_enamoran_by_david_gomez_1plm1","id":"MAL-2026-19716","aliases":["GHSA-jc6j-9qwq-wx8h"],"published":"2026-11-13T21:27:35Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_diario_das_coincidencias_by_joao_anzanello_carrascoza_x02yl","id":"MAL-2026-19268","aliases":["GHSA-w82v-rqrv-8874"],"published":"2026-11-13T20:13:40Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_diario_de_uma_vegana_by_alana_rox_x1fm3","id":"MAL-2026-19717","aliases":["GHSA-g7vm-xfcj-r38j"],"published":"2026-11-13T21:25:59Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf","id":"MAL-2026-21137","aliases":["GHSA-36mq-c927-m3p4"],"published":"2026-12-04T11:27:20Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_die_abenteuer_des_huckleberry_finn_by_mark_twain_fluwc","id":"MAL-2026-19367","aliases":["GHSA-wvq7-93v4-m6fc"],"published":"2026-11-13T21:03:40Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_die_auserwahlten_phase_null_by_james_dashner_11nzl","id":"MAL-2026-19368","aliases":["GHSA-jrg5-f97j-h5wf"],"published":"2026-11-13T21:00:53Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_die_din_en_iso_9001_2015_verstehen_by_simone_brugger_gebhardt_dg4ii","id":"MAL-2026-19718","aliases":["GHSA-gpw4-xfrj-225x"],"published":"2026-11-13T21:34:24Z","modified":"2026-11-13T23:59:17Z"}
@@ -61422,6 +61426,7 @@
 {"name":"dowload_ebok_ei_ei_by_marten_toonder_hefgk","id":"MAL-2026-19379","aliases":["GHSA-v7c9-9xx2-q59f"],"published":"2026-11-13T20:21:22Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_eindspel_by_tom_clancy_peter_telep_6fkd5","id":"MAL-2026-19380","aliases":["GHSA-4r5x-wwqx-gj3c"],"published":"2026-11-13T20:55:50Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_eine_insel_im_roten_meer_by_thomas_a_seidel_wolfgang_ratzmann_y0yn1","id":"MAL-2026-19381","aliases":["GHSA-vvp8-f9r9-hc25"],"published":"2026-11-13T20:47:00Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw","id":"MAL-2026-21138","aliases":["GHSA-69mx-5v4j-3jhm"],"published":"2026-12-04T11:27:20Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_el_cid_by_jose_luis_corral_gimo4","id":"MAL-2026-19382","aliases":["GHSA-g427-47mx-5xg8"],"published":"2026-11-13T20:53:34Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_el_comisario_bordelli_by_marco_vichi_a2qx7","id":"MAL-2026-19383","aliases":["GHSA-xq86-fp26-gcc2"],"published":"2026-11-13T20:45:04Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_el_compromiso_de_ana_by_corin_tellado_jia6w","id":"MAL-2026-19384","aliases":["GHSA-m8jx-wcvx-w2qp"],"published":"2026-11-13T20:26:46Z","modified":"2026-11-13T23:59:17Z"}
@@ -61597,6 +61602,7 @@
 {"name":"dowload_ebok_la_guerra_de_los_seis_dias_by_50minutos_es_2drav","id":"MAL-2026-19483","aliases":["GHSA-93m5-r6fq-pqqc"],"published":"2026-11-13T20:59:52Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_la_historia_universal_en_100_preguntas_by_luis_e_inigo_fernandez_0w097","id":"MAL-2026-19062","aliases":["GHSA-8q34-737r-8ffp"],"published":"2026-11-10T04:41:53Z","modified":"2026-11-10T07:53:00Z"}
 {"name":"dowload_ebok_la_huitieme_vibration_by_carlo_lucarelli_fa21i","id":"MAL-2026-19251","aliases":["GHSA-3387-5fx6-8cjv"],"published":"2026-11-13T17:54:46Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u","id":"MAL-2026-21139","aliases":["GHSA-6c36-354w-84m4"],"published":"2026-12-04T11:27:21Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_la_maitrise_de_l_amour_by_don_miguel_ruiz_dg9x9","id":"MAL-2026-19484","aliases":["GHSA-57wh-6827-pw7m"],"published":"2026-11-13T20:25:28Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_la_noble_ladrona_serie_chadwick_1_by_mariam_orazal_sou2o","id":"MAL-2026-19485","aliases":["GHSA-7wqj-pqmp-rqgx"],"published":"2026-11-13T21:03:40Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_la_preghiera_che_guarisce_by_alexis_carrel_3kfx8","id":"MAL-2026-19486","aliases":["GHSA-w4wr-grrm-297w"],"published":"2026-11-13T20:52:58Z","modified":"2026-11-13T23:59:17Z"}
@@ -61671,6 +61677,7 @@
 {"name":"dowload_ebok_mein_fur_immer_by_b_h_bartsch_jjche","id":"MAL-2026-19064","aliases":["GHSA-3fq8-8728-7vpf"],"published":"2026-11-10T04:41:53Z","modified":"2026-11-10T07:53:00Z"}
 {"name":"dowload_ebok_meisjesherinneringen_by_annie_ernaux_xpnqe","id":"MAL-2026-19804","aliases":["GHSA-55mh-4f26-vpc6"],"published":"2026-11-13T21:29:59Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_mejora_la_eficacia_de_tus_reuniones_by_50minutos_foe2n","id":"MAL-2026-19517","aliases":["GHSA-36r4-3frv-x2mv"],"published":"2026-11-13T21:10:43Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_memory_man_by_david_baldacci_w55ze","id":"MAL-2026-21140","aliases":["GHSA-v5j3-chj2-7rgg"],"published":"2026-12-04T11:27:21Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_menschliche_kommunikation_by_paul_watzlawick_janet_h_beavin_don_d_jackson_tk48o","id":"MAL-2026-19518","aliases":["GHSA-7j43-hcfp-4mc7"],"published":"2026-11-13T20:23:51Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_mettici_il_cuore_by_antonino_cannavacciuolo_ihq7u","id":"MAL-2026-19805","aliases":["GHSA-wm96-jv4m-8qh8"],"published":"2026-11-13T21:28:31Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_mi_bipolaridad_y_sus_maremotos_by_catalina_gallo_8f5ae","id":"MAL-2026-19519","aliases":["GHSA-2jqq-fcqv-jww6"],"published":"2026-11-13T20:18:31Z","modified":"2026-11-13T23:59:17Z"}
@@ -61708,6 +61715,7 @@
 {"name":"dowload_ebok_once_a_hero_by_raine_cantrell_y5qct","id":"MAL-2026-19816","aliases":["GHSA-xxvm-chq8-rmpm"],"published":"2026-11-13T21:28:31Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_one_piece_79_by_eiichiro_oda_mbvhw","id":"MAL-2026-19537","aliases":["GHSA-3wgj-76c3-w5h9"],"published":"2026-11-13T20:22:53Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_one_piece_edition_originale_tome_45_by_eiichiro_oda_54inu","id":"MAL-2026-19538","aliases":["GHSA-4jxg-3732-hvj8"],"published":"2026-11-13T20:59:52Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_one_piece_edition_originale_tome_46_by_eiichiro_oda_nm7bl","id":"MAL-2026-21141","aliases":["GHSA-qh97-q82f-2phv"],"published":"2026-12-04T11:27:21Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_one_piece_edition_originale_tome_49_by_eiichiro_oda_gsx5i","id":"MAL-2026-19280","aliases":["GHSA-p64p-p5h5-pmxg"],"published":"2026-11-13T20:16:13Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_one_punch_man_vol_11_by_one_dk86i","id":"MAL-2025-47479","aliases":["GHSA-p4x8-hc49-7v28"],"published":"2025-09-22T05:56:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dowload_ebok_oranges_by_john_mcphee_6dfq3","id":"MAL-2026-19539","aliases":["GHSA-wpj3-cp2j-v46f"],"published":"2026-11-13T20:51:58Z","modified":"2026-11-13T23:59:17Z"}
@@ -61743,6 +61751,7 @@
 {"name":"dowload_ebok_quatre_filles_et_un_chateau_by_julia_quinn_eloisa_james_connie_brockway_f74qd","id":"MAL-2026-19557","aliases":["GHSA-c9g6-v2p6-f4jm"],"published":"2026-11-13T20:20:01Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_quem_perdoa_liberta_by_wanderley_oliveira_f5dmd","id":"MAL-2026-19558","aliases":["GHSA-pwrh-7254-v6m9"],"published":"2026-11-13T20:26:46Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_quicken_2017_the_complete_beginners_guide_by_gack_davidson_fxl3y","id":"MAL-2026-20367","aliases":["GHSA-v24c-wg2c-p4cp"],"published":"2026-11-23T13:29:30Z","modified":"2026-11-24T01:18:47Z"}
+{"name":"dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee","id":"MAL-2026-21142","aliases":["GHSA-gqqf-pf64-vhwx"],"published":"2026-12-04T11:27:21Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_quien_manda_aqui_by_felipe_gonzalez_gerson_damiani_jose_fernandez_a_63oo3","id":"MAL-2026-19826","aliases":["GHSA-qxpv-6f24-8v4m"],"published":"2026-11-13T21:27:35Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_ragdoll_dein_letzter_tag_by_daniel_cole_hbs5n","id":"MAL-2026-19559","aliases":["GHSA-fx7q-v4vh-68x3"],"published":"2026-11-13T21:09:27Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_ramcharitmanas_by_tulsidas_1ad93","id":"MAL-2026-19560","aliases":["GHSA-6ghq-mqcx-3hr3"],"published":"2026-11-13T20:57:26Z","modified":"2026-11-13T23:59:17Z"}
@@ -61898,6 +61907,7 @@
 {"name":"dowload_ebok_the_way_of_the_superior_man_by_david_deida_df8yi","id":"MAL-2026-19886","aliases":["GHSA-984w-2c2r-9jrr"],"published":"2026-11-13T21:34:59Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_the_wheel_of_health_the_secret_path_of_hunza_by_g_t_wrench_12f10","id":"MAL-2026-19627","aliases":["GHSA-gjch-v56p-5966"],"published":"2026-11-13T20:51:58Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_the_white_rabbit_chronicles_by_gena_showalter_zri68","id":"MAL-2026-19628","aliases":["GHSA-vg47-q5hf-3952"],"published":"2026-11-13T21:02:43Z","modified":"2026-11-13T23:59:17Z"}
+{"name":"dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6","id":"MAL-2026-21143","aliases":["GHSA-8382-v8v2-83fg"],"published":"2026-12-04T11:27:20Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"dowload_ebok_the_world_as_will_and_representation_by_arthur_schopenhauer_yrs4w","id":"MAL-2026-19887","aliases":["GHSA-cgv3-h8qw-x7r3"],"published":"2026-11-13T21:18:39Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"dowload_ebok_the_wrong_side_of_goodbye_by_michael_connelly_ecur8","id":"MAL-2026-20447","aliases":["GHSA-4qhw-j3f5-65f8"],"published":"2026-11-24T13:58:12Z","modified":"2026-11-24T21:38:34Z"}
 {"name":"dowload_ebok_theraband_by_thorsten_tschirner_edp0s","id":"MAL-2026-19629","aliases":["GHSA-xh96-cjrh-4chj"],"published":"2026-11-13T20:19:05Z","modified":"2026-11-13T23:59:17Z"}
@@ -198969,19 +198979,3 @@
 {"name":"tuti-liwet26-sluey","id":"MAL-2025-50562","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet47-miaww","id":"MAL-2025-117553","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet70-breki","id":"MAL-2025-123717","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-liwet86-ruro","id":"MAL-2025-109873","published":"2025-11-11T07:16:30Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lodeh15-breki","id":"MAL-2025-75774","published":"2025-11-11T02:29:13Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lodeh30-breki","id":"MAL-2025-123718","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lodeh79-breki","id":"MAL-2025-123719","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur11-riris","id":"MAL-2025-130700","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur14-riris","id":"MAL-2025-91281","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur24-ruro","id":"MAL-2025-109874","published":"2025-11-11T07:16:30Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur25-sluey","id":"MAL-2025-52494","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur68-miaww","id":"MAL-2025-91282","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur76-riris","id":"MAL-2025-52495","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lumpur88-riris","id":"MAL-2025-130701","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lupis74-sluey","id":"MAL-2025-65684","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lupis86-sukiwir","id":"MAL-2025-52496","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lupis96-sluey","id":"MAL-2025-137435","published":"2025-11-11T22:56:38Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lutis100-tititugel","id":"MAL-2025-98423","published":"2025-11-11T05:50:15Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-mangga12-sukiwir","id":"MAL-2025-81771","published":"2025-11-11T03:48:15Z","modified":"2026-10-02T05:38:49Z"}

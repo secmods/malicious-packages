@@ -1519,6 +1519,7 @@
 {"name":"enc30778","id":"MAL-2026-7670","aliases":["GHSA-xm78-xg4r-9hh7"],"versions":["0.0.1"],"published":"2026-07-07T11:52:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"enc30809","id":"MAL-2026-7671","aliases":["GHSA-m6rr-8vp5-v274"],"versions":["0.0.1"],"published":"2026-07-07T11:52:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"endosome","id":"MAL-2024-6890","aliases":["GHSA-q278-jcmj-m9m8"],"versions":["22.55.0"],"published":"2024-06-25T13:50:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"enkash-pg","id":"MAL-2026-21132","versions":["1.0.0"],"published":"2026-12-04T11:56:19Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"enpit-weather","id":"MAL-2024-6891","aliases":["GHSA-6qvw-q9jr-9jpj"],"versions":["0.1.0"],"published":"2024-06-25T13:50:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"erc20-approve-audit","id":"MAL-2026-17785","versions":["0.9.1"],"published":"2026-10-11T07:35:30Z","modified":"2026-10-14T01:27:44Z"}
 {"name":"et_azure_insights","id":"MAL-2024-6892","aliases":["GHSA-63xp-gjr8-8g5m"],"versions":["0.4.0","0.5.0","0.7.0","0.8.0"],"published":"2024-06-25T13:50:52Z","modified":"2026-10-02T05:38:49Z"}
@@ -3396,6 +3397,8 @@
 {"name":"uxwcookie2","id":"MAL-2026-9070","aliases":["GHSA-5g2g-66m4-hwpc"],"versions":["0.0.1"],"published":"2026-07-07T12:06:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"uxwcookie3","id":"MAL-2026-9071","aliases":["GHSA-pvcv-96r8-2x2q"],"versions":["0.0.1"],"published":"2026-07-07T12:06:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"uxwcookie4","id":"MAL-2026-9072","aliases":["GHSA-3gp5-fxqm-pxfx"],"versions":["0.0.1"],"published":"2026-07-07T12:06:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"uznex","id":"MAL-2026-21133","versions":["99.0.0"],"published":"2026-12-04T11:56:58Z","modified":"2026-12-04T15:28:22Z"}
+{"name":"uznex-api-doc","id":"MAL-2026-21134","versions":["99.0.0","99.0.1"],"published":"2026-12-04T11:57:08Z","modified":"2026-12-04T15:28:22Z"}
 {"name":"v10zzgbqvirfx","id":"MAL-2026-9073","aliases":["GHSA-xv7p-82j2-xhjg"],"versions":["0.0.1"],"published":"2026-07-07T12:06:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"v11zzgbqvirfx","id":"MAL-2026-9074","aliases":["GHSA-mv9c-7594-4p7h"],"versions":["0.0.1"],"published":"2026-07-07T12:06:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"v12zzgbqvirfx","id":"MAL-2026-9075","aliases":["GHSA-3vpg-hmrx-h93c"],"versions":["0.0.1"],"published":"2026-07-07T12:06:46Z","modified":"2026-10-02T05:38:49Z"}

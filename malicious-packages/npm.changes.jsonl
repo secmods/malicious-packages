@@ -1,3 +1,13 @@
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"@fliaping/cranibox-desktop-win32-x64","id":"MAL-2026-21131","aliases":["GHSA-f8pj-3c8m-pwrc"],"versions":["1.2.2-dev.383"],"published":"2026-12-04T08:04:29Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh","id":"MAL-2026-21135","aliases":["GHSA-26rf-jgrx-j3cm"],"published":"2026-12-04T11:27:20Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_brave_by_adele_bellis_0387y","id":"MAL-2026-21136","aliases":["GHSA-8f45-8x84-g5vm"],"published":"2026-12-04T11:27:21Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf","id":"MAL-2026-21137","aliases":["GHSA-36mq-c927-m3p4"],"published":"2026-12-04T11:27:20Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw","id":"MAL-2026-21138","aliases":["GHSA-69mx-5v4j-3jhm"],"published":"2026-12-04T11:27:20Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u","id":"MAL-2026-21139","aliases":["GHSA-6c36-354w-84m4"],"published":"2026-12-04T11:27:21Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_memory_man_by_david_baldacci_w55ze","id":"MAL-2026-21140","aliases":["GHSA-v5j3-chj2-7rgg"],"published":"2026-12-04T11:27:21Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_one_piece_edition_originale_tome_46_by_eiichiro_oda_nm7bl","id":"MAL-2026-21141","aliases":["GHSA-qh97-q82f-2phv"],"published":"2026-12-04T11:27:21Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee","id":"MAL-2026-21142","aliases":["GHSA-gqqf-pf64-vhwx"],"published":"2026-12-04T11:27:21Z"}
+{"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6","id":"MAL-2026-21143","aliases":["GHSA-8382-v8v2-83fg"],"published":"2026-12-04T11:27:20Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"@aaasd/pocpoc","id":"MAL-2026-21052","aliases":["GHSA-8xjw-9fpp-rvjh"],"published":"2026-12-03T18:14:22Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"@aalgolia/client-analytics","id":"MAL-2026-21053","aliases":["GHSA-w562-h7r4-623g"],"published":"2026-12-03T18:14:22Z"}
 {"op":"upsert","modified":"2026-12-04T06:29:13Z","name":"@bank-widgets/whats-new","id":"MAL-2026-3335","aliases":["GHSA-wqvg-rfq2-m65f"],"published":"2026-05-04T09:30:54Z"}
