@@ -279,6 +279,8 @@
 {"name":"apicolors-advanced","id":"MAL-2024-4772","versions":["0.1.0"],"published":"2024-06-25T13:32:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"apihypixel","id":"MAL-2024-4773","versions":["1.0.5","1.0.6","1.0.7"],"published":"2024-06-25T13:32:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"apilogicserver","id":"MAL-2025-3929","versions":["14.5.0"],"published":"2025-05-17T03:44:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"apimpact","id":"MAL-2026-21153","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-05T00:03:44Z","modified":"2026-12-05T03:55:50Z"}
+{"name":"apimpact-sync","id":"MAL-2026-21156","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-05T00:09:55Z","modified":"2026-12-05T03:55:50Z"}
 {"name":"apkeep","id":"MAL-2026-3431","versions":["0.1.0","1.0.1"],"published":"2026-05-11T19:23:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"apndas","id":"MAL-2023-1585","published":"2023-02-10T20:21:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"appetize-cli","id":"MAL-2024-9941","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
@@ -7652,6 +7654,7 @@
 {"name":"pypackagescraper","id":"MAL-2024-5757","versions":["0.9.0"],"published":"2024-06-25T13:40:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pypackagescraping","id":"MAL-2024-5758","aliases":["SNYK-PYTHON-PYPACKAGESCRAPING-5932145"],"versions":["1.0.0","1.1.0"],"published":"2024-06-25T13:40:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pypackscraper","id":"MAL-2024-10120","aliases":["SNYK-PYTHON-PYPACKSCRAPER-5295984"],"versions":["1.0.4","1.0.5","1.0.6","1.1.0"],"published":"2024-10-16T14:48:29Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pyparserdecode","id":"MAL-2026-21154","versions":["3.3.3","3.3.4"],"published":"2026-12-04T23:32:51Z","modified":"2026-12-05T03:55:50Z"}
 {"name":"pypdf-fork","id":"MAL-2026-2999","versions":["6.10.2","6.10.3"],"published":"2026-04-22T21:09:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pypep","id":"MAL-2023-5795","published":"2023-02-24T17:00:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyphetools","id":"MAL-2026-5324","versions":["0.9.120"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
@@ -8033,6 +8036,7 @@
 {"name":"raknet-testing-package","id":"MAL-2025-41729","versions":["0.0.1","0.0.2","0.0.3","0.0.4","0.0.5","0.0.6"],"published":"2025-08-07T21:53:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"raknet-testing-package2","id":"MAL-2025-41730","versions":["0.0.1","0.0.2","0.0.3"],"published":"2025-08-07T22:36:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ramad","id":"MAL-2023-5836","published":"2023-02-23T19:00:11Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ramap","id":"MAL-2026-21152","versions":["1.0.0"],"published":"2026-12-04T22:23:41Z","modified":"2026-12-05T03:55:50Z"}
 {"name":"ramcandy","id":"MAL-2023-5837","published":"2023-02-23T23:54:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ramcc","id":"MAL-2023-5838","published":"2023-02-24T23:03:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ramcontrol","id":"MAL-2023-5839","published":"2023-02-24T23:18:08Z","modified":"2026-10-02T05:38:49Z"}

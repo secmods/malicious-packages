@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-04T22:50:34Z",
+  "generated_at": "2026-12-05T03:55:50Z",
   "upstream_repo": "https://github.com/ossf/malicious-packages.git",
-  "upstream_commit": "443144107efee2e95d145ce3d295fe997882d210",
+  "upstream_commit": "0ab1fbc0bde73232be068361ed50c0d48864ac04",
   "changes_since": "2026-10-02T05:38:49Z",
   "changes_window_days": 180,
   "shard_max_bytes": 26214400,
-  "total_records": 242401,
+  "total_records": 242406,
   "ecosystems": {
     "npm": {
       "files": [
@@ -35,18 +35,18 @@
       "files": [
         {
           "file": "pypi.jsonl",
-          "sha256": "29c091f2cf03b8e5a5968db745ef4ede57c3ae65a3746d8098d54868f01932bf",
-          "bytes": 1581033,
-          "records": 12132
+          "sha256": "82ade26e50484581a3488aa268756834dd2cc5d2827f0ebdd600c37f2776b3d4",
+          "bytes": 1581609,
+          "records": 12136
         }
       ],
-      "records": 12132,
-      "bytes": 1581033,
+      "records": 12136,
+      "bytes": 1581609,
       "changes_file": "pypi.changes.jsonl",
-      "changes_sha256": "0b42ce75b79ca24cc15b3e2e9c6437a4da826b4a5cda6a97e534c4cdad62fcd2",
-      "changes_bytes": 56880,
-      "changes_records": 367,
-      "max_modified": "2026-12-04T22:50:34Z"
+      "changes_sha256": "813733c1d012d62ae08351d359745c813336ed9ccfaf778edc5653dfe9976f1c",
+      "changes_bytes": 57512,
+      "changes_records": 371,
+      "max_modified": "2026-12-05T03:55:50Z"
     },
     "go": {
       "files": [
@@ -120,18 +120,18 @@
       "files": [
         {
           "file": "rubygems.jsonl",
-          "sha256": "948f09eae1bc21d0f1a0ab92c6758437da06bfeea0ce14afca7bc4b5efd8c58d",
-          "bytes": 696001,
-          "records": 4359
+          "sha256": "ac21e38c37660993eb15ccd0382ce2aaae4313a809179c4f8b9bda11df4a1114",
+          "bytes": 696156,
+          "records": 4360
         }
       ],
-      "records": 4359,
-      "bytes": 696001,
+      "records": 4360,
+      "bytes": 696156,
       "changes_file": "rubygems.changes.jsonl",
-      "changes_sha256": "05c2dd1481ff301f364d6062143da3676b410bf374a248631fe6d45c160e0719",
-      "changes_bytes": 16759,
-      "changes_records": 121,
-      "max_modified": "2026-12-04T15:28:22Z"
+      "changes_sha256": "161ad21d2f0dd1b666b8c904b5f0290bff5e65ee784d38fb7761cdcb8d670bf4",
+      "changes_bytes": 16928,
+      "changes_records": 122,
+      "max_modified": "2026-12-05T03:55:50Z"
     },
     "vscode": {
       "files": [
