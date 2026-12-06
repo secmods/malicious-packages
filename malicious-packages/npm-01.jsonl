@@ -17580,6 +17580,7 @@
 {"name":"wynn-and-encore","id":"MAL-2024-11503","versions":["1.0.0","100.0.5"],"published":"2024-12-09T06:33:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wynston","id":"MAL-2025-39541","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wyrj3i","id":"MAL-2026-18577","aliases":["GHSA-pmhv-7c84-cgwc"],"published":"2026-11-03T17:35:23Z","modified":"2026-11-03T22:07:25Z"}
+{"name":"wyverent","id":"MAL-2026-21160","versions":["99.0.0"],"published":"2026-12-06T04:54:31Z","modified":"2026-12-06T11:03:31Z"}
 {"name":"wzdui","id":"MAL-2025-2722","aliases":["GHSA-494h-3f8c-2fm6","SNYK-JS-WZDUI-9512508"],"published":"2025-03-25T07:16:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wzkbyd-devapp","id":"MAL-2025-111047","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wzlsfhxyaqgrnptc","id":"MAL-2025-39542","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}

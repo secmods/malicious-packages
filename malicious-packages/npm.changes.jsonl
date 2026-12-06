@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-06T11:03:31Z","name":"@zakir300408/wechat-companion","id":"MAL-2026-20133","aliases":["GHSA-gq2c-q5xr-rfpv"],"versions":["0.1.0","0.2.0"],"published":"2026-11-18T18:18:53Z"}
+{"op":"upsert","modified":"2026-12-06T11:03:31Z","name":"wyverent","id":"MAL-2026-21160","versions":["99.0.0"],"published":"2026-12-06T04:54:31Z"}
 {"op":"upsert","modified":"2026-12-06T02:03:40Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15"],"published":"2026-12-03T02:45:02Z"}
 {"op":"upsert","modified":"2026-12-06T02:03:40Z","name":"kairo-bail-f3","id":"MAL-2026-21159","aliases":["GHSA-3hpj-fmwf-fvvg"],"versions":["7.0.0-rc13"],"published":"2026-12-06T00:06:12Z"}
 {"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"@travaxis/travaxis-motion-engine","id":"MAL-2026-21145","aliases":["GHSA-q257-385v-56jw"],"published":"2026-12-04T19:56:58Z"}
@@ -2133,7 +2135,6 @@
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"@merceas/rpc-websockets","id":"MAL-2026-20132","aliases":["GHSA-9pjm-78xx-c2pq"],"published":"2026-11-18T18:16:13Z"}
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"@nexoratechorg/postcss-keyframes","id":"MAL-2026-20121","aliases":["GHSA-j475-jg98-766v"],"published":"2026-11-18T12:53:42Z"}
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"@tobyvalk123/tixte","id":"MAL-2026-20131","aliases":["GHSA-2w6h-pw36-42xm"],"published":"2026-11-18T16:20:54Z"}
-{"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"@zakir300408/wechat-companion","id":"MAL-2026-20133","aliases":["GHSA-gq2c-q5xr-rfpv"],"versions":["0.1.0"],"published":"2026-11-18T18:18:53Z"}
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"aamirhafiz","id":"MAL-2025-170610","aliases":["GHSA-8rm4-r7pm-8v9r"],"published":"2025-11-12T18:00:57Z"}
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"abia-avugi-anina","id":"MAL-2025-151220","aliases":["GHSA-rp45-vmj7-729c"],"published":"2025-11-12T16:47:05Z"}
 {"op":"upsert","modified":"2026-11-18T20:57:01Z","name":"abiba-avbai-ayub","id":"MAL-2025-151267","aliases":["GHSA-xr82-65pq-hwqf"],"published":"2025-11-12T16:47:05Z"}

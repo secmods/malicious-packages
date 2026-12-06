@@ -13462,7 +13462,7 @@
 {"name":"@zaka13/thing","id":"MAL-2026-16200","aliases":["GHSA-fxc7-fpjq-q7vf"],"versions":["1.0.0"],"published":"2026-09-14T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zaka13/zakasite","id":"MAL-2026-17810","aliases":["GHSA-j7rx-j64h-2fch"],"published":"2026-10-12T13:01:18Z","modified":"2026-10-13T22:01:50Z"}
 {"name":"@zakhaevv/envai","id":"MAL-2026-1172","aliases":["GHSA-33h9-mg87-vq25"],"published":"2026-03-03T05:09:55Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@zakir300408/wechat-companion","id":"MAL-2026-20133","aliases":["GHSA-gq2c-q5xr-rfpv"],"versions":["0.1.0"],"published":"2026-11-18T18:18:53Z","modified":"2026-11-18T20:57:01Z"}
+{"name":"@zakir300408/wechat-companion","id":"MAL-2026-20133","aliases":["GHSA-gq2c-q5xr-rfpv"],"versions":["0.1.0","0.2.0"],"published":"2026-11-18T18:18:53Z","modified":"2026-12-06T11:03:31Z"}
 {"name":"@zalastax/nolb-_-","id":"MAL-2025-9712","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zalastax/nolb-_0","id":"MAL-2025-9713","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zalastax/nolb-__","id":"MAL-2025-9714","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
