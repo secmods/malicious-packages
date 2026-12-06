@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-06T02:03:40Z","name":"compress-template","id":"MAL-2026-21158","versions":["0.4.6"],"published":"2026-12-05T20:41:37Z"}
 {"op":"upsert","modified":"2026-12-05T12:46:55Z","name":"py-parsedecode","id":"MAL-2026-21157","versions":["3.3.4"],"published":"2026-12-05T10:55:42Z"}
 {"op":"upsert","modified":"2026-12-05T03:55:50Z","name":"apimpact","id":"MAL-2026-21153","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-05T00:03:44Z"}
 {"op":"upsert","modified":"2026-12-05T03:55:50Z","name":"apimpact-sync","id":"MAL-2026-21156","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-05T00:09:55Z"}

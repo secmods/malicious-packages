@@ -10440,7 +10440,7 @@
 {"name":"@quantixfinance/tron","id":"MAL-2026-15855","versions":["1.0.0"],"published":"2026-09-03T15:52:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quantixfinance/ui","id":"MAL-2026-15856","versions":["1.0.0"],"published":"2026-09-03T15:51:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quantixfinance/wallet","id":"MAL-2026-15857","versions":["1.0.0"],"published":"2026-09-03T15:51:31Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.15"],"published":"2026-12-03T02:45:02Z","modified":"2026-12-03T05:47:12Z"}
+{"name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15"],"published":"2026-12-03T02:45:02Z","modified":"2026-12-06T02:03:40Z"}
 {"name":"@quick-start-soft/quick-document-translator","id":"MAL-2025-190819","aliases":["GHSA-wjpv-3759-qmc5"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:55:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quick-start-soft/quick-git-clean-markdown","id":"MAL-2025-190820","aliases":["GHSA-c7cp-2wjp-3vg9"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:40:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quick-start-soft/quick-markdown","id":"MAL-2025-190821","aliases":["GHSA-f5p2-8h9p-hw8w"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:41:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -106121,6 +106121,7 @@
 {"name":"kahoot-wp","id":"MAL-2024-8779","aliases":["GHSA-w797-q76q-5vw2"],"published":"2024-09-04T08:01:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kaiko-adapter","id":"MAL-2022-4094","aliases":["GHSA-4mrc-xhm9-jwvc"],"published":"2022-06-20T20:12:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kaileys","id":"MAL-2026-20779","aliases":["GHSA-4wp7-5x59-rw7h"],"published":"2026-11-30T17:03:15Z","modified":"2026-12-01T07:23:17Z"}
+{"name":"kairo-bail-f3","id":"MAL-2026-21159","aliases":["GHSA-3hpj-fmwf-fvvg"],"versions":["7.0.0-rc13"],"published":"2026-12-06T00:06:12Z","modified":"2026-12-06T02:03:40Z"}
 {"name":"kaisarameen","id":"MAL-2025-171433","published":"2025-11-12T18:00:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kaisarazeshem","id":"MAL-2025-171434","published":"2025-11-12T18:00:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kaitlynrivera","id":"MAL-2025-171435","published":"2025-11-12T18:00:57Z","modified":"2026-10-02T05:38:49Z"}
@@ -198977,4 +198978,3 @@
 {"name":"tuti-lepet76-sukiwir","id":"MAL-2025-59014","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet82-riris","id":"MAL-2025-130699","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet97-sukiwir","id":"MAL-2025-59015","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-liwet26-sluey","id":"MAL-2025-50562","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}

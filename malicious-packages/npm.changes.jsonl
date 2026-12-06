@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-06T02:03:40Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15"],"published":"2026-12-03T02:45:02Z"}
+{"op":"upsert","modified":"2026-12-06T02:03:40Z","name":"kairo-bail-f3","id":"MAL-2026-21159","aliases":["GHSA-3hpj-fmwf-fvvg"],"versions":["7.0.0-rc13"],"published":"2026-12-06T00:06:12Z"}
 {"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"@travaxis/travaxis-motion-engine","id":"MAL-2026-21145","aliases":["GHSA-q257-385v-56jw"],"published":"2026-12-04T19:56:58Z"}
 {"op":"upsert","modified":"2026-12-04T22:50:34Z","name":"velnoric-schema-weaver","id":"MAL-2026-21146","aliases":["GHSA-8fpj-qc37-h6fr"],"published":"2026-12-04T19:56:58Z"}
 {"op":"upsert","modified":"2026-12-04T15:28:22Z","name":"@fliaping/cranibox-desktop-win32-x64","id":"MAL-2026-21131","aliases":["GHSA-f8pj-3c8m-pwrc"],"versions":["1.2.2-dev.383"],"published":"2026-12-04T08:04:29Z"}
@@ -160,7 +162,6 @@
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@csc-protocol/wireless-adaptive-core","id":"MAL-2026-20966","aliases":["GHSA-56g2-v6hh-ggg4"],"published":"2026-12-02T14:22:22Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@h1stealthy/gh046-npm-transfer-9421a2","id":"MAL-2026-20190","aliases":["GHSA-6m44-5jwh-4wwp"],"published":"2026-11-19T06:56:59Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@levra7/opencode-telegram-bot","id":"MAL-2026-20959","aliases":["GHSA-7wx6-gw76-92p7"],"published":"2026-12-02T11:48:30Z"}
-{"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.15"],"published":"2026-12-03T02:45:02Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@stackweave/www-ui-transition","id":"MAL-2026-20960","aliases":["GHSA-j2w2-252h-whqv"],"published":"2026-12-02T11:56:03Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@tjmlgd/svg","id":"MAL-2026-20982","aliases":["GHSA-wppj-g25h-cf9q"],"published":"2026-12-02T15:39:03Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"@vsxid/alya-baileys","id":"MAL-2026-20994","aliases":["GHSA-hp5p-h9rh-64vv"],"published":"2026-12-02T17:05:44Z"}
