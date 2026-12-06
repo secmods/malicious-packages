@@ -1,3 +1,11 @@
+{"name":"tuti-lepet43-miaww","id":"MAL-2025-91278","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet43-wekto","id":"MAL-2025-130698","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet5-riris","id":"MAL-2025-91279","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet55-miaww","id":"MAL-2025-91280","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet64-breki","id":"MAL-2025-75773","published":"2025-11-11T02:29:13Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet76-sukiwir","id":"MAL-2025-59014","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet82-riris","id":"MAL-2025-130699","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet97-sukiwir","id":"MAL-2025-59015","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet26-sluey","id":"MAL-2025-50562","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet47-miaww","id":"MAL-2025-117553","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-liwet70-breki","id":"MAL-2025-123717","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
@@ -11917,6 +11925,7 @@
 {"name":"watching-shazam-fury-of-the-gods-movie-online-on-free-at-the-home-free","id":"MAL-2024-3935","versions":["1.0.0"],"published":"2024-06-25T13:21:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"watchlist-widget","id":"MAL-2022-7046","aliases":["GHSA-q69w-xj8w-wc8m"],"published":"2022-06-20T20:23:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"watchman-search-ui","id":"MAL-2023-8443","aliases":["GHSA-2c4w-58jv-cx9p"],"published":"2023-11-04T03:40:48Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"watchmen-cli-win32-x64","id":"MAL-2026-21164","aliases":["GHSA-xxqg-p4jr-fqxx"],"versions":["3.2.1"],"published":"2026-12-06T18:17:33Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"water-assert-file-data-emulate","id":"MAL-2025-190237","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"water-await-kappa-byte-minify","id":"MAL-2025-190238","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"water-balance-serialize-omicron-deploy","id":"MAL-2025-190239","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}

@@ -7940,6 +7940,7 @@
 {"name":"@mimecast-ui/components","id":"MAL-2026-3507","aliases":["GHSA-hw2m-wxqw-r2xg"],"published":"2026-05-11T16:25:52Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@mimecast-ui/directory-sync","id":"MAL-2026-19987","aliases":["GHSA-269c-w973-vjw6"],"published":"2026-11-16T18:20:44Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@mimecast-ui/table-store","id":"MAL-2026-19988","aliases":["GHSA-4qgp-3687-j3v3"],"published":"2026-11-16T18:20:44Z","modified":"2026-11-16T20:42:45Z"}
+{"name":"@mineygg-core/libdave-rs-win32-x64-msvc","id":"MAL-2026-21165","aliases":["GHSA-wr27-6f77-r246"],"versions":["0.3.2"],"published":"2026-12-06T18:42:18Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"@mint-lib/notifications","id":"MAL-2025-2627","aliases":["GHSA-qv73-fv3f-j7rw","SNYK-JS-MINTLIBNOTIFICATIONS-9513241"],"published":"2025-03-25T07:03:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@mint-lib/query-client","id":"MAL-2025-2628","aliases":["GHSA-2p79-v8cw-27pm","SNYK-JS-MINTLIBQUERYCLIENT-9513240"],"published":"2025-03-25T07:03:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@mint-lib/routing-context","id":"MAL-2025-2629","aliases":["GHSA-8vhc-hm8m-g788","SNYK-JS-MINTLIBROUTINGCONTEXT-9513239"],"published":"2025-03-25T07:03:56Z","modified":"2026-10-02T05:38:49Z"}
@@ -10714,6 +10715,7 @@
 {"name":"@rsi-community/hub-client-app","id":"MAL-2026-5050","aliases":["GHSA-6rcg-q5qx-9qhp"],"published":"2026-05-29T22:02:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@rsi-community/hub-schema","id":"MAL-2026-3414","aliases":["GHSA-j83r-w4f8-v7m9"],"published":"2026-05-09T21:05:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@rsi-core-services/rsi-authorization-client","id":"MAL-2023-1544","aliases":["GHSA-g3xf-9h5w-h68x"],"published":"2023-08-22T04:52:54Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@rstackjs/cli-win32-ia32-msvc","id":"MAL-2026-21166","aliases":["GHSA-3wpg-gp42-hjj5"],"versions":["0.10.0"],"published":"2026-12-06T18:31:18Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"@ruaxbonz/tooltreovip","id":"MAL-2026-20412","versions":["1.0.1"],"published":"2026-11-23T23:13:50Z","modified":"2026-11-24T01:18:47Z"}
 {"name":"@rupahealth/design","id":"MAL-2025-5801","aliases":["GHSA-h3hw-566v-wmgr"],"published":"2025-07-06T19:47:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@rustore-web/config","id":"MAL-2023-1104","versions":["2.1.4"],"published":"2023-07-09T17:31:24Z","modified":"2026-10-02T05:38:49Z"}
@@ -11517,6 +11519,7 @@
 {"name":"@supera/asjnakwndlja","id":"MAL-2025-2235","aliases":["GHSA-cm2j-qxrx-c28q"],"published":"2025-02-23T05:58:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@supera/share","id":"MAL-2025-2236","aliases":["GHSA-993p-c4qf-55qx"],"published":"2025-02-23T05:58:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@supera/shared","id":"MAL-2025-1472","aliases":["GHSA-6gr9-vcm9-cfgv"],"published":"2025-02-19T15:55:42Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@superbased/observer-linux-arm64","id":"MAL-2026-21163","aliases":["GHSA-62pc-p5p9-w6h8"],"versions":["1.40.0"],"published":"2026-12-06T18:06:29Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"@superbet-group/allowances-js","id":"MAL-2023-57","aliases":["GHSA-fh8v-qrwj-85p8"],"published":"2023-02-09T00:26:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@superbet-group/betting.lib.payments","id":"MAL-2023-58","aliases":["GHSA-78p3-gjgg-xxx4"],"published":"2023-02-09T00:26:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@superbet-group/martech.lib.google-analytics","id":"MAL-2023-59","aliases":["GHSA-f6gj-w773-6qcc"],"published":"2023-02-09T00:26:23Z","modified":"2026-10-02T05:38:49Z"}
@@ -11569,6 +11572,7 @@
 {"name":"@suruj/scan-dog","id":"MAL-2026-20070","aliases":["GHSA-mr52-vq6q-4j64"],"published":"2026-11-17T17:17:11Z","modified":"2026-11-17T21:25:18Z"}
 {"name":"@suruj/tsc-p2p","id":"MAL-2026-20078","aliases":["GHSA-h3wg-5whf-3q6m"],"published":"2026-11-17T17:17:11Z","modified":"2026-11-17T21:25:18Z"}
 {"name":"@sw-commons-components/message-upsell","id":"MAL-2026-11452","aliases":["GHSA-8w99-rvcw-j7cf"],"published":"2026-07-31T23:46:42Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@swc/anyformat-image-win32-ia32-msvc","id":"MAL-2026-21167","aliases":["GHSA-pjv5-28mq-jqcv"],"versions":["0.2.0"],"published":"2026-12-06T18:39:57Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"@swenkerorg/accusantium-aut","id":"MAL-2025-42703","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@swenkerorg/cum-nostrum-hic","id":"MAL-2025-42704","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@swenkerorg/eveniet-alias","id":"MAL-2025-42705","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -12372,6 +12376,7 @@
 {"name":"@tribal-worldwide-london/fa-api-service","id":"MAL-2025-3803","aliases":["GHSA-jxjr-v87x-822j"],"published":"2025-05-15T14:32:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@tribal-worldwide-london/fa-loggerpoc","id":"MAL-2025-3787","versions":["2.0.0","70.0.1"],"published":"2025-05-14T14:11:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@tribe-digital/shopify-starter-theme","id":"MAL-2026-5664","aliases":["GHSA-6cc8-4vwg-c56v"],"published":"2026-06-11T13:54:40Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@triflarefox/rc-miner","id":"MAL-2026-21161","aliases":["GHSA-rjfx-69rp-h33x"],"versions":["1.0.0"],"published":"2026-12-06T14:10:17Z","modified":"2026-12-06T19:35:45Z"}
 {"name":"@trigo/atrix","id":"MAL-2025-190677","aliases":["GHSA-gp55-5fcm-xvp9"],"versions":["7.0.1"],"published":"2025-11-24T13:13:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@trigo/atrix-acl","id":"MAL-2025-190678","aliases":["GHSA-cmrc-89ch-44wj"],"versions":["4.0.2"],"published":"2025-11-24T13:02:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@trigo/atrix-elasticsearch","id":"MAL-2025-190759","aliases":["GHSA-q33f-82f4-cfhf"],"versions":["2.0.1"],"published":"2025-11-24T13:45:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -198970,11 +198975,3 @@
 {"name":"tuti-lepet19-riris","id":"MAL-2025-91277","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet23-miaww","id":"MAL-2025-117552","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet3-sluey","id":"MAL-2025-65683","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet43-miaww","id":"MAL-2025-91278","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet43-wekto","id":"MAL-2025-130698","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet5-riris","id":"MAL-2025-91279","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet55-miaww","id":"MAL-2025-91280","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet64-breki","id":"MAL-2025-75773","published":"2025-11-11T02:29:13Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet76-sukiwir","id":"MAL-2025-59014","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet82-riris","id":"MAL-2025-130699","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet97-sukiwir","id":"MAL-2025-59015","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
