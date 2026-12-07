@@ -10441,7 +10441,7 @@
 {"name":"@quantixfinance/tron","id":"MAL-2026-15855","versions":["1.0.0"],"published":"2026-09-03T15:52:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quantixfinance/ui","id":"MAL-2026-15856","versions":["1.0.0"],"published":"2026-09-03T15:51:39Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quantixfinance/wallet","id":"MAL-2026-15857","versions":["1.0.0"],"published":"2026-09-03T15:51:31Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15"],"published":"2026-12-03T02:45:02Z","modified":"2026-12-06T02:03:40Z"}
+{"name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15","0.5.17"],"published":"2026-12-03T02:45:02Z","modified":"2026-12-07T01:32:13Z"}
 {"name":"@quick-start-soft/quick-document-translator","id":"MAL-2025-190819","aliases":["GHSA-wjpv-3759-qmc5"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:55:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quick-start-soft/quick-git-clean-markdown","id":"MAL-2025-190820","aliases":["GHSA-c7cp-2wjp-3vg9"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:40:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@quick-start-soft/quick-markdown","id":"MAL-2025-190821","aliases":["GHSA-f5p2-8h9p-hw8w"],"versions":["1.4.2511142126"],"published":"2025-11-24T14:41:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -37260,6 +37260,8 @@
 {"name":"bodyfpvarser","id":"MAL-2022-1641","aliases":["GHSA-p49m-9q33-7735"],"published":"2022-08-19T03:55:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bodyfuel","id":"MAL-2025-15927","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"boehmtest","id":"MAL-2025-15928","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"boevtracker-backend","id":"MAL-2026-21169","versions":["99.0.0"],"published":"2026-12-06T21:11:22Z","modified":"2026-12-07T01:32:13Z"}
+{"name":"boevtracker-frontend","id":"MAL-2026-21170","versions":["99.0.0"],"published":"2026-12-06T21:23:03Z","modified":"2026-12-07T01:32:13Z"}
 {"name":"bogbuk","id":"MAL-2025-15929","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bohemiaa","id":"MAL-2025-15930","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bohr-web","id":"MAL-2025-42159","aliases":["GHSA-6vv7-cvwq-cpg2"],"published":"2025-09-06T10:41:01Z","modified":"2026-10-02T05:38:49Z"}
@@ -198972,6 +198974,3 @@
 {"name":"tuti-lengko93-sluey","id":"MAL-2025-65682","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet16-sluey","id":"MAL-2025-137434","published":"2025-11-11T22:56:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet17-sukiwir","id":"MAL-2025-59013","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet19-riris","id":"MAL-2025-91277","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet23-miaww","id":"MAL-2025-117552","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tuti-lepet3-sluey","id":"MAL-2025-65683","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
