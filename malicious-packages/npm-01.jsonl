@@ -1,3 +1,16 @@
+{"name":"tuti-lapis60-riris","id":"MAL-2025-130697","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lapis61-sukiwir","id":"MAL-2025-59011","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lapis77-breki","id":"MAL-2025-123716","published":"2025-11-11T20:11:48Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lapis83-sukiwir","id":"MAL-2025-59012","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lapis94-breki","id":"MAL-2025-75772","published":"2025-11-11T02:29:13Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lapis96-apidev","id":"MAL-2025-91276","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lengko14-sluey","id":"MAL-2025-65681","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lengko23-breki","id":"MAL-2025-50560","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lengko51-sukiwir","id":"MAL-2025-50561","published":"2025-11-10T04:05:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lengko55-sluey","id":"MAL-2025-137433","published":"2025-11-11T22:56:38Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lengko93-sluey","id":"MAL-2025-65682","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet16-sluey","id":"MAL-2025-137434","published":"2025-11-11T22:56:38Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tuti-lepet17-sukiwir","id":"MAL-2025-59013","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet19-riris","id":"MAL-2025-91277","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet23-miaww","id":"MAL-2025-117552","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tuti-lepet3-sluey","id":"MAL-2025-65683","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
@@ -11133,7 +11146,7 @@
 {"name":"vscode-tcf-debug","id":"MAL-2025-256","aliases":["GHSA-8r9c-pw5c-hr8x","SNYK-JS-VSCODETCFDEBUG-8648298"],"published":"2025-01-20T07:34:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vscode-test-web","id":"MAL-2026-6361","aliases":["GHSA-vxwh-gqjr-fxcw"],"published":"2026-06-24T01:17:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vscode-typescript-next","id":"MAL-2025-2584","aliases":["GHSA-v5xv-xv32-rccm"],"published":"2025-03-20T08:19:24Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"vscode-ui5-language-assistant","id":"MAL-2024-3834","aliases":["GHSA-87jp-j8wq-9p2w","GHSA-r6x6-85h3-39v6","SNYK-JS-VSCODEUI5LANGUAGEASSISTANT-5406406"],"published":"2024-06-25T13:19:26Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"vscode-ui5-language-assistant","id":"MAL-2024-3834","aliases":["GHSA-87jp-j8wq-9p2w","SNYK-JS-VSCODEUI5LANGUAGEASSISTANT-5406406"],"published":"2024-06-25T13:19:26Z","modified":"2026-12-07T10:39:21Z"}
 {"name":"vscode-vue","id":"MAL-2026-15894","aliases":["GHSA-5vjf-q259-p82j"],"published":"2026-09-03T16:53:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vscode-websearchforcopilot","id":"MAL-2025-5006","aliases":["GHSA-hxvf-cxg8-hv3x"],"published":"2025-06-17T09:10:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vscode-webview-common","id":"MAL-2025-5210","aliases":["GHSA-vxc5-p298-qjw8"],"published":"2025-06-20T10:50:16Z","modified":"2026-10-02T05:38:49Z"}
