@@ -6645,6 +6645,7 @@
 {"name":"py-cyrd","id":"MAL-2024-5630","aliases":["SNYK-PYTHON-PYCYRD-6513660"],"versions":["1.0.0"],"published":"2024-06-25T13:39:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-czrd","id":"MAL-2024-5631","aliases":["SNYK-PYTHON-PYCZRD-6513659"],"versions":["1.0.0"],"published":"2024-06-25T13:39:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-devoli-common","id":"MAL-2026-15693","versions":["999.999.999"],"published":"2026-08-24T16:13:45Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"py-dparsing","id":"MAL-2026-21188","versions":["3.3.4"],"published":"2026-12-07T14:16:52Z","modified":"2026-12-08T00:07:29Z"}
 {"name":"py-edccload","id":"MAL-2023-5081","published":"2023-02-27T02:48:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-edpip","id":"MAL-2023-5082","published":"2023-02-25T23:12:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-edpipcc","id":"MAL-2023-5083","published":"2023-02-26T20:18:15Z","modified":"2026-10-02T05:38:49Z"}
