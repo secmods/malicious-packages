@@ -1,3 +1,11 @@
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"aaaresultfetchx","id":"MAL-2026-21604"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"lambfetchx548811","id":"MAL-2026-21605"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"lambfetchx550961","id":"MAL-2026-21606"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"slnleaker5","id":"MAL-2026-21607"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"yardbreakerxqh1778552850","id":"MAL-2026-21608"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"yardxabc889","id":"MAL-2026-21609"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"zzsouthrunner","id":"MAL-2026-21610"}
+{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"zzwandshostyard","id":"MAL-2026-21611"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"uznex","id":"MAL-2026-21133","versions":["100.0.0","100.0.1","99.0.0"],"published":"2026-12-04T11:56:58Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"uznex-api","id":"MAL-2026-21155","versions":["100.0.0","100.0.1","100.0.2"],"published":"2026-12-04T23:38:16Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"uznex-api-doc","id":"MAL-2026-21134","versions":["100.0.0","100.0.1","100.0.2","99.0.0","99.0.1"],"published":"2026-12-04T11:57:08Z"}
