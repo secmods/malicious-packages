@@ -1,3 +1,15 @@
+{"name":"ts-ecro-helper","id":"MAL-2026-6204","aliases":["GHSA-pw67-28xc-x677"],"published":"2026-06-19T08:28:32Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-einkle","id":"MAL-2026-6524","aliases":["GHSA-mjcv-m7fg-mg8j"],"published":"2026-06-26T14:16:24Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-einkle-slot","id":"MAL-2026-6525","aliases":["GHSA-8cxx-rp6g-mcr9"],"published":"2026-06-26T14:15:58Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-elinter","id":"MAL-2026-6720","versions":["3.3.9"],"published":"2026-07-01T20:28:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-enum-helper","id":"MAL-2026-14015","aliases":["GHSA-7q63-6v9w-j7mf"],"published":"2026-08-13T15:48:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-escro","id":"MAL-2026-6319","aliases":["GHSA-5hm9-jj3m-6q76"],"published":"2026-06-23T16:11:18Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-escrow","id":"MAL-2026-6320","aliases":["GHSA-fjgh-3fjv-prm3"],"published":"2026-06-23T16:11:23Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-eslint-helper","id":"MAL-2026-6721","aliases":["GHSA-cr8h-v4vp-m4m8"],"published":"2026-07-01T20:28:12Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-eslint-jest","id":"MAL-2026-10076","aliases":["GHSA-r8h6-7hvm-3xcp"],"published":"2026-07-09T15:41:21Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-eslinter","id":"MAL-2026-6896","aliases":["GHSA-h269-vrf6-9f75"],"versions":["1.0.0"],"published":"2026-07-06T18:59:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-esys","id":"MAL-2026-6205","aliases":["GHSA-76f5-jq4m-cjc3"],"published":"2026-06-19T08:28:32Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ts-form-helpers","id":"MAL-2026-2872","versions":["1.0.1","1.0.10","1.0.11","1.0.12","1.0.13","1.0.15","1.0.16","1.0.17","1.0.18","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7","1.0.9"],"published":"2026-04-11T14:19:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ts-gaussian","id":"MAL-2025-47213","aliases":["GHSA-ffqw-mm5j-r493"],"versions":["3.0.5","3.0.6"],"published":"2025-09-15T23:54:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ts-genapi","id":"MAL-2022-6661","aliases":["GHSA-h5mc-5h2c-x37c"],"published":"2022-06-20T20:16:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ts-grok","id":"MAL-2026-6321","aliases":["GHSA-qp73-r9hh-6vq9"],"published":"2026-06-23T16:11:24Z","modified":"2026-10-02T05:38:49Z"}

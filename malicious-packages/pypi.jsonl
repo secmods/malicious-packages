@@ -5833,6 +5833,7 @@
 {"name":"opnesea","id":"MAL-2024-10097","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opnsea","id":"MAL-2024-10098","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oppenpyxl","id":"MAL-2023-1932","published":"2023-02-11T11:33:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"opsbase-utils","id":"MAL-2026-21737","versions":["0.1.0","0.2.0"],"published":"2026-12-09T21:27:42Z","modified":"2026-12-09T22:51:49Z"}
 {"name":"opshub","id":"MAL-2025-948","versions":["0.1"],"published":"2024-12-26T12:24:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opteinsm","id":"MAL-2024-10650","versions":["94.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"optext-python","id":"MAL-2025-6560","versions":["0.0.1"],"published":"2025-07-31T19:15:56Z","modified":"2026-10-02T05:38:49Z"}

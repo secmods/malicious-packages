@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"opsbase-utils","id":"MAL-2026-21737","versions":["0.1.0","0.2.0"],"published":"2026-12-09T21:27:42Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"personals","id":"MAL-2026-21599","versions":["1.1.1"],"published":"2026-12-08T12:09:50Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"weex-mcp","id":"MAL-2026-21600","versions":["0.1.0","0.1.1"],"published":"2026-12-08T12:42:50Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"py-dparsing","id":"MAL-2026-21188","versions":["3.3.4"],"published":"2026-12-07T14:16:52Z"}

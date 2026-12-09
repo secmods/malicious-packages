@@ -1,3 +1,15 @@
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@crewx/doc","id":"MAL-2026-21735","aliases":["GHSA-vgm6-55gw-5g7r"],"versions":["0.9.1-dev.9"],"published":"2026-12-09T12:54:44Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@qamarlynx/agent-skill-scanner","id":"MAL-2026-21738","aliases":["GHSA-5vr5-g5c4-fjhx"],"versions":["0.1.0"],"published":"2026-12-09T22:04:08Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@scanx-sec/rules","id":"MAL-2026-21734","aliases":["GHSA-g57c-wphx-39x4"],"versions":["0.1.0"],"published":"2026-12-09T09:57:26Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m-snackager-clean","id":"MAL-2026-21739","versions":["1.0.0"],"published":"2026-12-09T22:34:32Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m-snackager-clean2","id":"MAL-2026-21740","versions":["1.0.0"],"published":"2026-12-09T22:33:57Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m-snackager-probe","id":"MAL-2026-21741","versions":["1.0.0","1.0.1"],"published":"2026-12-09T22:34:04Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m2-probe-late","id":"MAL-2026-21742","versions":["1.0.0"],"published":"2026-12-09T22:34:11Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m2-snackager-probe","id":"MAL-2026-21743","versions":["1.0.0"],"published":"2026-12-09T22:34:19Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"poi-plugin-onekey-assistant","id":"MAL-2026-21736","aliases":["GHSA-ccc3-mq3g-62gf"],"versions":["1.0.0-beta.10"],"published":"2026-12-09T12:31:51Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"quiet-lantern-741e","id":"MAL-2026-21744","versions":["1.0.0"],"published":"2026-12-09T22:31:38Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"quiet-lantern-b4f6","id":"MAL-2026-21745","versions":["1.0.0"],"published":"2026-12-09T22:31:48Z"}
+{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"quiet-lantern-e9db","id":"MAL-2026-21746","versions":["1.0.0"],"published":"2026-12-09T22:31:57Z"}
 {"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15","0.5.17","0.5.21","0.5.22","0.5.23","0.5.24","0.5.26"],"published":"2026-12-03T02:45:02Z"}
 {"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"dsh-completion-traffic-light","id":"MAL-2026-21733","aliases":["GHSA-8pwc-hr97-cxc4"],"versions":["1.0.5"],"published":"2026-12-09T01:36:24Z"}
 {"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"regex-linter","id":"MAL-2026-21732","versions":["12.0.0"],"published":"2026-12-08T23:50:19Z"}
