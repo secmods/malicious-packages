@@ -1,3 +1,6 @@
+{"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15","0.5.17","0.5.21","0.5.22","0.5.23","0.5.24","0.5.26"],"published":"2026-12-03T02:45:02Z"}
+{"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"dsh-completion-traffic-light","id":"MAL-2026-21733","aliases":["GHSA-8pwc-hr97-cxc4"],"versions":["1.0.5"],"published":"2026-12-09T01:36:24Z"}
+{"op":"upsert","modified":"2026-12-09T07:16:25Z","name":"regex-linter","id":"MAL-2026-21732","versions":["12.0.0"],"published":"2026-12-08T23:50:19Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@adaptive-security/common","id":"MAL-2026-21625","aliases":["GHSA-hfj5-8m2j-v74r"],"published":"2026-12-08T20:53:24Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@adaptive_security/common","id":"MAL-2026-21626","aliases":["GHSA-4g4c-qvhh-44pc"],"published":"2026-12-08T20:53:24Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@adaptivesecurity/common","id":"MAL-2026-21627","aliases":["GHSA-pg24-5jqm-gf4h"],"published":"2026-12-08T20:53:24Z"}
@@ -141,7 +144,6 @@
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@oktz/curve25519-linux-arm64-musl","id":"MAL-2026-21571","aliases":["GHSA-2g2w-wvhv-c4h9"],"published":"2026-12-08T00:24:46Z"}
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@oktz/curve25519-linux-x64-gnu","id":"MAL-2026-21572","aliases":["GHSA-w538-26c2-cw2h"],"published":"2026-12-08T00:24:46Z"}
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@oktz/curve25519-linux-x64-musl","id":"MAL-2026-21573","aliases":["GHSA-3c9j-wffw-7vwf"],"published":"2026-12-08T00:24:46Z"}
-{"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@querying/sneaky-win32-x64","id":"MAL-2026-21002","aliases":["GHSA-rv7m-phxv-3xcr"],"versions":["0.5.14","0.5.15","0.5.17","0.5.21","0.5.23","0.5.24"],"published":"2026-12-03T02:45:02Z"}
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@rafaellxd/cfsolve","id":"MAL-2026-21574","aliases":["GHSA-w22v-c52j-pv3x"],"published":"2026-12-08T00:15:00Z"}
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@selfpentest/bin-confusion","id":"MAL-2026-17292","aliases":["GHSA-6w3f-6xjx-fhf6"],"published":"2026-09-29T22:12:09Z"}
 {"op":"upsert","modified":"2026-12-08T11:26:09Z","name":"@selfpentest/bundled-lies","id":"MAL-2026-21575","aliases":["GHSA-r47q-8865-pr34"],"published":"2026-12-07T23:56:00Z"}
