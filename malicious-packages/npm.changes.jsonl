@@ -1,5 +1,7 @@
+{"op":"upsert","modified":"2026-12-10T10:55:02Z","name":"@marwan58/oly-cli","id":"MAL-2026-21747","versions":["0.1.0"],"published":"2026-12-09T22:57:58Z"}
+{"op":"upsert","modified":"2026-12-10T10:55:02Z","name":"@qamarlynx/agent-skill-scanner","id":"MAL-2026-21738","aliases":["GHSA-5vr5-g5c4-fjhx"],"versions":["0.1.0","0.1.1"],"published":"2026-12-09T22:04:08Z"}
+{"op":"upsert","modified":"2026-12-10T10:55:02Z","name":"b4n1-audit","id":"MAL-2026-21748","aliases":["GHSA-84xf-82x2-m8g6"],"versions":["0.3.3"],"published":"2026-12-10T09:19:41Z"}
 {"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@crewx/doc","id":"MAL-2026-21735","aliases":["GHSA-vgm6-55gw-5g7r"],"versions":["0.9.1-dev.9"],"published":"2026-12-09T12:54:44Z"}
-{"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@qamarlynx/agent-skill-scanner","id":"MAL-2026-21738","aliases":["GHSA-5vr5-g5c4-fjhx"],"versions":["0.1.0"],"published":"2026-12-09T22:04:08Z"}
 {"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"@scanx-sec/rules","id":"MAL-2026-21734","aliases":["GHSA-g57c-wphx-39x4"],"versions":["0.1.0"],"published":"2026-12-09T09:57:26Z"}
 {"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m-snackager-clean","id":"MAL-2026-21739","versions":["1.0.0"],"published":"2026-12-09T22:34:32Z"}
 {"op":"upsert","modified":"2026-12-09T22:51:49Z","name":"lane-m-snackager-clean2","id":"MAL-2026-21740","versions":["1.0.0"],"published":"2026-12-09T22:33:57Z"}
