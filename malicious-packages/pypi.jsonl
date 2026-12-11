@@ -453,6 +453,7 @@
 {"name":"axiom-dragon-xyz","id":"MAL-2026-19289","versions":["1.0.4"],"published":"2026-11-13T20:29:40Z","modified":"2026-11-13T23:59:17Z"}
 {"name":"axonify","id":"MAL-2025-191688","versions":["1.0","10.0","6.2","7.6","8.0","8.5","9.0"],"published":"2025-03-18T09:49:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"azerty123","id":"MAL-2024-4789","versions":["0.0.1"],"published":"2024-06-25T13:32:35Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"azio-perti","id":"MAL-2026-21766","versions":["1.0.0"],"published":"2026-12-10T20:27:00Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"azure-ai-agentserver-githubcopilot","id":"MAL-2026-2831","versions":["0.0.1","0.0.2"],"published":"2026-04-17T07:53:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"azure-eventhub-checkpointstoretable","id":"MAL-2026-1985","versions":["9.9.9"],"published":"2026-03-20T10:28:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"azure-iothub-service-client","id":"MAL-2025-41622","versions":["1.3.5"],"published":"2025-08-28T07:10:39Z","modified":"2026-10-02T05:38:49Z"}
@@ -3491,6 +3492,7 @@
 {"name":"greater-than","id":"MAL-2025-41681","versions":["10.0.5"],"published":"2025-07-28T19:01:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"greensadway","id":"MAL-2025-6519","versions":["0.1"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"greeter-pro-test","id":"MAL-2026-766","versions":["1.0.0"],"published":"2026-02-05T16:40:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"greeting-color","id":"MAL-2026-21750","versions":["1.8"],"published":"2026-12-10T15:07:26Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"gridifies","id":"MAL-2025-193012","versions":["1.0.2"],"published":"2026-02-06T14:04:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"gridifys","id":"MAL-2026-732","versions":["1.0.2"],"published":"2026-02-04T07:29:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"grokwrapper","id":"MAL-2026-811","versions":["0.1.0","0.2.0"],"published":"2026-02-08T10:34:16Z","modified":"2026-10-02T05:38:49Z"}
@@ -3498,6 +3500,7 @@
 {"name":"groq-mcp","id":"MAL-2025-6007","versions":["0.0.1","9.9.9"],"published":"2025-07-18T12:26:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"groq-ppe-pkg","id":"MAL-2026-913","versions":["1.0.0"],"published":"2026-02-16T07:09:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"grpc-google-bigtable-v2","id":"MAL-2025-4665","versions":["0.11.99"],"published":"2024-09-06T11:29:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"gs-quant-auth","id":"MAL-2026-21770","versions":["4.8.0"],"published":"2026-12-10T21:01:43Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"gt-tester-exp-profiler-exp-00000015","id":"MAL-2026-4752","versions":["1.0.0"],"published":"2026-05-22T08:27:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"gt-tester-exp-profiler-exp-00000017","id":"MAL-2026-4753","versions":["1.0.0"],"published":"2026-05-22T08:57:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"gtipython","id":"MAL-2023-1875","published":"2023-02-11T12:33:07Z","modified":"2026-10-02T05:38:49Z"}
@@ -6649,6 +6652,7 @@
 {"name":"py-devoli-common","id":"MAL-2026-15693","versions":["999.999.999"],"published":"2026-08-24T16:13:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-dparsing","id":"MAL-2026-21188","versions":["3.3.4"],"published":"2026-12-07T14:16:52Z","modified":"2026-12-08T00:07:29Z"}
 {"name":"py-edccload","id":"MAL-2023-5081","published":"2023-02-27T02:48:13Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"py-edge-telemetry","id":"MAL-2026-21767","versions":["0.1.0","0.1.1"],"published":"2026-12-10T20:22:07Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"py-edpip","id":"MAL-2023-5082","published":"2023-02-25T23:12:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-edpipcc","id":"MAL-2023-5083","published":"2023-02-26T20:18:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-edproof","id":"MAL-2023-5084","published":"2023-02-25T16:51:05Z","modified":"2026-10-02T05:38:49Z"}
@@ -11604,6 +11608,7 @@
 {"name":"vfsrcetest","id":"MAL-2025-4257","versions":["1.1"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vibrant","id":"MAL-2023-8770","versions":["1.0.0"],"published":"2023-12-25T22:45:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vielcord","id":"MAL-2025-47510","versions":["0.0.7.5"],"published":"2025-09-22T02:12:23Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"vilok-pilak","id":"MAL-2026-21768","versions":["1.0.0"],"published":"2026-12-10T20:27:26Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"vinted-mocked-apis","id":"MAL-2026-17943","versions":["99.0.0"],"published":"2026-10-19T15:36:16Z","modified":"2026-10-19T15:57:19Z"}
 {"name":"viplotlib","id":"MAL-2024-11744","versions":["1.0.0","1.0.1"],"published":"2024-10-03T15:11:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"virtualcc","id":"MAL-2023-7815","published":"2023-02-24T23:09:11Z","modified":"2026-10-02T05:38:49Z"}
@@ -11917,6 +11922,7 @@
 {"name":"wei516-tpa","id":"MAL-2025-191931","versions":["0.1.4","0.1.5","0.1.6"],"published":"2025-11-06T15:58:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"weorewfoi2393","id":"MAL-2025-192993","versions":["1.0.0"],"published":"2025-12-31T11:52:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"werb3","id":"MAL-2024-10214","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"werty-kila","id":"MAL-2026-21769","versions":["1.0.0"],"published":"2026-12-10T20:27:16Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"wesbocket-client","id":"MAL-2023-2415","published":"2023-02-11T11:21:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wesbockets","id":"MAL-2023-2416","published":"2023-02-09T19:18:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wesocket-client","id":"MAL-2023-2417","published":"2023-02-11T11:24:06Z","modified":"2026-10-02T05:38:49Z"}
@@ -12132,6 +12138,7 @@
 {"name":"zmaker","id":"MAL-2025-191943","versions":["1.0.3","1.0.4"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"znomig","id":"MAL-2024-6258","versions":["1.0.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zorosnitro","id":"MAL-2024-6259","versions":["1.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"zotero-mcp-server","id":"MAL-2026-21771","versions":["0.18.1"],"published":"2026-12-10T23:30:33Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"zproxy","id":"MAL-2024-6260","aliases":["SNYK-PYTHON-ZPROXY-5295974"],"versions":["1.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zproxy2","id":"MAL-2024-6261","aliases":["SNYK-PYTHON-ZPROXY2-5295975"],"versions":["1.0"],"published":"2024-06-25T13:44:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zscaner","id":"MAL-2025-191944","versions":["1.2.0","1.3.0"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
