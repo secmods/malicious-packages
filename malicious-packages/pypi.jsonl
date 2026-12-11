@@ -12138,7 +12138,7 @@
 {"name":"zmaker","id":"MAL-2025-191943","versions":["1.0.3","1.0.4"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"znomig","id":"MAL-2024-6258","versions":["1.0.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zorosnitro","id":"MAL-2024-6259","versions":["1.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"zotero-mcp-server","id":"MAL-2026-21771","versions":["0.18.1"],"published":"2026-12-10T23:30:33Z","modified":"2026-12-11T03:58:33Z"}
+{"name":"zotero-mcp-server","id":"MAL-2026-21771","versions":["0.18.1"],"published":"2026-12-10T00:00:00Z","modified":"2026-12-11T20:26:51Z"}
 {"name":"zproxy","id":"MAL-2024-6260","aliases":["SNYK-PYTHON-ZPROXY-5295974"],"versions":["1.0"],"published":"2024-06-25T13:44:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zproxy2","id":"MAL-2024-6261","aliases":["SNYK-PYTHON-ZPROXY2-5295975"],"versions":["1.0"],"published":"2024-06-25T13:44:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zscaner","id":"MAL-2025-191944","versions":["1.2.0","1.3.0"],"published":"2025-04-20T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
