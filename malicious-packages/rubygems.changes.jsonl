@@ -1,3 +1,13 @@
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"bilderlings","id":"MAL-2026-21784","versions":["0.1.0"],"published":"2026-12-12T07:41:57Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"bilderlingspay","id":"MAL-2026-21785","versions":["0.1.0"],"published":"2026-12-12T07:42:37Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"imap_authenticate","id":"MAL-2026-21786","versions":["0.1.0"],"published":"2026-12-12T07:41:49Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"recurring_tasks","id":"MAL-2026-21787","versions":["0.1.0"],"published":"2026-12-12T07:42:30Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"redmica_s3","id":"MAL-2026-21788","versions":["0.1.0"],"published":"2026-12-12T07:41:41Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"redmine_custom_workflows","id":"MAL-2026-21789","versions":["0.1.0"],"published":"2026-12-12T07:42:23Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"redmine_datetime_field","id":"MAL-2026-21790","versions":["0.1.0"],"published":"2026-12-12T07:42:03Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"redmine_omniauth_google","id":"MAL-2026-21791","versions":["0.1.0"],"published":"2026-12-12T07:42:16Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"redmine_slack","id":"MAL-2026-21792","versions":["0.1.0"],"published":"2026-12-12T07:42:44Z"}
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"tillo","id":"MAL-2026-21793","versions":["99.0.0"],"published":"2026-12-12T07:42:10Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"aaaresultfetchx","id":"MAL-2026-21604"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"lambfetchx548811","id":"MAL-2026-21605"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"lambfetchx550961","id":"MAL-2026-21606"}

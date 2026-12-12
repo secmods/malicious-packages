@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"argus-fim","id":"MAL-2026-21795","versions":["1.1.0","1.2.0","1.3.0"],"published":"2026-12-12T09:37:37Z"}
 {"op":"upsert","modified":"2026-12-11T20:26:51Z","name":"zotero-mcp-server","id":"MAL-2026-21771","versions":["0.18.1"],"published":"2026-12-10T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-11T03:58:33Z","name":"azio-perti","id":"MAL-2026-21766","versions":["1.0.0"],"published":"2026-12-10T20:27:00Z"}
 {"op":"upsert","modified":"2026-12-11T03:58:33Z","name":"greeting-color","id":"MAL-2026-21750","versions":["1.8"],"published":"2026-12-10T15:07:26Z"}

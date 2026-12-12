@@ -664,6 +664,8 @@
 {"name":"biindler","id":"MAL-2026-16598","versions":["1.0.0","1.0.2586"],"published":"2026-09-22T16:13:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"biiundler","id":"MAL-2026-16599","versions":["1.0.0","1.0.69433"],"published":"2026-09-22T16:13:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bijndler","id":"MAL-2026-16600","versions":["1.0.0","1.0.75874"],"published":"2026-09-22T16:13:45Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bilderlings","id":"MAL-2026-21784","versions":["0.1.0"],"published":"2026-12-12T07:41:57Z","modified":"2026-12-12T10:48:30Z"}
+{"name":"bilderlingspay","id":"MAL-2026-21785","versions":["0.1.0"],"published":"2026-12-12T07:42:37Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"bilundler","id":"MAL-2026-16601","versions":["1.0.0","1.0.46618"],"published":"2026-09-22T16:13:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bimdler","id":"MAL-2026-16602","versions":["1.0.0","1.0.88477"],"published":"2026-09-22T16:13:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bin-search","id":"MAL-2024-6778","versions":["0.1"],"published":"2024-06-25T13:49:46Z","modified":"2026-10-02T05:38:49Z"}
@@ -1743,6 +1745,7 @@
 {"name":"idleprobezz001177","id":"MAL-2026-7777","aliases":["GHSA-hq4r-qf9x-2962"],"versions":["0.0.1"],"published":"2026-07-07T11:53:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ie18u","id":"MAL-2026-20635","modified":"2026-11-26T15:55:05Z"}
 {"name":"ike-artifactory-ruby","id":"MAL-2026-10913","versions":["90002.0"],"published":"2026-07-20T10:14:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"imap_authenticate","id":"MAL-2026-21786","versions":["0.1.0"],"published":"2026-12-12T07:41:49Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"indonesian-province","id":"MAL-2024-6946","aliases":["GHSA-q95g-x5wp-j4mj"],"versions":["0.0.2"],"published":"2024-06-25T13:51:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"injecthack1778550335","id":"MAL-2026-7778","aliases":["GHSA-rhvc-cmwv-v588"],"versions":["0.0.1"],"published":"2026-07-07T11:53:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"injectwanfoo","id":"MAL-2026-7779","aliases":["GHSA-m8qc-qjm6-fqq9"],"versions":["0.0.2"],"published":"2026-07-07T11:53:55Z","modified":"2026-10-02T05:38:49Z"}
@@ -2711,7 +2714,13 @@
 {"name":"rbi-central","id":"MAL-2024-7010","aliases":["GHSA-6wr8-q54r-mxx9"],"versions":["0.0.2"],"published":"2024-06-25T13:52:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"reaker","id":"MAL-2026-20641","modified":"2026-11-26T15:55:05Z"}
 {"name":"rechargeapps","id":"MAL-2026-20137","versions":["999.0.0"],"published":"2026-11-18T20:26:52Z","modified":"2026-11-18T20:57:01Z"}
+{"name":"recurring_tasks","id":"MAL-2026-21787","versions":["0.1.0"],"published":"2026-12-12T07:42:30Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"redis_connectable","id":"MAL-2025-192916","aliases":["GHSA-jcpm-3wq9-c6g9"],"versions":["90002.0"],"published":"2025-12-23T08:41:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"redmica_s3","id":"MAL-2026-21788","versions":["0.1.0"],"published":"2026-12-12T07:41:41Z","modified":"2026-12-12T10:48:30Z"}
+{"name":"redmine_custom_workflows","id":"MAL-2026-21789","versions":["0.1.0"],"published":"2026-12-12T07:42:23Z","modified":"2026-12-12T10:48:30Z"}
+{"name":"redmine_datetime_field","id":"MAL-2026-21790","versions":["0.1.0"],"published":"2026-12-12T07:42:03Z","modified":"2026-12-12T10:48:30Z"}
+{"name":"redmine_omniauth_google","id":"MAL-2026-21791","versions":["0.1.0"],"published":"2026-12-12T07:42:16Z","modified":"2026-12-12T10:48:30Z"}
+{"name":"redmine_slack","id":"MAL-2026-21792","versions":["0.1.0"],"published":"2026-12-12T07:42:44Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"referral-candy","id":"MAL-2024-7011","aliases":["GHSA-5mm4-8xhr-gqqp"],"versions":["0.1.0"],"published":"2024-06-25T13:52:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"req-throttle-mini","id":"MAL-2026-17568","published":"2026-10-05T06:47:45Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"request-guard","id":"MAL-2026-17569","published":"2026-10-05T06:48:11Z","modified":"2026-10-11T03:39:29Z"}
@@ -3282,6 +3291,7 @@
 {"name":"testtmp993","id":"MAL-2026-8992","aliases":["GHSA-j58h-ccjj-pjqj"],"versions":["0.0.1"],"published":"2026-07-07T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"testwandyg3hook","id":"MAL-2026-8993","aliases":["GHSA-vj86-q9f9-93pv"],"versions":["0.0.1"],"published":"2026-07-07T12:05:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"throttle-requests","id":"MAL-2026-17570","published":"2026-10-05T06:48:02Z","modified":"2026-10-11T03:39:29Z"}
+{"name":"tillo","id":"MAL-2026-21793","versions":["99.0.0"],"published":"2026-12-12T07:42:10Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"tiny-max-box","id":"MAL-2026-15783","versions":["0.0.1"],"published":"2026-08-24T16:16:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tiny-max-gem","id":"MAL-2026-15784","versions":["0.0.1"],"published":"2026-08-24T16:16:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tiny-pro-lib","id":"MAL-2026-15785","versions":["0.0.1"],"published":"2026-08-24T16:16:02Z","modified":"2026-10-02T05:38:49Z"}

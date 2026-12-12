@@ -18195,6 +18195,7 @@
 {"name":"@zapier/zapier-sdk","id":"MAL-2025-190648","aliases":["GHSA-hxq5-5w35-rmpp"],"versions":["0.15.5","0.15.6","0.15.7"],"published":"2025-11-24T11:25:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zarafront/lib-zds","id":"MAL-2024-8838","aliases":["GHSA-j325-j3fc-vvcr"],"versions":["99.50.55"],"published":"2024-09-08T17:03:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zaxius/baileys","id":"MAL-2026-18683","aliases":["GHSA-r483-947g-9m35"],"published":"2026-10-26T00:00:00Z","modified":"2026-11-19T10:50:35Z"}
+{"name":"@zebbern/hacktricks-mcp","id":"MAL-2026-21794","aliases":["GHSA-pwmf-wpm2-3jgm"],"versions":["0.3.2"],"published":"2026-12-12T08:27:28Z","modified":"2026-12-12T10:48:30Z"}
 {"name":"@zecho/baileys-mod","id":"MAL-2026-2228","aliases":["GHSA-887f-wrq6-j685"],"published":"2026-03-26T00:57:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zecho/libsignal","id":"MAL-2026-2229","aliases":["GHSA-53rc-g3gw-946r"],"published":"2026-03-26T00:57:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@zener-soft-consulting/ab-webcomponents-library","id":"MAL-2025-3485","aliases":["GHSA-g549-p8pf-75gj","SNYK-JS-ZENERSOFTCONSULTINGABWEBCOMPONENTSLIBRARY-9833944"],"published":"2025-04-28T05:29:08Z","modified":"2026-10-02T05:38:49Z"}
@@ -198795,4 +198796,3 @@
 {"name":"trycourier","id":"MAL-2022-6659","aliases":["GHSA-q2fw-vw3h-r9rp"],"published":"2022-08-17T06:26:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tryingsomethingnewonnpm","id":"MAL-2025-37247","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trytyr","id":"MAL-2025-37248","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tryui-nurtyu-acce","id":"MAL-2025-179275","published":"2025-11-12T19:18:14Z","modified":"2026-10-02T05:38:49Z"}
