@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-13T02:27:35Z","name":"anthropic-utils","id":"MAL-2026-21797","versions":["0.28.1","0.28.2"],"published":"2026-12-12T22:37:21Z"}
+{"op":"upsert","modified":"2026-12-13T02:27:35Z","name":"claude-utils","id":"MAL-2026-21798","versions":["1.0.0","1.0.2","1.0.3"],"published":"2026-12-12T22:40:12Z"}
 {"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"argus-fim","id":"MAL-2026-21795","versions":["1.1.0","1.2.0","1.3.0"],"published":"2026-12-12T09:37:37Z"}
 {"op":"upsert","modified":"2026-12-11T20:26:51Z","name":"zotero-mcp-server","id":"MAL-2026-21771","versions":["0.18.1"],"published":"2026-12-10T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-11T03:58:33Z","name":"azio-perti","id":"MAL-2026-21766","versions":["1.0.0"],"published":"2026-12-10T20:27:00Z"}

@@ -1,4 +1,6 @@
-{"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"@zebbern/hacktricks-mcp","id":"MAL-2026-21794","aliases":["GHSA-pwmf-wpm2-3jgm"],"versions":["0.3.2"],"published":"2026-12-12T08:27:28Z"}
+{"op":"upsert","modified":"2026-12-13T02:27:35Z","name":"@piezas/mock-win32-x64","aliases":["GHSA-4vhx-6c2m-55hv"],"versions":["0.1.0"],"published":"2026-12-13T02:19:58Z"}
+{"op":"upsert","modified":"2026-12-13T02:27:35Z","name":"@yoonseoklee/lac","id":"MAL-2026-21796","aliases":["GHSA-xvpp-4q24-p64r"],"versions":["1.4.2"],"published":"2026-12-12T18:27:07Z"}
+{"op":"upsert","modified":"2026-12-13T02:27:35Z","name":"@zebbern/hacktricks-mcp","id":"MAL-2026-21794","aliases":["GHSA-pwmf-wpm2-3jgm"],"versions":["0.3.2","0.3.6"],"published":"2026-12-12T08:27:28Z"}
 {"op":"upsert","modified":"2026-12-11T20:26:51Z","name":"@asukaaaa/baileys","id":"MAL-2026-21773","versions":["1.0.0","1.0.1"]}
 {"op":"upsert","modified":"2026-12-11T20:26:51Z","name":"@dyyxyzz/baileys","id":"MAL-2026-20804","aliases":["GHSA-w885-95cv-5gh4"],"published":"2026-11-06T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-11T20:26:51Z","name":"@dyyxyzz/baileys-mod","id":"MAL-2026-20805","aliases":["GHSA-8hj4-pp6g-jrj2"],"published":"2026-11-06T00:00:00Z"}
