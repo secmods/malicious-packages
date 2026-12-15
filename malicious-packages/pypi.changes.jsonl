@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"asyn-scan","id":"MAL-2026-21911","versions":["1.4.0","1.4.1","1.4.2","1.4.3"],"published":"2026-12-15T14:54:12Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"tickmetric","id":"MAL-2026-21912","versions":["1.0"],"published":"2026-12-15T16:59:05Z"}
 {"op":"delete","modified":"2026-12-14T06:50:40Z","name":"argus-fim"}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"lib-python-v1-7","id":"MAL-2026-21815","versions":["1.7.1"],"published":"2026-12-13T19:55:04Z"}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"miloco","id":"MAL-2026-21816","versions":["99.0.0"],"published":"2026-12-13T20:43:56Z"}

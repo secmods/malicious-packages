@@ -1,3 +1,21 @@
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@appthreat/parsa-darwin-x64","id":"MAL-2026-21812","aliases":["GHSA-w463-4672-x897"],"versions":["2.0.3","2.0.4"],"published":"2026-12-13T18:03:48Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@dead.internet.company/hal-assistant","id":"MAL-2026-21828","aliases":["GHSA-3qrx-gggc-6rv4"],"published":"2026-12-15T20:31:04Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@dead.internet.company/llm-redteam-fuzzer","id":"MAL-2026-21914","aliases":["GHSA-v2jh-p2cm-8vm9"],"published":"2026-12-15T20:31:04Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@dekzypedia/baileys","id":"MAL-2026-21906","versions":["7.0.0-dekzy.6","7.2.1-dekzy.1"],"published":"2026-12-13T15:56:28Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@depaynika/baileys","id":"MAL-2026-21621","versions":["2.0.1","2.0.2","2.0.3","2.0.5","2.0.6","2.0.7"],"published":"2026-12-06T09:10:53Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@dongdev/fca-unofficial","id":"MAL-2026-21845","aliases":["GHSA-9x74-jqxc-vx35"],"published":"2026-12-12T12:15:00Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@onecrew/lite-win32-x64","id":"MAL-2026-21913","aliases":["GHSA-9hq7-pf57-p2mq"],"versions":["0.9.23"],"published":"2026-12-15T18:23:13Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@realtimex/signals-pp-cli-darwin-arm64","id":"MAL-2026-21910","aliases":["GHSA-vv88-9j4f-qm43"],"versions":["0.2.39"],"published":"2026-12-15T06:08:13Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@skyzdev/baileys","id":"MAL-2026-21907","versions":["2.0.6","2.0.7"],"published":"2026-12-13T16:41:14Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@skyzhee-baileys/baileys","id":"MAL-2026-21908","versions":["2.0.5","2.0.6"],"published":"2026-12-13T16:38:35Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@ttsc/graph-darwin-arm64","id":"MAL-2026-21803","aliases":["GHSA-74rj-pf8x-frv3"],"versions":["0.39.8","0.40.2"],"published":"2026-12-13T12:54:10Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@xzips/baileyz","id":"MAL-2026-21181","versions":["1.2.0","1.2.1","1.2.2","1.2.5"],"published":"2026-12-04T05:50:28Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@yassinsan/fca","id":"MAL-2026-21847","aliases":["GHSA-p4wx-9hmq-59xp"],"published":"2026-12-12T12:15:00Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"@yoonseoklee/lac","id":"MAL-2026-21796","aliases":["GHSA-xvpp-4q24-p64r"],"versions":["1.4.1","1.4.2","1.4.3","1.4.8"],"published":"2026-12-12T18:27:07Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"dsh-volcengine-provider","id":"MAL-2026-18374","aliases":["GHSA-8hr2-m7vq-fhpg"],"versions":["0.2.11","0.2.3","0.2.5","0.2.7","0.2.8"],"published":"2026-10-29T09:28:33Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"email-template-generator","id":"MAL-2026-21909","versions":["1.1.0","1.1.1","1.1.2","1.1.3","1.1.4"]}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"fca-mmtat","id":"MAL-2026-21840","aliases":["GHSA-j4qj-4mmp-j69q"],"published":"2026-12-12T12:15:00Z"}
+{"op":"upsert","modified":"2026-12-15T22:26:54Z","name":"socketon","id":"MAL-2026-21905","versions":["0.30.6","0.30.7","0.31.0","1.31.2-rc","1.6.4","1.6.5","1.7.0","1.7.1","1.7.3","1.7.4","1.7.5","1.7.6","1.7.7","1.7.8","1.7.9","1.8.0","1.8.1","1.8.10","1.8.11","1.8.12","1.8.13","1.8.14","1.8.15","1.8.16","1.8.17","1.8.2","1.8.20","1.8.22","1.8.23","1.8.24","1.8.25","1.8.26","1.8.27","1.8.28","1.8.29","1.8.3","1.8.32","1.8.4","1.8.5","1.8.6","1.8.7","1.8.9"],"published":"2026-12-13T12:25:47Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"0zmucx_mtb","id":"MAL-2026-21852","aliases":["GHSA-6739-cqh9-33cc"],"published":"2026-12-14T17:21:28Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@0xff-ai/ael-darwin-arm64","id":"MAL-2026-21871","aliases":["GHSA-mjm7-prwf-rx4m"],"versions":["0.2.0"],"published":"2026-12-14T18:57:05Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@artzen/uibox","id":"MAL-2026-21844","aliases":["GHSA-hh8x-9pp5-cpq6"],"published":"2026-12-14T14:41:51Z"}
@@ -11,7 +29,6 @@
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@danielparker04051997/zzqxv-new-pkg-1796884949","id":"MAL-2026-21834","aliases":["GHSA-h782-p36q-v9cj"],"published":"2026-12-14T13:21:44Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@dcl-regenesislabs/bevy-headless-server-darwin-x64","id":"MAL-2026-21817","aliases":["GHSA-ff67-9mcm-2ffq"],"versions":["0.1.0-48874191413.commit-71e7f19","0.1.0-49136094955.commit-93b7eef","0.1.0-49156024318.commit-b9e6273"],"published":"2026-12-14T02:15:16Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@dcloude/baileys","id":"MAL-2026-20951","aliases":["GHSA-97ff-p4fw-9xpj"],"published":"2026-10-13T15:33:53Z"}
-{"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@dongdev/fca-unofficial","id":"MAL-2026-21845","aliases":["GHSA-9x74-jqxc-vx35"],"published":"2026-12-14T16:13:29Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@exchangedevlab/check","id":"MAL-2026-21897","aliases":["GHSA-3grx-rcfh-hq85"],"published":"2026-12-14T22:38:17Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@exchangedevlab/core","id":"MAL-2026-21898","aliases":["GHSA-rgfp-m6j9-gmrm"],"published":"2026-12-14T22:38:17Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@exchangedevlab/devserver","id":"MAL-2026-21899","aliases":["GHSA-hp3g-v3mj-qm2j"],"published":"2026-12-14T22:38:17Z"}
@@ -39,8 +56,6 @@
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@uniclipboard/cli-linux-x64","id":"MAL-2026-21831","aliases":["GHSA-28cj-36g5-9g4m"],"versions":["2.4.0-build.2"],"published":"2026-12-14T08:31:07Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@vitest-core/vitest","id":"MAL-2026-21903","aliases":["GHSA-vj4r-jvv5-2g25"],"published":"2026-12-14T22:37:19Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@xuansi/darwin-arm64","id":"MAL-2026-21878","aliases":["GHSA-r3g8-pm3x-hm5m"],"versions":["0.8.0"],"published":"2026-12-14T18:57:10Z"}
-{"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@yassinsan/fca","id":"MAL-2026-21847","aliases":["GHSA-p4wx-9hmq-59xp"],"published":"2026-12-14T16:10:01Z"}
-{"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@yoonseoklee/lac","id":"MAL-2026-21796","aliases":["GHSA-xvpp-4q24-p64r"],"versions":["1.4.1","1.4.2","1.4.8"],"published":"2026-12-12T18:27:07Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@zebbern/hacktricks-mcp","id":"MAL-2026-21794","aliases":["GHSA-pwmf-wpm2-3jgm"],"versions":["0.3.0","0.3.2","0.3.4","0.3.6","0.3.8","0.3.9"],"published":"2026-12-12T08:27:28Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@zzqxv1796902590/zzqxv-after_-1796905108","id":"MAL-2026-21835","aliases":["GHSA-rv3p-qwvw-cph5"],"published":"2026-12-14T13:21:44Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"@zzqxv1796902590/zzqxv-all_pa-1796905108","id":"MAL-2026-21836","aliases":["GHSA-7qvg-q2g9-46mh"],"published":"2026-12-14T13:21:44Z"}
@@ -60,7 +75,6 @@
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"dgedgyuyb","id":"MAL-2026-21887","aliases":["GHSA-rwhm-h537-hmq6"],"published":"2026-12-14T21:37:57Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"dsh-qx-purge","id":"MAL-2026-21832","aliases":["GHSA-3r6q-99q5-gx6g"],"versions":["2.2.1","3.0.0"],"published":"2026-12-14T09:34:55Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"enfuce-mca-sdk","id":"MAL-2026-21858","aliases":["GHSA-2f79-64cw-mcw3"],"published":"2026-12-14T17:55:41Z"}
-{"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"fca-mmtat","id":"MAL-2026-21840","aliases":["GHSA-j4qj-4mmp-j69q"],"published":"2026-12-14T13:47:28Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"fca-mt","id":"MAL-2026-21841","aliases":["GHSA-wcgc-mf3r-26vf"],"published":"2026-12-14T13:47:28Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"gate-local-mcp","id":"MAL-2026-21078","aliases":["GHSA-6pcj-3qhj-gqqh"],"published":"2026-12-03T20:41:08Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"glow-vaults-sdk","id":"MAL-2026-21823","aliases":["GHSA-vvjr-r4gp-qhjm"],"published":"2026-12-14T13:21:43Z"}
@@ -102,8 +116,6 @@
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"xyooly","id":"MAL-2026-21896","aliases":["GHSA-qj27-mqx5-4892"],"published":"2026-12-14T21:29:44Z"}
 {"op":"upsert","modified":"2026-12-15T02:56:47Z","name":"zca-mt","id":"MAL-2026-21843","aliases":["GHSA-ppvr-4fxp-562m"],"published":"2026-12-14T13:47:28Z"}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@acidify/yogurt-darwin-arm64","id":"MAL-2026-21811","aliases":["GHSA-77xg-2hc8-c9pq"],"versions":["0.1.0-dev.277"],"published":"2026-12-13T17:57:30Z"}
-{"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@appthreat/parsa-darwin-x64","id":"MAL-2026-21812","aliases":["GHSA-w463-4672-x897"],"versions":["2.0.3"],"published":"2026-12-13T18:03:48Z"}
-{"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@dead.internet.company/hal-assistant","id":"MAL-2026-21828","versions":["1.0.0"]}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@deveco-test/deveco-code-darwin-arm64","id":"MAL-2026-21813","aliases":["GHSA-3vxg-r4wc-jp5x"],"versions":["0.0.0-daily-20261214"],"published":"2026-12-13T17:47:12Z"}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@gwnshop/zapo","id":"MAL-2026-21829","versions":["1.0.3"]}
 {"op":"upsert","modified":"2026-12-14T06:50:40Z","name":"@habibicox10/zapo-id","id":"MAL-2026-21824","versions":["1.10.0","1.10.1"]}
@@ -121,7 +133,6 @@
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"@avi2dg/subquo-darwin-arm64","id":"MAL-2026-21804","aliases":["GHSA-39qq-m3wr-j8qv"],"versions":["0.2.1"],"published":"2026-12-13T14:07:49Z"}
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"@disjukr/execute","id":"MAL-2026-21805","aliases":["GHSA-rr7x-2gg5-2g7v"],"versions":["0.1.11"],"published":"2026-12-13T15:21:42Z"}
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"@piezas/mock-win32-x64","id":"MAL-2026-21799","aliases":["GHSA-4vhx-6c2m-55hv"],"versions":["0.1.0"],"published":"2026-12-13T02:19:58Z"}
-{"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"@ttsc/graph-darwin-arm64","id":"MAL-2026-21803","aliases":["GHSA-74rj-pf8x-frv3"],"versions":["0.39.8"],"published":"2026-12-13T12:54:10Z"}
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"@undefineds.co/xpod-darwin-arm64","id":"MAL-2026-21802","aliases":["GHSA-76h5-c8qf-952r"],"versions":["0.4.38"],"published":"2026-12-13T10:49:06Z"}
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"dsh-blender-hud","id":"MAL-2026-21800","aliases":["GHSA-42qq-v8qw-r2xv"],"versions":["0.1.0","0.1.1"],"published":"2026-12-13T08:18:41Z"}
 {"op":"upsert","modified":"2026-12-13T16:46:31Z","name":"dsh-pcwork","id":"MAL-2026-21806","aliases":["GHSA-4rm8-c2c7-2qhv"],"versions":["0.3.0"],"published":"2026-12-13T15:40:03Z"}
@@ -228,7 +239,6 @@
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@cloudnova/common","id":"MAL-2026-21657","aliases":["GHSA-54c5-wvf2-vp4m"],"published":"2026-12-08T20:53:29Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@comai/common","id":"MAL-2026-21658","aliases":["GHSA-556x-c6qj-h666"],"published":"2026-12-08T20:53:29Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@dadaai/common","id":"MAL-2026-21659","aliases":["GHSA-f6r4-pq37-9p6g"],"published":"2026-12-08T20:53:29Z"}
-{"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@depaynika/baileys","id":"MAL-2026-21621","versions":["2.0.1","2.0.2","2.0.3","2.0.5"],"published":"2026-12-06T09:10:53Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@draft-kings/common","id":"MAL-2026-21660","aliases":["GHSA-mh6h-j42g-j3mw"],"published":"2026-12-08T20:53:30Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@draft_kings/common","id":"MAL-2026-21661","aliases":["GHSA-pvpc-7478-q5vw"],"published":"2026-12-08T20:53:30Z"}
 {"op":"upsert","modified":"2026-12-08T22:43:19Z","name":"@eclypsium/common","id":"MAL-2026-21662","aliases":["GHSA-2m8c-jc6p-pmpm"],"published":"2026-12-08T20:53:30Z"}
@@ -774,7 +784,6 @@
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"@isla5mic/test","id":"MAL-2026-21089","aliases":["GHSA-cc63-jfcf-6r52"],"published":"2026-12-03T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"@raletea/baileys","id":"MAL-2026-21176","versions":["2.1.0","2.2.0"],"published":"2026-12-02T08:46:21Z"}
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"@xzips/baileys","id":"MAL-2026-21180","versions":["1.0.0"],"published":"2026-12-04T05:26:46Z"}
-{"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"@xzips/baileyz","id":"MAL-2026-21181","versions":["1.2.0","1.2.1","1.2.2"],"published":"2026-12-04T05:50:28Z"}
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"exchange-online-sync-portfolio","id":"MAL-2026-21090","aliases":["GHSA-g6h4-5h93-hx3r"],"published":"2026-12-03T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"findticketsxjn","id":"MAL-2026-21091","aliases":["GHSA-6r3g-qmfg-hv49"],"published":"2026-12-03T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-07T10:39:21Z","name":"graphcore-js","id":"MAL-2026-21175","versions":["2.3.2","2.3.4","2.4.1","2.4.2"]}
@@ -4378,7 +4387,6 @@
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"data-sync-utils","id":"MAL-2026-18634","aliases":["GHSA-3q8h-39p8-6vw8"],"published":"2026-11-04T18:01:21Z"}
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"doghack-afterglow","id":"MAL-2026-18652","aliases":["GHSA-7g67-f73j-fv58"],"published":"2026-11-04T22:23:49Z"}
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"dogmans-afterglow","id":"MAL-2026-18653","aliases":["GHSA-hp36-pmf7-j3cg"],"published":"2026-11-04T22:23:49Z"}
-{"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"dsh-volcengine-provider","id":"MAL-2026-18374","aliases":["GHSA-8hr2-m7vq-fhpg"],"versions":["0.2.11","0.2.3","0.2.5","0.2.8"],"published":"2026-10-29T09:28:33Z"}
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"exnesss","id":"MAL-2026-11518","aliases":["GHSA-32p4-hf5c-v228"],"published":"2026-08-04T09:10:31Z"}
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"filipt","id":"MAL-2026-18635","aliases":["GHSA-56fp-mx7r-63x8"],"published":"2026-11-04T17:28:45Z"}
 {"op":"upsert","modified":"2026-11-05T00:00:26Z","name":"heheheshsds","id":"MAL-2026-18654","aliases":["GHSA-rgqx-q27x-g8jc"],"published":"2026-11-04T22:23:49Z"}

@@ -369,6 +369,7 @@
 {"name":"astronomio","id":"MAL-2025-1963","versions":["0.5"],"published":"2025-02-08T20:07:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"astronomios","id":"MAL-2025-1964","versions":["0.6"],"published":"2025-02-08T20:07:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"asurion","id":"MAL-2026-18045","versions":["99.0.0"],"published":"2026-10-19T21:22:38Z","modified":"2026-10-20T00:00:16Z"}
+{"name":"asyn-scan","id":"MAL-2026-21911","versions":["1.4.0","1.4.1","1.4.2","1.4.3"],"published":"2026-12-15T14:54:12Z","modified":"2026-12-15T22:26:54Z"}
 {"name":"async-dispatcher","id":"MAL-2024-4783","versions":["1.2.1","1.2.2","1.2.4","1.2.5"],"published":"2024-06-25T13:32:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"async-http-tools","id":"MAL-2026-3702","versions":["0.70.125"],"published":"2026-05-13T20:09:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"async-substrate-interface-sub","id":"MAL-2026-1894","versions":["1.5.156","1.5.157"],"published":"2026-03-18T12:11:16Z","modified":"2026-10-02T05:38:49Z"}
@@ -10309,6 +10310,7 @@
 {"name":"threads4images","id":"MAL-2024-6140","versions":["1.3.5"],"published":"2024-06-25T13:43:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"threadscount","id":"MAL-2024-6141","versions":["0.1"],"published":"2024-06-25T13:43:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"threadxpools","id":"MAL-2024-1333","versions":["1.0","1.2"],"published":"2024-05-05T19:10:54Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tickmetric","id":"MAL-2026-21912","versions":["1.0"],"published":"2026-12-15T16:59:05Z","modified":"2026-12-15T22:26:54Z"}
 {"name":"tiketoken","id":"MAL-2024-10421","versions":["99.7"],"published":"2024-11-06T08:21:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tikinters","id":"MAL-2024-6142","aliases":["SNYK-PYTHON-TIKINTERS-6129566"],"versions":["0.0.1"],"published":"2024-06-25T13:43:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tiksing","id":"MAL-2025-191899","versions":["0.0.1","0.0.2"],"published":"2025-02-18T20:50:57Z","modified":"2026-10-02T05:38:49Z"}
