@@ -1,3 +1,10 @@
+{"name":"trimprompt","id":"MAL-2026-13462","versions":["1.0.35","1.0.42","1.0.46","1.0.47","1.0.48","1.0.49"],"published":"2026-08-06T19:41:53Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trimurti-components","id":"MAL-2025-37209","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trin-axios","id":"MAL-2022-6651","aliases":["GHSA-h445-m69x-jh27"],"published":"2022-10-17T04:52:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trin-glob","id":"MAL-2022-6652","aliases":["GHSA-jj4m-x8x6-v72w","SNYK-JS-TRINGLOB-3008480"],"published":"2022-09-14T23:47:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tringle","id":"MAL-2025-37210","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trinity-pkg-ss","id":"MAL-2022-6653","aliases":["GHSA-64wx-w3gq-q66h"],"published":"2022-06-20T20:24:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trinity-scheme","id":"MAL-2026-10425","versions":["20.0.0"],"published":"2026-07-13T06:55:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trinky","id":"MAL-2025-37211","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trino-webui","id":"MAL-2023-1021","aliases":["GHSA-rg43-v93r-8gmj"],"published":"2023-07-31T04:49:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trint-bbc","id":"MAL-2023-902","aliases":["GHSA-mqhv-h423-8f3p"],"published":"2023-06-05T05:22:32Z","modified":"2026-10-02T05:38:49Z"}
@@ -18592,7 +18599,7 @@
 {"name":"wynn-and-encore","id":"MAL-2024-11503","versions":["1.0.0","100.0.5"],"published":"2024-12-09T06:33:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wynston","id":"MAL-2025-39541","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wyrj3i","id":"MAL-2026-18577","aliases":["GHSA-pmhv-7c84-cgwc"],"published":"2026-11-03T17:35:23Z","modified":"2026-11-03T22:07:25Z"}
-{"name":"wyverent","id":"MAL-2026-21160","versions":["99.0.0"],"published":"2026-12-06T04:54:31Z","modified":"2026-12-06T11:03:31Z"}
+{"name":"wyverent","id":"MAL-2026-21160","aliases":["GHSA-76xx-88x9-9qp8"],"published":"2026-12-06T04:54:31Z","modified":"2026-12-17T19:26:53Z"}
 {"name":"wzdui","id":"MAL-2025-2722","aliases":["GHSA-494h-3f8c-2fm6","SNYK-JS-WZDUI-9512508"],"published":"2025-03-25T07:16:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wzkbyd-devapp","id":"MAL-2025-111047","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wzlsfhxyaqgrnptc","id":"MAL-2025-39542","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
