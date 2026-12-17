@@ -11391,6 +11391,7 @@
 {"name":"tronpynet","id":"MAL-2025-2001","versions":["0.0.1"],"published":"2025-03-03T13:45:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronpyweb","id":"MAL-2025-2002","versions":["0.0.1"],"published":"2025-03-03T13:45:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronsev","id":"MAL-2026-7025","versions":["0.0.1"],"published":"2026-07-08T22:36:52Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tronspec","id":"MAL-2026-21959","versions":["0.0.1"],"published":"2026-12-17T07:46:18Z","modified":"2026-12-17T14:42:56Z"}
 {"name":"tronwalletpy","id":"MAL-2025-47809","versions":["0.0.1"],"published":"2025-08-19T16:05:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronwe","id":"MAL-2026-10624","versions":["0.0.1"],"published":"2026-07-14T20:17:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronwebpy","id":"MAL-2025-2003","versions":["0.0.1"],"published":"2025-03-03T13:45:29Z","modified":"2026-10-02T05:38:49Z"}

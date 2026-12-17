@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-17T14:42:56Z","name":"tronspec","id":"MAL-2026-21959","versions":["0.0.1"],"published":"2026-12-17T07:46:18Z"}
 {"op":"upsert","modified":"2026-12-17T07:52:17Z","name":"httpx-retry-kit","id":"MAL-2026-21951","versions":["1.6.0"],"published":"2026-12-17T07:12:08Z"}
 {"op":"upsert","modified":"2026-12-17T07:52:17Z","name":"request-id-logging","id":"MAL-2026-21952","versions":["1.6.0"],"published":"2026-12-17T07:09:11Z"}
 {"op":"upsert","modified":"2026-12-17T07:52:17Z","name":"ttl-cache-py","id":"MAL-2026-21953","versions":["1.6.0"],"published":"2026-12-17T06:56:43Z"}
