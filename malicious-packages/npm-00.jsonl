@@ -24931,6 +24931,7 @@
 {"name":"amber-blocks","id":"MAL-2022-961","aliases":["GHSA-w4fc-6j7r-7c4r"],"published":"2022-05-31T12:57:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"amber-c01v5-2pxof-mosaic-project","id":"MAL-2025-14431","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"amber-dewdrop-fao020-project","id":"MAL-2025-14432","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"amber-drift-web","id":"MAL-2026-21935","versions":["1.0.0"],"published":"2026-12-16T21:00:26Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"amber-elephant-tvc905-project","id":"MAL-2025-14433","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"amber-icicle-daq039-project","id":"MAL-2025-14434","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"amber-iscjq-l9twm-mirage-project","id":"MAL-2025-14435","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -37836,6 +37837,7 @@
 {"name":"bootstrap_dev_scratch","id":"MAL-2025-2653","aliases":["GHSA-pf27-2j3p-mw28","SNYK-JS-BOOTSTRAPDEVSCRATCH-9513324"],"published":"2025-03-25T05:30:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bootstrapcloud","id":"MAL-2024-7701","aliases":["GHSA-mfqc-5hxc-wx9x"],"published":"2024-07-11T00:34:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bootstrapper-solara","id":"MAL-2025-810","versions":["1.0.0"],"published":"2025-02-03T16:48:22Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bootstrapper-takata","id":"MAL-2026-21930","versions":["2.55.55"],"published":"2026-12-16T20:35:47Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"borealis-dagda-impulse-pm2","id":"MAL-2025-185894","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"borealis-hercules-ora-lyra","id":"MAL-2025-185895","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"borealis-hermes-bellatrix-geochronology","id":"MAL-2025-185896","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -42896,6 +42898,7 @@
 {"name":"ce24","id":"MAL-2025-5377","versions":["99.99.2"],"published":"2025-06-25T15:00:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ce3r4","id":"MAL-2025-16699","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cecscope","id":"MAL-2025-16700","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"cedar-lumen-web","id":"MAL-2026-21936","versions":["1.0.0","1.0.1"],"published":"2026-12-16T21:04:00Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"cedar-snippet","id":"MAL-2024-1394","aliases":["GHSA-pcx4-mf87-8mp6"],"published":"2024-05-30T23:14:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cedric-soluble-pot","id":"MAL-2025-100299","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cedric-tea-archive","id":"MAL-2025-100300","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
@@ -48145,6 +48148,7 @@
 {"name":"coastal_termite_z3n","id":"MAL-2025-93601","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coastal_wolf_z3n","id":"MAL-2025-125544","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cobainsendiri1","id":"MAL-2024-8883","versions":["1.0.0"],"published":"2024-09-17T07:31:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"cobalt-loop-ueuse2","id":"MAL-2026-21937","versions":["1.12.10","1.12.11","1.12.12","1.12.13","1.12.5","1.12.6","1.12.7","1.12.8","1.12.9"],"published":"2026-12-16T20:59:59Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"cobmind","id":"MAL-2025-17240","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cobrebem","id":"MAL-2025-17241","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cobrowse-common","id":"MAL-2022-1964","aliases":["GHSA-j2g2-3cgc-m74v"],"published":"2022-06-20T20:18:39Z","modified":"2026-10-02T05:38:49Z"}
@@ -70057,6 +70061,7 @@
 {"name":"eslint-plugin-i18n-strings","id":"MAL-2025-3935","aliases":["GHSA-55h3-fm53-wq99"],"published":"2025-05-18T05:48:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eslint-plugin-ignite-carina-hydra","id":"MAL-2025-142233","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eslint-plugin-indeed","id":"MAL-2023-5","aliases":["GHSA-2h7m-4pqv-3xgm","SNYK-JS-ESLINTPLUGININDEED-3336031"],"versions":["10.9.9","99.99.9"],"published":"2023-05-01T02:25:46Z","modified":"2026-11-25T15:04:40Z"}
+{"name":"eslint-plugin-intelligent-network","id":"MAL-2026-21931","versions":["1.0.0"],"published":"2026-12-16T20:24:07Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"eslint-plugin-internal","id":"MAL-2022-2817","aliases":["GHSA-qrhf-2xrh-f8q3"],"published":"2022-07-26T09:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eslint-plugin-internal-playwright","id":"MAL-2024-10659","aliases":["GHSA-ggxx-9q8p-fhj8"],"published":"2024-11-13T02:55:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eslint-plugin-ironfish","id":"MAL-2023-1437","versions":["1.0.1","80.0.0","99.99.9"],"published":"2023-08-10T18:13:02Z","modified":"2026-10-02T05:38:49Z"}
@@ -89271,6 +89276,7 @@
 {"name":"harbor-jewel-rxy620-project","id":"MAL-2025-22201","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"harbor-lettuce-yl8i","id":"MAL-2025-22202","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"harbor-maple-jwaq","id":"MAL-2025-22203","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"harbor-mist-web","id":"MAL-2026-21938","versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4"],"published":"2026-12-16T20:59:29Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"harbor-nugget-qyw196-project","id":"MAL-2025-22204","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"harbor-prairie-kta125-project","id":"MAL-2025-22205","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"harbor-rainbow-s7vp","id":"MAL-2025-22206","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -109044,6 +109050,7 @@
 {"name":"kind_wildfowl_dumbs","id":"MAL-2025-104833","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kind_yellow_snipe-70-tisubasah","id":"MAL-2025-98009","published":"2025-11-11T05:50:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kindle-fast-metrics-javascript-sdk","id":"MAL-2025-24521","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"kindle-path-e9b8","id":"MAL-2026-21939","versions":["5.17.29","5.17.30","5.17.31","5.17.32","5.17.33","5.17.34","5.17.35","5.17.36","5.17.37","5.17.40","5.17.41"],"published":"2026-12-16T21:02:39Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"kindly-testing","id":"MAL-2023-8673","aliases":["GHSA-mw84-7r2p-6whm"],"published":"2023-12-06T23:33:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kinectfun","id":"MAL-2025-24522","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kinesis-app-panel","id":"MAL-2022-4169","aliases":["GHSA-42gf-mxv6-gv8j"],"published":"2022-07-21T10:55:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -198736,12 +198743,3 @@
 {"name":"triton-proxima-impulse-dotenv-parse-variables","id":"MAL-2025-190000","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triton-public-duplex-await","id":"MAL-2025-148824","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triton-publish-pm2-auriga","id":"MAL-2025-148825","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-radiant-epimetheus-await","id":"MAL-2025-190001","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-radiant-lynx-frontend","id":"MAL-2025-148826","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-readable-luna-farout","id":"MAL-2025-37217","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-rollup-plugin-cz-conventional-changelog-sqlite","id":"MAL-2025-37218","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-scripts-cygnus-css-loader","id":"MAL-2025-148827","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-sirius-redis-eslint","id":"MAL-2025-148828","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-subduction-darkenergy-boson","id":"MAL-2025-190002","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-subduction-gravitationalwave-sociobiology","id":"MAL-2025-190003","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triton-taurus-callisto-yaml","id":"MAL-2025-148829","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}

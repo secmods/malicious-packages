@@ -1,3 +1,12 @@
+{"name":"triton-radiant-epimetheus-await","id":"MAL-2025-190001","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-radiant-lynx-frontend","id":"MAL-2025-148826","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-readable-luna-farout","id":"MAL-2025-37217","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-rollup-plugin-cz-conventional-changelog-sqlite","id":"MAL-2025-37218","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-scripts-cygnus-css-loader","id":"MAL-2025-148827","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-sirius-redis-eslint","id":"MAL-2025-148828","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-subduction-darkenergy-boson","id":"MAL-2025-190002","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-subduction-gravitationalwave-sociobiology","id":"MAL-2025-190003","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triton-taurus-callisto-yaml","id":"MAL-2025-148829","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triton-warp-sadr-nightmare","id":"MAL-2025-148830","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triton-webdriver-mocha-hercules-sails","id":"MAL-2025-148831","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triton-webdriverio-hyperion-capella","id":"MAL-2025-148832","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
@@ -8174,6 +8183,7 @@
 {"name":"velvet-5z66d-qkbap-indigo-project","id":"MAL-2025-38202","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"velvet-9wxz0-n95vj-basil-project","id":"MAL-2025-38203","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"velvet-gthnu-4iwsm-gale-project","id":"MAL-2025-38204","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"velvet-iris-web","id":"MAL-2026-21940","versions":["1.0.0","1.0.1"],"published":"2026-12-16T21:00:12Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"velvet-orh3j-3hw2m-moonlight-project","id":"MAL-2025-38205","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vemdcgioazkjtxhl","id":"MAL-2025-38206","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vemos-sdk","id":"MAL-2026-5855","aliases":["GHSA-xfv6-m3cj-53m7"],"published":"2026-06-15T23:56:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -16558,6 +16568,7 @@
 {"name":"willow-desert-mce001-project","id":"MAL-2025-39281","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"willow-emerald-mde778-project","id":"MAL-2025-39282","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"willow-emerald-uwl575-project","id":"MAL-2025-39283","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"willow-fern-web","id":"MAL-2026-21941","versions":["1.0.0","1.0.1"],"published":"2026-12-16T20:59:46Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"willow-kale-nrm364-project","id":"MAL-2025-39284","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"willow-nymph-ftq217-project","id":"MAL-2025-39285","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"willow-sbytk-piks1-serenity-project","id":"MAL-2025-39286","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -25599,6 +25610,7 @@
 {"name":"zephyr-infinity-vya854-project","id":"MAL-2025-40904","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zephyr-init-json-cosmiconfig","id":"MAL-2025-149886","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zephyr-kb35p-rjg59-yeti-project","id":"MAL-2025-40905","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"zephyr-kit-hs62","id":"MAL-2026-21942","versions":["2.19.10","2.19.11","2.19.12","2.19.13","2.19.14","2.19.15","2.19.16","2.19.19","2.19.20","2.19.8","2.19.9"],"published":"2026-12-16T21:01:11Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"zephyr-koa-materialize-phoenix","id":"MAL-2025-149887","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zephyr-leda-procyon-pegasus","id":"MAL-2025-190465","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zephyr-less-io-figures","id":"MAL-2025-149888","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}

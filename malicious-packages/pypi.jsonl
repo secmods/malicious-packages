@@ -7567,6 +7567,10 @@
 {"name":"pyhjdddo","id":"MAL-2023-8572","aliases":["SNYK-PYTHON-PYHJDDDO-6069617"],"published":"2023-09-24T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhon-binance","id":"MAL-2023-2066","published":"2023-02-10T20:36:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhoul","id":"MAL-2024-5720","versions":["1.0.2"],"published":"2024-06-25T13:40:08Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pyhrev100","id":"MAL-2026-21932","versions":["0.0.1"],"published":"2026-12-16T20:23:54Z","modified":"2026-12-17T01:11:19Z"}
+{"name":"pyhrev101","id":"MAL-2026-21933","versions":["0.0.1","0.0.2","0.0.3","0.0.4","0.0.5","0.0.6","0.0.7","0.0.8"],"published":"2026-12-16T20:23:47Z","modified":"2026-12-17T01:11:19Z"}
+{"name":"pyhrev102","id":"MAL-2026-21943","versions":["0.0.1"],"published":"2026-12-16T20:33:35Z","modified":"2026-12-17T01:11:19Z"}
+{"name":"pyhrev99","id":"MAL-2026-21934","versions":["0.0.1"],"published":"2026-12-16T20:23:36Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"pyhthon","id":"MAL-2024-10117","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhton","id":"MAL-2024-10118","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhton-binance","id":"MAL-2023-2067","published":"2023-02-10T20:36:03Z","modified":"2026-10-02T05:38:49Z"}
