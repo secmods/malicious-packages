@@ -3745,6 +3745,7 @@
 {"name":"httpx-advanced2","id":"MAL-2024-5235","aliases":["SNYK-PYTHON-HTTPXADVANCED2-5295879"],"versions":["0.1.0"],"published":"2024-06-25T13:36:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpx-advanced3","id":"MAL-2024-5236","aliases":["SNYK-PYTHON-HTTPXADVANCED3-5292149"],"versions":["0.1.0"],"published":"2024-06-25T13:36:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpx-client","id":"MAL-2025-3448","versions":["0.0.1"],"published":"2025-03-17T21:47:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"httpx-retry-kit","id":"MAL-2026-21951","versions":["1.6.0"],"published":"2026-12-17T07:12:08Z","modified":"2026-12-17T07:52:17Z"}
 {"name":"httpx-utils","id":"MAL-2026-3216","versions":["1.0.2"],"published":"2026-05-01T16:52:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpxboost","id":"MAL-2024-5237","aliases":["SNYK-PYTHON-HTTPXBOOST-5295859"],"versions":["1.0"],"published":"2024-06-25T13:36:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpxc","id":"MAL-2024-5238","versions":["0.0.1"],"published":"2024-06-25T13:36:13Z","modified":"2026-10-02T05:38:49Z"}
@@ -8288,6 +8289,7 @@
 {"name":"request-http","id":"MAL-2024-5884","versions":["0.0.1"],"published":"2024-06-25T13:41:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"request-httpx-4","id":"MAL-2026-1001","versions":["0.0.1"],"published":"2026-02-23T12:37:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"request-httpx-9","id":"MAL-2026-1004","versions":["0.0.1"],"published":"2026-02-24T09:11:42Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"request-id-logging","id":"MAL-2026-21952","versions":["1.6.0"],"published":"2026-12-17T07:09:11Z","modified":"2026-12-17T07:52:17Z"}
 {"name":"request-plus","id":"MAL-2024-5885","versions":["2.31.0"],"published":"2024-06-25T13:41:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"request-toolbelt","id":"MAL-2023-2156","published":"2023-02-11T11:57:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"request-unitest","id":"MAL-2025-48897","versions":["0.1.0"],"published":"2025-10-23T19:17:03Z","modified":"2026-10-02T05:38:49Z"}
@@ -11414,6 +11416,7 @@
 {"name":"ttat-api","id":"MAL-2024-12366","versions":["1.0.5"],"published":"2024-08-22T22:25:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ttat-api-test","id":"MAL-2024-12367","versions":["0.1.0","0.2.0"],"published":"2024-08-22T22:25:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ttkcalendar","id":"MAL-2023-2339","published":"2023-02-11T19:30:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ttl-cache-py","id":"MAL-2026-21953","versions":["1.6.0"],"published":"2026-12-17T06:56:43Z","modified":"2026-12-17T07:52:17Z"}
 {"name":"ttlo","id":"MAL-2024-6172","versions":["1.0.0","1.0.1"],"published":"2024-06-25T13:43:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ttsdock","id":"MAL-2026-18169","versions":["0.1.0"],"published":"2026-10-22T00:30:55Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"ttsflow","id":"MAL-2026-18170","versions":["0.1.0"],"published":"2026-10-22T00:57:40Z","modified":"2026-10-22T02:11:22Z"}
