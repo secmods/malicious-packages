@@ -1,3 +1,6 @@
+{"name":"trigger-gitlab-pipeline","id":"MAL-2025-694","versions":["1.1.0"],"published":"2025-01-30T16:55:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triggerator-backend","id":"MAL-2025-37197","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triggeredautocomplete","id":"MAL-2024-3238","versions":["1.0.0"],"published":"2024-06-25T13:06:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trigiated","id":"MAL-2024-7881","aliases":["GHSA-vfcf-x68q-vm47"],"published":"2024-08-01T06:00:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trigo-react-app","id":"MAL-2025-190702","aliases":["GHSA-gr3j-396j-pcc4"],"versions":["4.1.2"],"published":"2025-11-24T13:12:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trigonometriaparaleigospdf_new__gurt","id":"MAL-2026-21550","aliases":["GHSA-46hg-8wv7-8g9h"],"published":"2026-12-07T18:36:20Z","modified":"2026-12-08T00:07:29Z"}

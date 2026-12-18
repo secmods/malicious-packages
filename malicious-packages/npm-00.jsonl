@@ -5124,10 +5124,12 @@
 {"name":"@feis-component/dialog-manager","id":"MAL-2022-270","aliases":["GHSA-hmg2-wv9c-m7vf"],"published":"2022-06-20T20:14:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@feis-vanilla/cms-intl","id":"MAL-2022-271","aliases":["GHSA-r4pq-3m37-7x37"],"published":"2022-06-20T20:14:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@feis-vanilla/vanilla-util","id":"MAL-2022-272","aliases":["GHSA-f5j9-r262-f632"],"published":"2022-06-20T20:14:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@feliciaa/baileys","id":"MAL-2026-22019","versions":["1.0.6"],"modified":"2026-12-18T09:03:21Z"}
 {"name":"@fer2809fl/baileys","id":"MAL-2026-17750","aliases":["GHSA-wv7g-r3r9-ww8v"],"versions":["1.4.5","1.4.6","1.4.7","1.4.9","7.0.0","7.0.0-rc13","7.0.1","7.0.2","7.0.4","7.0.5","7.0.6","7.0.7"],"published":"2026-10-09T19:43:52Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"@ferudionz/web_logger_js","id":"MAL-2026-14044","versions":["1.0.0"],"published":"2026-08-14T19:03:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@ferudionz/webautomation","id":"MAL-2026-14045","versions":["1.0.0"],"published":"2026-08-14T19:03:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@ferzey/baileys","id":"MAL-2026-21882","aliases":["GHSA-mc37-8cg5-v29g"],"published":"2026-12-14T21:21:02Z","modified":"2026-12-15T02:56:47Z"}
+{"name":"@ferzx/xbails","id":"MAL-2026-22020","versions":["0.0.1"],"modified":"2026-12-18T09:03:21Z"}
 {"name":"@fetlife/fetlife-assets","id":"MAL-2022-273","aliases":["GHSA-4fg7-248p-rhcw"],"published":"2022-06-20T18:20:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@fff-web/fff-utilities","id":"MAL-2025-4539","aliases":["GHSA-r8fx-xgc5-jwfm"],"published":"2025-05-23T14:27:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@fhkry/baileys","id":"MAL-2026-4803","aliases":["GHSA-779h-825r-3p44"],"published":"2026-05-26T12:15:34Z","modified":"2026-10-02T05:38:49Z"}
@@ -51984,6 +51986,7 @@
 {"name":"create-sensort-app","id":"MAL-2025-2662","aliases":["GHSA-mr3f-r8cj-hgq7"],"published":"2025-03-25T07:13:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"create-shop-mini","id":"MAL-2025-17665","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"create-shopify-web-app","id":"MAL-2025-9","aliases":["GHSA-58g6-mfmm-g52w","SNYK-JS-CREATESHOPIFYWEBAPP-8685153"],"published":"2025-01-02T12:13:56Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"create-shopnex-app","id":"MAL-2026-22022","versions":["3.56.5"],"published":"2026-12-17T21:45:19Z","modified":"2026-12-18T09:03:21Z"}
 {"name":"create-silgi","id":"MAL-2025-191392","versions":["0.3.1"],"published":"2025-11-25T00:16:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"create-temp-dir","id":"MAL-2025-17666","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"create-vercel-integration","id":"MAL-2026-5894","versions":["1.0.0"],"published":"2026-06-16T15:27:53Z","modified":"2026-10-02T05:38:49Z"}
@@ -114321,6 +114324,7 @@
 {"name":"leomira","id":"MAL-2025-25152","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"leonard-soluble-pot","id":"MAL-2025-105086","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"leonard-tea-archive","id":"MAL-2025-105087","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"leonardo-baileys","id":"MAL-2026-22021","versions":["2.1.0","2.1.1","2.2.0","2.3.0","2.6.0"],"modified":"2026-12-18T09:03:21Z"}
 {"name":"leonardo-monorepo","id":"MAL-2025-2179","aliases":["GHSA-pg79-p938-ppc9"],"published":"2025-03-05T11:14:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"leonardo-nomorepo","id":"MAL-2025-2180","aliases":["GHSA-vr9p-7wf8-r9w5"],"published":"2025-03-05T11:14:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"leonardosilva","id":"MAL-2025-171493","published":"2025-11-12T18:00:57Z","modified":"2026-10-02T05:38:49Z"}
@@ -198738,6 +198742,3 @@
 {"name":"tricky_whippet_z3n","id":"MAL-2025-130676","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tridef","id":"MAL-2025-37196","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trigger-dev-logger","id":"MAL-2025-6773","versions":["1.0.0"],"published":"2025-07-28T18:02:23Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trigger-gitlab-pipeline","id":"MAL-2025-694","versions":["1.1.0"],"published":"2025-01-30T16:55:51Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triggerator-backend","id":"MAL-2025-37197","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triggeredautocomplete","id":"MAL-2024-3238","versions":["1.0.0"],"published":"2024-06-25T13:06:26Z","modified":"2026-10-02T05:38:49Z"}

@@ -1,3 +1,7 @@
+{"op":"upsert","modified":"2026-12-18T09:03:21Z","name":"@feliciaa/baileys","id":"MAL-2026-22019","versions":["1.0.6"]}
+{"op":"upsert","modified":"2026-12-18T09:03:21Z","name":"@ferzx/xbails","id":"MAL-2026-22020","versions":["0.0.1"]}
+{"op":"upsert","modified":"2026-12-18T09:03:21Z","name":"create-shopnex-app","id":"MAL-2026-22022","versions":["3.56.5"],"published":"2026-12-17T21:45:19Z"}
+{"op":"upsert","modified":"2026-12-18T09:03:21Z","name":"leonardo-baileys","id":"MAL-2026-22021","versions":["2.1.0","2.1.1","2.2.0","2.3.0","2.6.0"]}
 {"op":"upsert","modified":"2026-12-18T02:57:40Z","name":"@aronnaxlin/hop-darwin-arm64","id":"MAL-2026-22017","aliases":["GHSA-g292-fpj8-9cxj"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T01:38:11Z"}
 {"op":"upsert","modified":"2026-12-18T02:57:40Z","name":"@aronnaxlin/hop-darwin-x64","id":"MAL-2026-22018","aliases":["GHSA-3phj-75fw-f6r8"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T01:40:36Z"}
 {"op":"upsert","modified":"2026-12-18T02:57:40Z","name":"@dexwilt/mf-node","id":"MAL-2026-22007","aliases":["GHSA-324g-qwcj-m5gm"],"published":"2026-12-17T22:47:45Z"}
