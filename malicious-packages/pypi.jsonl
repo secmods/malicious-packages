@@ -574,9 +574,9 @@
 {"name":"bicoinlib","id":"MAL-2023-1649","published":"2023-02-09T18:54:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bictoinlib","id":"MAL-2023-1650","published":"2023-02-09T18:54:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bigip","id":"MAL-2025-192607","versions":["99.0.0"],"published":"2025-12-18T19:49:24Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"bigmathex","id":"MAL-2026-1895","versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-03-18T12:11:53Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"bigmathix","id":"MAL-2026-1896","versions":["0.0.1","1.0.0","1.0.1"],"published":"2026-03-18T12:11:54Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"bigmathutils","id":"MAL-2026-1897","versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-03-18T12:11:55Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bigmathex","id":"MAL-2026-1895","aliases":["SNYK-PYTHON-BIGMATHEX-23025271"],"versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-03-18T12:11:53Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"bigmathix","id":"MAL-2026-1896","aliases":["SNYK-PYTHON-BIGMATHIX-23025275"],"versions":["0.0.1","1.0.0","1.0.1"],"published":"2026-03-18T12:11:54Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"bigmathutils","id":"MAL-2026-1897","aliases":["SNYK-PYTHON-BIGMATHUTILS-23025274"],"versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-03-18T12:11:55Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"bignum","id":"MAL-2025-192391","versions":["0.1.0","0.1.1","0.1.2","0.1.3"],"published":"2025-12-09T16:32:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bignum-devel","id":"MAL-2024-4800","aliases":["SNYK-PYTHON-BIGNUMDEVEL-5885072"],"versions":["1.5.2"],"published":"2024-06-25T13:32:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bigpyx","id":"MAL-2025-192430","versions":["0.0.1","0.0.2"],"published":"2025-12-10T08:44:43Z","modified":"2026-10-02T05:38:49Z"}
@@ -606,6 +606,7 @@
 {"name":"bip-uutils","id":"MAL-2024-4817","aliases":["SNYK-PYTHON-BIPUUTILS-6513721"],"versions":["1.0.0"],"published":"2024-06-25T13:32:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bip39-mnemonic-decrypt","id":"MAL-2024-4818","versions":["1.0.0","1.0.1"],"published":"2024-06-25T13:32:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bip39-py","id":"MAL-2026-12080","versions":["1.0.6"],"published":"2026-08-05T05:00:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bip39-utils","id":"MAL-2026-22037","versions":["1.0.0","1.0.1"],"published":"2026-12-18T13:45:36Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"bipp-utils","id":"MAL-2024-4819","aliases":["SNYK-PYTHON-BIPPUTILS-6513220"],"versions":["1.0.0"],"published":"2024-06-25T13:32:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bips-utils","id":"MAL-2024-4820","aliases":["SNYK-PYTHON-BIPSUTILS-6513466"],"versions":["1.0.0"],"published":"2024-06-25T13:32:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bitccoinlib","id":"MAL-2023-1652","published":"2023-02-09T18:54:03Z","modified":"2026-10-02T05:38:49Z"}
@@ -1684,6 +1685,7 @@
 {"name":"defi-kit","id":"MAL-2026-10926","versions":["2.1.1"],"published":"2026-07-20T17:49:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"defi-risk-scanner","id":"MAL-2026-4260","versions":["0.1.0"],"published":"2026-05-22T20:31:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"defi-sdk-py","id":"MAL-2026-13361","versions":["2.5.1"],"published":"2026-08-05T17:47:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"defi-signer-utils","id":"MAL-2026-22038","versions":["1.0.0"],"published":"2026-12-18T13:45:28Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"defi-tools","id":"MAL-2026-10192","versions":["0.8.0"],"published":"2026-07-12T08:17:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dekugay","id":"MAL-2024-5035","versions":["1.0"],"published":"2024-06-25T13:34:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dell-recovery","id":"MAL-2025-192305","versions":["99.99.99"],"published":"2025-12-04T22:01:57Z","modified":"2026-10-02T05:38:49Z"}
@@ -2893,15 +2895,21 @@
 {"name":"esqvmvisapush","id":"MAL-2023-3574","published":"2023-02-25T23:06:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"etehreum","id":"MAL-2024-9972","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-account-api","id":"MAL-2024-9973","versions":["0.0.1","0.0.2","0.0.3","0.0.4","0.1.0","1.0.0"],"published":"2024-10-16T14:40:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"eth-account-utils","id":"MAL-2026-22039","versions":["1.0.0","1.0.1"],"published":"2026-12-18T13:45:20Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"eth-account-wallet","id":"MAL-2026-13372","versions":["0.11.2"],"published":"2026-08-05T17:48:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-account-web3","id":"MAL-2026-16127","versions":["0.14.0"],"published":"2026-09-11T14:15:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-agent","id":"MAL-2026-10195","versions":["1.0.0","1.0.1"],"published":"2026-07-12T11:25:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-defi","id":"MAL-2025-2958","versions":["0.28.0","0.28.1"],"published":"2025-03-28T13:05:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-keccak","id":"MAL-2024-5114","aliases":["SNYK-PYTHON-ETHKECCAK-5885050"],"versions":["0.1"],"published":"2024-06-25T13:35:12Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"eth-keychain-utils","id":"MAL-2026-22040","versions":["1.0.0","1.0.1"],"published":"2026-12-18T13:46:44Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"eth-keystore-utils","id":"MAL-2026-22043","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:16:16Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"eth-manager","id":"MAL-2024-5115","versions":["0.8.0","0.8.1"],"published":"2024-06-25T13:35:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-security-auditor","id":"MAL-2026-4261","versions":["0.1.0"],"published":"2026-05-22T20:30:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"eth-seed-utils","id":"MAL-2026-22044","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:16:53Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"eth-signer-utils","id":"MAL-2026-22045","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:17:23Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"eth-toolkit","id":"MAL-2026-3378","versions":["1.0.0"],"published":"2026-05-08T07:27:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-wallet-kit","id":"MAL-2026-3389","versions":["1.0.0"],"published":"2026-05-08T09:04:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"eth-wallet-utils","id":"MAL-2026-22046","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:17:48Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"eth-web3","id":"MAL-2025-921","versions":["6.0.0b6","6.0.0b7","6.0.1"],"published":"2025-02-03T17:07:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eth-web3-utils","id":"MAL-2026-3379","versions":["1.0.0"],"published":"2026-05-08T07:20:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ethaddrlib","id":"MAL-2025-191624","versions":["0.1.0","0.1.1"],"published":"2025-10-25T09:03:01Z","modified":"2026-10-02T05:38:49Z"}
@@ -3466,7 +3474,7 @@
 {"name":"grandvisa","id":"MAL-2023-3669","published":"2023-02-24T16:54:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"grandvm","id":"MAL-2023-3670","published":"2023-02-23T23:36:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"granulate-utils","id":"MAL-2026-2515","versions":["9.9.9"],"published":"2026-04-08T12:34:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"graphalgo","id":"MAL-2025-6514","versions":["3.5.1rc0.dev0","3.5.2","3.5.3","3.5.5","3.5.6"],"published":"2025-07-31T19:15:09Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"graphalgo","id":"MAL-2025-6514","aliases":["SNYK-PYTHON-GRAPHALGO-23025273"],"versions":["3.5.1rc0.dev0","3.5.2","3.5.3","3.5.5","3.5.6"],"published":"2025-07-31T19:15:09Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"graphcore-cloud-tools","id":"MAL-2024-10032","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"graphdata","id":"MAL-2024-5189","versions":["0.8.9","0.9.0"],"published":"2024-06-25T13:35:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"graphdict","id":"MAL-2025-6515","versions":["3.4.0","3.4.10","3.4.11","3.4.12","3.4.13","3.4.14","3.4.2","3.4.6","3.4.8"],"published":"2025-07-09T18:18:10Z","modified":"2026-10-02T05:38:49Z"}
@@ -3836,6 +3844,7 @@
 {"name":"igtpython","id":"MAL-2023-1881","published":"2023-02-11T12:33:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"iiris-new","id":"MAL-2023-1368","versions":["2.0.16"],"published":"2023-05-09T18:16:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"iiris-new2","id":"MAL-2023-1369","versions":["1.0.0"],"published":"2023-05-10T03:51:01Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"il-hello-world","id":"MAL-2026-22030","versions":["999.999.999"],"published":"2026-12-17T10:08:34Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"ilfkdygupbscneu","id":"MAL-2024-5256","versions":["0.0.0"],"published":"2024-06-25T13:36:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ilovemadpussy9","id":"MAL-2025-41689","versions":["0.1.0"],"published":"2025-08-28T07:11:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ilovenyxx","id":"MAL-2025-48","versions":["0.1.0"],"published":"2025-01-02T23:02:31Z","modified":"2026-10-02T05:38:49Z"}
@@ -6680,6 +6689,8 @@
 {"name":"py-encodeultra","id":"MAL-2023-5101","published":"2023-02-25T23:03:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-encodeurl","id":"MAL-2023-5102","published":"2023-02-25T17:15:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-encodevirtualgui","id":"MAL-2023-5103","published":"2023-02-25T23:33:17Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"py-eth-keystore","id":"MAL-2026-22047","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:08:57Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"py-eth-wallet","id":"MAL-2026-22048","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:10:01Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"py-gamecccpu","id":"MAL-2023-5104","published":"2023-02-25T23:12:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-gamecv","id":"MAL-2023-5105","published":"2023-02-25T16:48:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-gameedcc","id":"MAL-2023-5106","published":"2023-02-25T23:30:19Z","modified":"2026-10-02T05:38:49Z"}
@@ -7203,6 +7214,7 @@
 {"name":"py-slugify","id":"MAL-2026-6976","versions":["0.8.2"],"published":"2026-07-08T12:05:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-sock2","id":"MAL-2026-17881","versions":["0.1.0"],"published":"2026-10-15T08:20:44Z","modified":"2026-10-15T10:28:39Z"}
 {"name":"py-solana-cli","id":"MAL-2024-10110","versions":["1.2","1.2.4","1.3","1.4"],"published":"2024-10-16T14:47:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"py-solana-wallet","id":"MAL-2026-22049","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:09:30Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"py-solanautil","id":"MAL-2025-4229","versions":["2.1.3","2.1.4","2.1.5","2.1.6","2.1.7"],"published":"2025-05-22T12:33:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-splitcontrolrand","id":"MAL-2023-5619","published":"2023-02-27T02:42:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-splitgamecraft","id":"MAL-2023-5620","published":"2023-02-25T23:03:10Z","modified":"2026-10-02T05:38:49Z"}
@@ -8674,6 +8686,7 @@
 {"name":"seclab-research-depconf-test","id":"MAL-2025-191863","versions":["1.0","1.1"],"published":"2025-07-11T14:04:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"seclab-research-depconf-test-2","id":"MAL-2025-191864","versions":["1.0"],"published":"2025-08-22T11:04:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"secmeasure","id":"MAL-2025-47452","versions":["0.1.0","0.1.1","0.1.2"],"published":"2025-08-03T08:15:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"secretinspector","id":"MAL-2026-22031","versions":["0.0.1","0.0.2","0.1.0"],"published":"2026-12-14T11:38:24Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"securedrop-workstation-dom0-config","id":"MAL-2026-604","versions":["99.9.9"],"published":"2026-01-29T13:50:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"security-alerts-sdk","id":"MAL-2026-6327","versions":["1.0.0","1.0.1","1.0.2","1.0.3"],"published":"2026-06-23T15:50:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"security-automation-job","id":"MAL-2024-11703","versions":["99.99.99"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
@@ -9780,12 +9793,13 @@
 {"name":"solanna","id":"MAL-2023-2280","published":"2023-02-09T19:03:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solaraund","id":"MAL-2024-11711","versions":["0.1"],"published":"2024-09-04T21:25:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solblock","id":"MAL-2026-20331","versions":["0.2.2","0.2.3"],"published":"2026-11-22T17:46:47Z","modified":"2026-11-22T22:11:41Z"}
-{"name":"solders-utils","id":"MAL-2025-3000","versions":["0.1.1","1.98.2"],"published":"2025-02-21T21:50:10Z","modified":"2026-11-18T20:57:01Z"}
+{"name":"solders-utils","id":"MAL-2025-3000","aliases":["SNYK-PYTHON-SOLDERSUTILS-22732796"],"versions":["0.1.1","1.98.2"],"published":"2025-02-21T21:50:10Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"solgpt","id":"MAL-2024-10166","versions":["0.1","0.2","0.3"],"published":"2024-07-29T21:29:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solhint-plugin-hyperlane","id":"MAL-2026-547","versions":["0.1.0"],"published":"2026-01-27T09:15:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solidity-build-guard","id":"MAL-2026-4262","versions":["0.1.0"],"published":"2026-05-22T20:31:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solidity-coverage","id":"MAL-2025-6589","versions":["2.1.1"],"published":"2025-07-31T19:16:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solidity-dev","id":"MAL-2026-10194","versions":["1.3.0"],"published":"2026-07-12T08:18:41Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"solidity-test","id":"MAL-2026-22032","versions":["0.1.0","0.1.1"],"published":"2026-12-14T11:38:25Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"solivoxtts","id":"MAL-2026-18147","versions":["0.1.0"],"published":"2026-10-21T23:05:54Z","modified":"2026-10-21T23:52:32Z"}
 {"name":"sollana","id":"MAL-2023-2281","published":"2023-02-09T19:00:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"solna","id":"MAL-2023-2282","published":"2023-02-09T19:03:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -9907,6 +9921,7 @@
 {"name":"statsapi","id":"MAL-2025-191878","versions":["0.0.0","1.7.2"],"published":"2025-10-25T09:07:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"statssol","id":"MAL-2026-745","versions":["0.6.0","0.7.0"],"published":"2026-02-04T19:47:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"stdid-nyxprobe","id":"MAL-2026-18406","versions":["0.0.1","0.0.2"],"published":"2026-10-30T10:03:06Z","modified":"2026-10-30T16:20:04Z"}
+{"name":"stealerdiscord","id":"MAL-2026-22033","versions":["1.0","1.1","1.2","1.3","1.4","1.5"],"published":"2026-12-14T11:38:25Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"steelseriesgen-api","id":"MAL-2024-6038","versions":["1.0"],"published":"2024-06-25T13:42:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"steembase","id":"MAL-2025-41769","versions":["1.5.0"],"published":"2025-08-28T07:11:59Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"stillrequestsa","id":"MAL-2024-6039","aliases":["SNYK-PYTHON-STILLREQUESTSA-5885053"],"versions":["0.0.1","0.0.2"],"published":"2024-06-25T13:42:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -11331,6 +11346,7 @@
 {"name":"triple-equals","id":"MAL-2025-6328","versions":["10.0.1","10.0.2"],"published":"2025-07-28T15:10:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tristanelbg","id":"MAL-2024-6168","versions":["0.1.4"],"published":"2024-06-25T13:43:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tron-energy-sdk","id":"MAL-2026-3391","versions":["1.0.0"],"published":"2026-05-08T09:02:46Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tron-wallet-utils","id":"MAL-2026-22050","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:07:31Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"tronapihelper","id":"MAL-2025-191911","versions":["0.1.0"],"published":"2025-08-10T14:59:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronapinet","id":"MAL-2025-6605","versions":["0.0.1"],"published":"2025-04-28T16:54:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tronapipy","id":"MAL-2025-6606","versions":["0.0.1"],"published":"2025-04-28T16:54:05Z","modified":"2026-10-02T05:38:49Z"}
@@ -11775,6 +11791,7 @@
 {"name":"wallet-tracking","id":"MAL-2026-18443","versions":["1.0.3","1.0.4","1.0.5","1.0.6"],"published":"2025-11-16T16:22:41.638865Z","modified":"2026-11-04T10:04:28Z"}
 {"name":"wallet-utils","id":"MAL-2025-6615","versions":["0.1.0"],"published":"2025-07-01T15:51:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wallet-utils-pro","id":"MAL-2026-3383","versions":["1.0.0","1.0.1"],"published":"2026-05-08T07:29:44Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"walletconnect-utils","id":"MAL-2026-22051","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:12:42Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"walletdecoders","id":"MAL-2024-10190","versions":["1.5","1.5.1"],"published":"2024-10-16T14:53:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"walletdecoderss","id":"MAL-2024-10191","aliases":["SNYK-PYTHON-WALLETDECODERSS-8145479"],"versions":["1.5.2"],"published":"2024-10-16T14:53:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"walletrpcs","id":"MAL-2025-4259","versions":["0.1.1","0.1.2"],"published":"2025-04-27T08:06:41Z","modified":"2026-10-02T05:38:49Z"}
@@ -11841,6 +11858,7 @@
 {"name":"web3-tool-sdk","id":"MAL-2026-3393","versions":["1.0.0"],"published":"2026-05-08T09:01:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"web3-validator","id":"MAL-2025-3479","versions":["1.0.0","1.1.0","1.2.0"],"published":"2025-04-23T16:06:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"web3-validators","id":"MAL-2025-4268","versions":["2.0.0","2.1.0"],"published":"2025-05-22T12:33:59Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"web3-wallet-utils","id":"MAL-2026-22052","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:13:18Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"web3author","id":"MAL-2025-4269","versions":["1.0.0"],"published":"2025-04-27T08:06:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"web3automation","id":"MAL-2025-4270","versions":["1.1.2","1.1.4","1.1.5","1.1.7"],"published":"2025-04-27T08:06:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"web3connectpy","id":"MAL-2025-3480","versions":["0.1.0"],"published":"2025-04-23T16:06:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -11949,6 +11967,7 @@
 {"name":"wev3","id":"MAL-2024-10215","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wev3-py","id":"MAL-2024-10216","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"whalebone7-poc","id":"MAL-2025-3018","versions":["0.0.4"],"published":"2024-09-06T11:29:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"whatalovelyday","id":"MAL-2026-22034","versions":["1.0.5"],"published":"2026-12-14T11:38:27Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"whatsfly-labfox","id":"MAL-2026-4776","versions":["0.2.0","0.2.1"],"published":"2026-05-24T16:52:10Z","modified":"2026-12-16T09:59:49Z"}
 {"name":"whee11","id":"MAL-2025-5143","versions":["1.0.0"],"published":"2024-08-05T22:25:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"whel","id":"MAL-2025-5144","versions":["1.0.0"],"published":"2024-08-05T22:25:51Z","modified":"2026-10-02T05:38:49Z"}
