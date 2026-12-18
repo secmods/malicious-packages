@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-18T02:57:40Z","name":"ErisRubyBackend","id":"MAL-2026-22010","versions":["1.0.1"],"published":"2026-12-17T23:22:08Z"}
+{"op":"upsert","modified":"2026-12-18T02:57:40Z","name":"rgsectest22285path","id":"MAL-2026-22011","versions":["0.1.0"],"published":"2026-12-17T23:21:16Z"}
 {"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"bilderlings","id":"MAL-2026-21784","versions":["0.1.0"],"published":"2026-12-12T07:41:57Z"}
 {"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"bilderlingspay","id":"MAL-2026-21785","versions":["0.1.0"],"published":"2026-12-12T07:42:37Z"}
 {"op":"upsert","modified":"2026-12-12T10:48:30Z","name":"imap_authenticate","id":"MAL-2026-21786","versions":["0.1.0"],"published":"2026-12-12T07:41:49Z"}

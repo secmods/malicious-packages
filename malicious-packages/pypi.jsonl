@@ -7570,10 +7570,10 @@
 {"name":"pyhoul","id":"MAL-2024-5720","versions":["1.0.2"],"published":"2024-06-25T13:40:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhrev100","id":"MAL-2026-21932","versions":["0.0.1"],"published":"2026-12-16T20:23:54Z","modified":"2026-12-17T01:11:19Z"}
 {"name":"pyhrev101","id":"MAL-2026-21933","versions":["0.0.1","0.0.2","0.0.3","0.0.4","0.0.5","0.0.6","0.0.7","0.0.8"],"published":"2026-12-16T20:23:47Z","modified":"2026-12-17T01:11:19Z"}
-{"name":"pyhrev102","id":"MAL-2026-21943","versions":["0.0.1"],"published":"2026-12-16T20:33:35Z","modified":"2026-12-17T01:11:19Z"}
-{"name":"pyhrev200","id":"MAL-2026-22004","versions":["1.0.0"],"published":"2026-12-17T20:06:15Z","modified":"2026-12-17T23:13:39Z"}
-{"name":"pyhrev201","id":"MAL-2026-22005","versions":["1.0.0"],"published":"2026-12-17T20:06:24Z","modified":"2026-12-17T23:13:39Z"}
-{"name":"pyhrev99","id":"MAL-2026-21934","versions":["0.0.1"],"published":"2026-12-16T20:23:36Z","modified":"2026-12-17T01:11:19Z"}
+{"name":"pyhrev102","id":"MAL-2026-21943","versions":["0.0.1"],"published":"2026-12-16T19:25:53Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"pyhrev200","id":"MAL-2026-22004","versions":["1.0.0"],"published":"2026-12-17T18:30:42Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"pyhrev201","id":"MAL-2026-22005","versions":["1.0.0"],"published":"2026-12-17T18:35:41Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"pyhrev99","id":"MAL-2026-21934","versions":["0.0.1"],"published":"2026-12-16T19:01:02Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"pyhthon","id":"MAL-2024-10117","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhton","id":"MAL-2024-10118","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhton-binance","id":"MAL-2023-2067","published":"2023-02-10T20:36:03Z","modified":"2026-10-02T05:38:49Z"}
@@ -7757,7 +7757,7 @@
 {"name":"pystylish","id":"MAL-2026-6076","versions":["2.9"],"published":"2026-06-17T19:05:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pysubprocess","id":"MAL-2024-5783","versions":["1.0.0"],"published":"2024-06-25T13:40:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyswyfter","id":"MAL-2025-41722","versions":["0.3.1"],"published":"2025-08-28T07:11:36Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"pysyshelper201","id":"MAL-2026-22006","versions":["1.0.4"],"published":"2026-12-17T20:02:41Z","modified":"2026-12-17T23:13:39Z"}
+{"name":"pysyshelper201","id":"MAL-2026-22006","versions":["1.0.4"],"published":"2026-12-17T19:18:31Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"pytablute","id":"MAL-2026-13685","versions":["1.0.3"],"published":"2026-08-10T08:37:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pytarlooko","id":"MAL-2023-8587","published":"2023-09-23T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pytasler","id":"MAL-2023-8588","aliases":["SNYK-PYTHON-PYTASLER-6069630"],"published":"2023-09-26T00:00:00Z","modified":"2026-10-02T05:38:49Z"}

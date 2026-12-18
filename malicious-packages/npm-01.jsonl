@@ -1,3 +1,15 @@
+{"name":"trigiated","id":"MAL-2024-7881","aliases":["GHSA-vfcf-x68q-vm47"],"published":"2024-08-01T06:00:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trigo-react-app","id":"MAL-2025-190702","aliases":["GHSA-gr3j-396j-pcc4"],"versions":["4.1.2"],"published":"2025-11-24T13:12:46Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trigonometriaparaleigospdf_new__gurt","id":"MAL-2026-21550","aliases":["GHSA-46hg-8wv7-8g9h"],"published":"2026-12-07T18:36:20Z","modified":"2026-12-08T00:07:29Z"}
+{"name":"trigwars","id":"MAL-2025-37198","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trijinx","id":"MAL-2025-37199","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"triley","id":"MAL-2025-37200","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trilit","id":"MAL-2025-37201","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trill-velvet-lbp076-project","id":"MAL-2025-37202","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trill_lkvbo_eayf3_ocean","id":"MAL-2025-37203","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trill_odmhp_uteo6_lily","id":"MAL-2025-37204","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trill_qjh5p_mpkhe_fountain","id":"MAL-2025-37205","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trill_vd8mj_nb12g_vantage","id":"MAL-2025-37206","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trillian-website","id":"MAL-2022-6650","aliases":["GHSA-vp6f-m8pc-f73c"],"published":"2022-06-20T20:22:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trimglede","id":"MAL-2025-37207","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trimntim","id":"MAL-2025-37208","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -4672,6 +4684,7 @@
 {"name":"unfortunate_wolf_z3n","id":"MAL-2025-137594","published":"2025-11-11T22:56:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"unfortunate_wren_z3n","id":"MAL-2025-65801","published":"2025-11-11T00:17:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ungap","id":"MAL-2022-6777","aliases":["GHSA-7xq8-939g-gh2m"],"published":"2022-06-20T20:24:37Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ungbails","id":"MAL-2026-22009","versions":["0.0.1"],"published":"2026-12-17T23:35:05Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"unguess-react","id":"MAL-2024-8956","versions":["1.5.0"],"published":"2024-09-24T23:55:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"unhandledrejection1","id":"MAL-2026-2082","versions":["1.0.2"],"published":"2026-03-22T19:55:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"unhappy-blue-clam","id":"MAL-2025-71286","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}

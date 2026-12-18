@@ -9,6 +9,7 @@
 {"name":"99designs_tasks","id":"MAL-2024-6273","versions":["0.0.7"],"published":"2024-06-25T13:44:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ActiveAdmin_Globalize3-inputs","id":"MAL-2024-6453","versions":["0.0.1"],"published":"2024-06-25T13:44:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"Dendreo","id":"MAL-2026-20684","versions":["1.1.3","1.1.4"],"modified":"2026-11-27T09:12:17Z"}
+{"name":"ErisRubyBackend","id":"MAL-2026-22010","versions":["1.0.1"],"published":"2026-12-17T23:22:08Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"QubitSDK","id":"MAL-2024-7006","versions":["2.0.6","2.0.7","2.0.8","2.0.9","3.0.0","3.0.2","8.0.0"],"published":"2024-06-25T13:44:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"Testpranay","id":"MAL-2024-7040","versions":["2.0.0","2.0.1","2.0.2"],"published":"2024-06-25T13:44:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"a-special-day","id":"MAL-2024-6274","versions":["0.0.2"],"published":"2024-06-25T13:44:43Z","modified":"2026-10-02T05:38:49Z"}
@@ -2757,6 +2758,7 @@
 {"name":"rfetchh","id":"MAL-2026-8523","aliases":["GHSA-4fx2-5g32-f276"],"versions":["0.0.1"],"published":"2026-07-07T12:01:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rfetchi","id":"MAL-2026-8524","aliases":["GHSA-6vxp-qrq8-w52w"],"versions":["0.0.1"],"published":"2026-07-07T12:01:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rfetchj","id":"MAL-2026-8525","aliases":["GHSA-8hvc-w75g-p424"],"versions":["0.0.1"],"published":"2026-07-07T12:01:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"rgsectest22285path","id":"MAL-2026-22011","versions":["0.1.0"],"published":"2026-12-17T23:21:16Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"ri18nr","id":"MAL-2026-20642","modified":"2026-11-26T15:55:05Z"}
 {"name":"rjan1","id":"MAL-2026-8526","aliases":["GHSA-f8r4-m6wj-qhhx"],"versions":["0.0.1"],"published":"2026-07-07T12:01:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rjan2","id":"MAL-2026-8527","aliases":["GHSA-442r-5gmg-q934"],"versions":["0.0.1"],"published":"2026-07-07T12:01:17Z","modified":"2026-10-02T05:38:49Z"}

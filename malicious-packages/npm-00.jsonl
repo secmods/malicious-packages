@@ -1617,6 +1617,8 @@
 {"name":"@arks-labs/contracts","id":"MAL-2026-19978","aliases":["GHSA-v722-4mjf-wq43"],"published":"2026-11-16T18:14:22Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@arks-labs/sdk","id":"MAL-2026-19979","aliases":["GHSA-j6vv-9w7f-pg2x"],"published":"2026-11-16T18:14:22Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@arks-labs/utils","id":"MAL-2026-19980","aliases":["GHSA-fwcm-83xr-v7c9"],"published":"2026-11-16T18:14:22Z","modified":"2026-11-16T20:42:45Z"}
+{"name":"@aronnaxlin/hop-darwin-arm64","id":"MAL-2026-22017","aliases":["GHSA-g292-fpj8-9cxj"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T01:38:11Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"@aronnaxlin/hop-darwin-x64","id":"MAL-2026-22018","aliases":["GHSA-3phj-75fw-f6r8"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T01:40:36Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@array-util/nodepull","id":"MAL-2026-6084","aliases":["GHSA-qhxp-5mv2-773f"],"published":"2026-06-17T21:49:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@array-util/subsearch","id":"MAL-2026-11095","aliases":["GHSA-5xpc-8g9w-cwr8"],"published":"2026-07-27T13:57:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@art-ws/common","id":"MAL-2025-47371","aliases":["GHSA-q6v7-hj3f-f995"],"versions":["2.0.22","2.0.27","2.0.28"],"published":"2025-09-16T17:05:44Z","modified":"2026-10-02T05:38:49Z"}
@@ -3604,7 +3606,8 @@
 {"name":"@devtea2027/est-laborum-eligendi-ipsum","id":"MAL-2025-42404","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@devtea2027/qui-error-soluta-iusto","id":"MAL-2025-42405","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@devx-commerce/plugin-discounts","id":"MAL-2025-191451","aliases":["GHSA-wmm3-4p5c-ff29"],"versions":["2.0.0-beta.1"],"published":"2025-11-24T23:37:36Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@dexwilt/node-fetch","id":"MAL-2026-11203","versions":["2.7.3"],"published":"2026-06-22T10:44:41Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@dexwilt/mf-node","id":"MAL-2026-22007","aliases":["GHSA-324g-qwcj-m5gm"],"published":"2026-12-17T22:47:45Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"@dexwilt/node-fetch","id":"MAL-2026-11203","aliases":["GHSA-wgv7-q96m-9rjm"],"published":"2026-06-22T10:44:41Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@dforge-core/dforge-mcp","id":"MAL-2026-21174","versions":["0.2.21"],"modified":"2026-12-07T10:39:21Z"}
 {"name":"@dgn-src-click-to-pay-org/srcdcfreleasecert","id":"MAL-2026-13744","versions":["374.0.0","999.0.1"],"published":"2026-08-11T18:50:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@dgtls/allianz-chat-window","id":"MAL-2022-202","aliases":["GHSA-3m6w-rvq8-2v62"],"published":"2022-06-20T20:15:49Z","modified":"2026-10-02T05:38:49Z"}
@@ -6118,6 +6121,7 @@
 {"name":"@it-common/lbp_common","id":"MAL-2025-4794","aliases":["GHSA-4j7x-hhgj-mcpx"],"published":"2025-06-10T04:15:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@it-eng/is-dinosaur","id":"MAL-2022-366","aliases":["GHSA-qmg8-f454-qhrc"],"published":"2022-06-30T09:37:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@item-shop-data/client","id":"MAL-2025-49104","versions":["0.0.1-security","56.0.0","56.0.10","56.0.3","58.0.1","58.0.90","58.90.90","59.0.90"],"published":"2025-10-30T17:38:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@itsliam/cielle","id":"MAL-2026-22012","versions":["1.0.1"],"published":"2026-12-17T23:49:03Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@itsmee_aizat.id/baileys","id":"MAL-2026-17669","aliases":["GHSA-rm53-f4h3-h259"],"published":"2026-10-08T13:21:50Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"@itsmee_aizat.id/baileys2","id":"MAL-2026-17670","aliases":["GHSA-g6w5-p954-xcfr"],"published":"2026-10-08T13:21:49Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"@itsreduxtm/unpkg-xss-test","id":"MAL-2026-13431","versions":["1.0.5","1.0.9"],"published":"2026-08-06T16:43:39Z","modified":"2026-10-02T05:38:49Z"}
@@ -6157,6 +6161,7 @@
 {"name":"@jes4l/react-pkg","id":"MAL-2026-755","aliases":["GHSA-g32q-5m39-h362"],"published":"2026-02-05T01:57:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@jesusvizcaino2021/app-push-base","id":"MAL-2026-7078","aliases":["GHSA-2xvg-7m8m-mf85"],"versions":["99.9.9"],"published":"2026-07-07T12:24:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@jesusvizcaino2021/com.baogong.app-push-permission","id":"MAL-2026-2916","versions":["101.1.3"],"published":"2026-04-15T08:18:47Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@jetavie404/baileys","id":"MAL-2026-22013","versions":["2.0.12"],"published":"2026-12-17T23:49:12Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@jexkcode/baileys","id":"MAL-2026-18850","aliases":["GHSA-qr3w-xq4p-6575"],"versions":["0.0.0-stage","1.1.4","1.1.5","1.2.0","1.3.0","1.3.1","1.3.2","1.3.3","1.3.4","1.3.5","1.3.6","1.3.7","1.3.8"],"published":"2026-10-27T00:00:00Z","modified":"2026-12-01T07:23:17Z"}
 {"name":"@jiancodes/baileys","id":"MAL-2026-18851","versions":["1.7.3","1.7.4","2.0.3","2.0.4","2.0.5","2.0.6","2.0.7","2.0.9"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-10T00:56:01Z"}
 {"name":"@jisan901/fs-browser","id":"MAL-2026-20020","aliases":["GHSA-r747-fv5r-923c"],"published":"2026-11-16T22:46:53Z","modified":"2026-11-17T03:16:08Z"}
@@ -9645,7 +9650,7 @@
 {"name":"@ntnx/nx-react-components","id":"MAL-2026-5660","aliases":["GHSA-rxf2-69g9-4hpq"],"published":"2026-06-11T13:54:40Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@ntnx/passport-wso2","id":"MAL-2025-191035","aliases":["GHSA-r848-vh7x-hh8m"],"versions":["0.0.3"],"published":"2025-11-24T22:53:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@ntnx/t","id":"MAL-2025-191036","aliases":["GHSA-96fq-r78c-hx8x"],"versions":["0.0.101"],"published":"2025-11-24T22:56:21Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@ntzckofficial/baileys","id":"MAL-2026-21612","versions":["2.0.0","2.1.0"],"modified":"2026-12-08T22:43:19Z"}
+{"name":"@ntzckofficial/baileys","id":"MAL-2026-21612","versions":["2.0.0","2.1.0","2.2.0"],"published":"2026-12-17T23:45:27Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@nubjs/types","id":"MAL-2026-17186","aliases":["GHSA-7qx8-98q7-66p4"],"versions":["0.9.4"],"published":"2026-09-25T18:21:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@nullzero/urlcat","id":"MAL-2026-6309","aliases":["GHSA-8x4p-wc99-jvgr"],"published":"2026-06-22T12:00:00Z","modified":"2026-11-18T03:12:14Z"}
 {"name":"@nunes_nunes/loader-base","id":"MAL-2025-48470","versions":["0.1.0"],"published":"2025-10-17T03:26:41Z","modified":"2026-10-02T05:38:49Z"}
@@ -11841,7 +11846,8 @@
 {"name":"@ta-web-platform/localezone","id":"MAL-2022-620","aliases":["GHSA-q5cf-fr37-prcc"],"published":"2022-06-20T20:16:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@tabby.ai/qaseio-playwright-reporter","id":"MAL-2024-2906","aliases":["SNYK-JS-TABBYAIQASEIOPLAYWRIGHTREPORTER-5666445"],"versions":["3.0.1"],"published":"2024-06-25T12:22:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@tableau__catalog-messages/database_lower","id":"MAL-2026-2866","aliases":["GHSA-wmfr-2pvv-wmf3"],"published":"2026-04-09T08:55:50Z","modified":"2026-10-27T18:26:57Z"}
-{"name":"@tabrex/bs58","id":"MAL-2026-10523","versions":["6.0.3"],"published":"2026-07-14T03:34:01Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@tabrex/bs58","id":"MAL-2026-10523","aliases":["GHSA-5pqr-qqj5-53w4"],"published":"2026-07-14T03:34:01Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"@tabrex/helius-sdk","id":"MAL-2026-22008","aliases":["GHSA-gx23-hfcw-wwgf"],"published":"2026-12-17T22:49:45Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"@tailwind-ts/eslint-plugin","id":"MAL-2026-10431","aliases":["GHSA-26mx-f526-39mh"],"versions":["0.1.0","0.2.0","0.3.0"],"published":"2026-07-13T09:22:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@takamol/eslint-config","id":"MAL-2025-2738","aliases":["GHSA-7648-6r7x-ff77"],"published":"2025-03-28T03:39:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@takamol/ets-react-components","id":"MAL-2025-2739","aliases":["GHSA-96rx-c684-9f8h"],"published":"2025-03-28T03:39:16Z","modified":"2026-10-02T05:38:49Z"}
@@ -77638,6 +77644,7 @@
 {"name":"flex-ui-animates","id":"MAL-2026-20652","aliases":["GHSA-734q-3h9j-4v2q"],"published":"2026-11-26T11:39:24Z","modified":"2026-11-26T15:55:05Z"}
 {"name":"flexbox-oauth-machinelearning","id":"MAL-2026-6161","aliases":["GHSA-jfv5-732c-9w38"],"published":"2026-06-17T12:00:00Z","modified":"2026-11-18T03:12:14Z"}
 {"name":"flexfone-reseller","id":"MAL-2024-1391","versions":["100.0.5"],"published":"2024-05-30T17:03:44Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"flexi-r9x","id":"MAL-2026-22016","aliases":["GHSA-3j8q-377f-8vwg"],"published":"2026-12-18T00:58:59Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"flexible-amaranth-haddock","id":"MAL-2025-68359","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"flexible-aquamarine-bedbug","id":"MAL-2025-68360","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"flexible-blush-coyote","id":"MAL-2025-138724","published":"2025-11-12T03:04:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -129916,7 +129923,7 @@
 {"name":"moonstone-miirg-i8ajx-xanadu-project","id":"MAL-2025-26694","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"moonstone-shtxx-lravh-glow-project","id":"MAL-2025-26695","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"moonstone-tfdt7-bwqyw-iris-project","id":"MAL-2025-26696","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"moontasks-lite","id":"MAL-2026-21950","aliases":["GHSA-33wr-27gg-5fjc"],"versions":["0.1.6"],"published":"2026-12-17T06:37:38Z","modified":"2026-12-17T07:52:17Z"}
+{"name":"moontasks-lite","id":"MAL-2026-21950","aliases":["GHSA-33wr-27gg-5fjc"],"versions":["0.1.5","0.1.6"],"published":"2026-12-17T06:37:38Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"moontee","id":"MAL-2025-26697","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"moontose","id":"MAL-2026-11334","aliases":["GHSA-3675-4v4m-cxv9"],"published":"2026-07-31T00:52:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"moonworld","id":"MAL-2025-26698","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -154067,6 +154074,7 @@
 {"name":"postcss-airbnb-query-start","id":"MAL-2025-146378","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"postcss-animate-css-vars","id":"MAL-2026-12418","aliases":["GHSA-432g-6qr7-8hvh"],"published":"2026-08-05T12:26:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"postcss-animatecss","id":"MAL-2026-10539","versions":["1.0.1","1.0.2"],"published":"2026-07-14T03:37:23Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"postcss-animated-css-plugin","id":"MAL-2026-22014","aliases":["GHSA-ccw8-92xh-6qhv"],"published":"2026-12-18T00:30:10Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"postcss-atlas-graphql-spectron-webdriver","id":"MAL-2025-146379","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"postcss-await-janus-triton","id":"MAL-2025-146380","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"postcss-babel-centauri-orbit","id":"MAL-2025-188774","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -186244,6 +186252,7 @@
 {"name":"tailwind-animatecss-form","id":"MAL-2026-17743","aliases":["GHSA-pp69-57rc-3v49"],"published":"2026-10-09T15:21:55Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"tailwind-animatecss-kit","id":"MAL-2026-18079","versions":["2.0.6"],"published":"2026-10-19T00:00:00Z","modified":"2026-10-20T10:32:01Z"}
 {"name":"tailwind-animatecss-uniform","id":"MAL-2026-17667","aliases":["GHSA-hxvr-77vv-6r85"],"published":"2026-10-07T18:36:40Z","modified":"2026-10-11T03:39:29Z"}
+{"name":"tailwind-animated-css-plugin","id":"MAL-2026-22015","aliases":["GHSA-q72c-ww2g-7f34"],"published":"2026-12-18T00:30:11Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"tailwind-animates","id":"MAL-2026-6727","aliases":["GHSA-3cr6-gpr8-pjfm"],"published":"2026-07-02T14:55:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tailwind-animation-founder","id":"MAL-2026-12218","versions":["2.5.7"],"published":"2026-08-05T09:06:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tailwind-animationbased","id":"MAL-2025-192640","aliases":["GHSA-wp25-rrp2-mfgj"],"published":"2025-12-19T08:32:28Z","modified":"2026-10-02T05:38:49Z"}
@@ -198732,15 +198741,3 @@
 {"name":"trigger-gitlab-pipeline","id":"MAL-2025-694","versions":["1.1.0"],"published":"2025-01-30T16:55:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triggerator-backend","id":"MAL-2025-37197","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"triggeredautocomplete","id":"MAL-2024-3238","versions":["1.0.0"],"published":"2024-06-25T13:06:26Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trigiated","id":"MAL-2024-7881","aliases":["GHSA-vfcf-x68q-vm47"],"published":"2024-08-01T06:00:27Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trigo-react-app","id":"MAL-2025-190702","aliases":["GHSA-gr3j-396j-pcc4"],"versions":["4.1.2"],"published":"2025-11-24T13:12:46Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trigonometriaparaleigospdf_new__gurt","id":"MAL-2026-21550","aliases":["GHSA-46hg-8wv7-8g9h"],"published":"2026-12-07T18:36:20Z","modified":"2026-12-08T00:07:29Z"}
-{"name":"trigwars","id":"MAL-2025-37198","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trijinx","id":"MAL-2025-37199","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"triley","id":"MAL-2025-37200","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trilit","id":"MAL-2025-37201","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trill-velvet-lbp076-project","id":"MAL-2025-37202","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trill_lkvbo_eayf3_ocean","id":"MAL-2025-37203","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trill_odmhp_uteo6_lily","id":"MAL-2025-37204","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trill_qjh5p_mpkhe_fountain","id":"MAL-2025-37205","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trill_vd8mj_nb12g_vantage","id":"MAL-2025-37206","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
