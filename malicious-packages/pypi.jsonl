@@ -6711,6 +6711,7 @@
 {"name":"py-encodevirtualgui","id":"MAL-2023-5103","published":"2023-02-25T23:33:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-eth-keystore","id":"MAL-2026-22047","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:08:57Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"py-eth-wallet","id":"MAL-2026-22048","versions":["1.0.0","1.0.1"],"published":"2026-12-18T15:10:01Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"py-frame-helper","id":"MAL-2026-22105","versions":["0.0.1"],"published":"2026-12-19T21:14:07Z","modified":"2026-12-19T22:37:53Z"}
 {"name":"py-gamecccpu","id":"MAL-2023-5104","published":"2023-02-25T23:12:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-gamecv","id":"MAL-2023-5105","published":"2023-02-25T16:48:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"py-gameedcc","id":"MAL-2023-5106","published":"2023-02-25T23:30:19Z","modified":"2026-10-02T05:38:49Z"}
