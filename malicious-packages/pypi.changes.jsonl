@@ -1,3 +1,15 @@
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"fixall211","id":"MAL-2026-22078","versions":["1.0.0"],"published":"2026-12-19T09:18:12Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"lighter-points-mcp","id":"MAL-2026-22079","versions":["1.0.0","1.0.1"],"published":"2026-12-19T09:22:03Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"orbit-sync","id":"MAL-2026-22080","versions":["1.0.0"],"published":"2026-12-19T09:18:19Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"qorin-ui","id":"MAL-2026-22081","versions":["1.0.0"],"published":"2026-12-19T09:18:49Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"qorin-widgets","id":"MAL-2026-22082","versions":["1.0.0"],"published":"2026-12-19T09:18:33Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"quartz-tools","id":"MAL-2026-22083","versions":["1.0.0"],"published":"2026-12-19T09:18:42Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxheal201","id":"MAL-2026-22084","versions":["1.0.0"],"published":"2026-12-19T09:17:54Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxheal202","id":"MAL-2026-22077","versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4"],"published":"2026-12-19T07:47:22Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxheal204","id":"MAL-2026-22085","versions":["1.0.0"],"published":"2026-12-19T09:18:00Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxhelper209","id":"MAL-2026-22086","versions":["1.0.0"],"published":"2026-12-19T09:17:40Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxstealth203","id":"MAL-2026-22087","versions":["1.0.0"],"published":"2026-12-19T09:17:47Z"}
+{"op":"upsert","modified":"2026-12-19T09:43:10Z","name":"rdxstealth211","id":"MAL-2026-22088","versions":["1.0.0"],"published":"2026-12-19T09:18:25Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"accelerateeinops","id":"MAL-2026-22064","versions":["0.1.0"],"published":"2026-12-18T19:57:19Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"alphaevo","id":"MAL-2026-22065","versions":["0.1.0"],"published":"2026-12-18T19:57:21Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"auto-edit-video","id":"MAL-2026-22066","versions":["0.1.0"],"published":"2026-12-18T19:57:42Z"}

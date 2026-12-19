@@ -3128,6 +3128,7 @@
 {"name":"financial-crimes-general-utils","id":"MAL-2026-2107","versions":["3.9.12"],"published":"2026-03-23T13:56:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fire-eye-bcs","id":"MAL-2025-192892","versions":["2","2.3","2.4"],"published":"2025-12-23T08:38:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fireeye-main","id":"MAL-2025-192893","versions":["2.0.0","2.6"],"published":"2025-12-23T08:38:27Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"fixall211","id":"MAL-2026-22078","versions":["1.0.0"],"published":"2026-12-19T09:18:12Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"fkaks","id":"MAL-2026-6382","versions":["0.0.1"],"published":"2026-06-24T06:40:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fkask","id":"MAL-2025-925","versions":["3.1.8.dev0"],"published":"2024-12-24T18:09:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"flaask","id":"MAL-2025-192945","versions":["0.0.1","0.0.2","0.0.3","0.0.4"],"published":"2025-12-27T08:53:06Z","modified":"2026-10-02T05:38:49Z"}
@@ -5066,6 +5067,7 @@
 {"name":"license-utils-kit","id":"MAL-2026-2084","versions":["0.1a0","0.1a1","0.1b1","0.1b2","0.1b3","0.1b4","0.1rc1","0.1rc2","0.1rc3"],"published":"2026-03-23T09:41:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"licensemonitor","id":"MAL-2024-10826","versions":["99.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"licloud","id":"MAL-2026-16219","versions":["0.2.7a0","0.2.8"],"published":"2026-09-16T06:54:28Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"lighter-points-mcp","id":"MAL-2026-22079","versions":["1.0.0","1.0.1"],"published":"2026-12-19T09:22:03Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"lightfm-ext","id":"MAL-2025-41695","versions":["1.0"],"published":"2025-08-28T07:11:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"lightgboost","id":"MAL-2025-191781","versions":["1.1.1","1.1.2","1.1.3","1.1.4"],"published":"2025-02-05T22:04:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"lightmock","id":"MAL-2026-2233","versions":["0.1.0"],"published":"2026-03-26T08:27:10Z","modified":"2026-10-02T05:38:49Z"}
@@ -5863,6 +5865,7 @@
 {"name":"oraceldb","id":"MAL-2026-866","versions":["1.0.0"],"published":"2026-02-12T08:03:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oracle-lag-sniper","id":"MAL-2026-3223","versions":["1.2.0"],"published":"2026-05-01T22:14:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oracle-tools","id":"MAL-2024-11650","versions":["0.20.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"orbit-sync","id":"MAL-2026-22080","versions":["1.0.0"],"published":"2026-12-19T09:18:19Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"orchestr8-platform","id":"MAL-2026-5321","versions":["3.3.2"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"orchestril","id":"MAL-2026-18142","versions":["0.1.0"],"published":"2026-10-21T23:09:08Z","modified":"2026-10-21T23:52:32Z"}
 {"name":"orion-algo-extrapol","id":"MAL-2024-11651","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
@@ -8034,6 +8037,8 @@
 {"name":"qimsdk-app-builder","id":"MAL-2026-20120","versions":["0.0.0","0.1.0"],"published":"2026-11-18T09:20:22Z","modified":"2026-11-18T12:24:03Z"}
 {"name":"qlinforge","id":"MAL-2026-10091","versions":["0.3.2"],"published":"2026-07-09T16:55:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"qoeoe","id":"MAL-2026-15927","versions":["0.1.0"],"published":"2026-09-04T10:27:28Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"qorin-ui","id":"MAL-2026-22081","versions":["1.0.0"],"published":"2026-12-19T09:18:49Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"qorin-widgets","id":"MAL-2026-22082","versions":["1.0.0"],"published":"2026-12-19T09:18:33Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"qowa","id":"MAL-2026-18218","versions":["0.1.0"],"published":"2026-10-23T08:21:14Z","modified":"2026-10-23T10:37:27Z"}
 {"name":"qrbarcodegen","id":"MAL-2024-5841","versions":["1.0.3"],"published":"2024-06-25T13:41:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"qrcodegeneration","id":"MAL-2024-5842","versions":["1.0.3"],"published":"2024-06-25T13:41:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -8045,6 +8050,7 @@
 {"name":"quant-backtest-helpers","id":"MAL-2026-5152","versions":["1.0.1"],"published":"2026-06-02T04:59:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"quantiumbase","id":"MAL-2024-5846","aliases":["SNYK-PYTHON-QUANTIUMBASE-5820012"],"versions":["0.7.0","0.8.1"],"published":"2024-06-25T13:41:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"quantumania","id":"MAL-2026-1912","versions":["0.0.3"],"published":"2026-03-18T12:17:56Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"quartz-tools","id":"MAL-2026-22083","versions":["1.0.0"],"published":"2026-12-19T09:18:42Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"quasitonnts","id":"MAL-2026-17917","versions":["0.1.0"],"published":"2026-10-17T17:03:49Z","modified":"2026-10-17T18:55:49Z"}
 {"name":"quatre","id":"MAL-2026-7465","versions":["3.0.0"],"published":"2026-07-07T11:50:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"quatres","id":"MAL-2026-4829","versions":["3.0.1"],"published":"2026-05-27T01:54:23Z","modified":"2026-10-02T05:38:49Z"}
@@ -8188,6 +8194,12 @@
 {"name":"rcyptocompare","id":"MAL-2023-2145","published":"2023-02-09T18:51:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rcyptofeed","id":"MAL-2023-2146","published":"2023-02-09T18:45:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rdependency1337","id":"MAL-2024-5851","versions":["1.0.0"],"published":"2024-06-25T13:41:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"rdxheal201","id":"MAL-2026-22084","versions":["1.0.0"],"published":"2026-12-19T09:17:54Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"rdxheal202","id":"MAL-2026-22077","versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4"],"published":"2026-12-19T07:47:22Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"rdxheal204","id":"MAL-2026-22085","versions":["1.0.0"],"published":"2026-12-19T09:18:00Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"rdxhelper209","id":"MAL-2026-22086","versions":["1.0.0"],"published":"2026-12-19T09:17:40Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"rdxstealth203","id":"MAL-2026-22087","versions":["1.0.0"],"published":"2026-12-19T09:17:47Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"rdxstealth211","id":"MAL-2026-22088","versions":["1.0.0"],"published":"2026-12-19T09:18:25Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"reade","id":"MAL-2025-6574","versions":["0.1"],"published":"2025-07-31T19:16:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"readmecolorama","id":"MAL-2025-5126","aliases":["SNYK-PYTHON-READMECOLORAMA-10305013"],"versions":["0.1.0"],"published":"2025-05-18T00:05:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"readosso","id":"MAL-2025-191852","versions":["0.1.0","0.1.2","0.1.3"],"published":"2025-09-20T08:25:40Z","modified":"2026-10-02T05:38:49Z"}
