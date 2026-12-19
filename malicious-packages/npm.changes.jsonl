@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-19T15:14:44Z","name":"tencent-pcmgr-mcp","id":"MAL-2026-22035","aliases":["GHSA-7x2r-9frc-mwc6"],"versions":["1.0.11","1.0.6","1.0.9"],"published":"2026-12-18T11:03:11Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@jetavie404/why","id":"MAL-2026-22074","versions":["0.0.2"]}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@keirabail/why","id":"MAL-2026-22075","versions":["1.0.1"]}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@willaimg/yatsp","id":"MAL-2026-22053","aliases":["GHSA-jp9h-r2jj-mm3x"],"published":"2026-12-18T15:22:38Z"}
@@ -69,7 +70,6 @@
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"selfsigned-generator","id":"MAL-2026-21049","aliases":["GHSA-m4w9-3wpx-3gf3","SNYK-JS-SELFSIGNEDGENERATOR-23628824"],"published":"2026-11-26T01:30:00Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"session-exp","id":"MAL-2026-20671","aliases":["GHSA-5qgc-qr82-2q6x","SNYK-JS-SESSIONEXP-22994746"],"published":"2026-11-26T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"stylelint-standard","id":"MAL-2026-19233","aliases":["GHSA-3qxq-88j2-x37v","SNYK-JS-STYLELINTSTANDARD-22548918"],"published":"2026-11-13T04:51:38Z"}
-{"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"tencent-pcmgr-mcp","id":"MAL-2026-22035","aliases":["GHSA-7x2r-9frc-mwc6"],"versions":["1.0.9"],"published":"2026-12-18T11:03:11Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"tsp-client","id":"MAL-2026-22029","versions":["0.0.1"],"published":"2026-12-14T12:23:07Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"ungbails","id":"MAL-2026-22009","aliases":["GHSA-47hc-75vj-4mpm"],"published":"2026-12-17T23:35:05Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"uploader-frontend","id":"MAL-2026-12491","aliases":["GHSA-pq6q-33p7-49q7","SNYK-JS-UPLOADERFRONTEND-22839242"],"published":"2026-08-05T13:06:25Z"}

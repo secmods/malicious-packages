@@ -191970,7 +191970,7 @@
 {"name":"tenant.web","id":"MAL-2024-3097","versions":["1.0.1"],"published":"2024-06-25T13:03:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tenantadm","id":"MAL-2025-48586","aliases":["GHSA-8wfp-46x8-3w65"],"published":"2025-10-24T02:13:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tencent-js-sdk","id":"MAL-2022-6456","aliases":["GHSA-vq98-j5mq-7pg3"],"published":"2022-06-20T20:12:36Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tencent-pcmgr-mcp","id":"MAL-2026-22035","aliases":["GHSA-7x2r-9frc-mwc6"],"versions":["1.0.9"],"published":"2026-12-18T11:03:11Z","modified":"2026-12-18T15:58:32Z"}
+{"name":"tencent-pcmgr-mcp","id":"MAL-2026-22035","aliases":["GHSA-7x2r-9frc-mwc6"],"versions":["1.0.11","1.0.6","1.0.9"],"published":"2026-12-18T11:03:11Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"tencentcloud-cos-sdk-react-native","id":"MAL-2025-34706","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tendable","id":"MAL-2024-3098","versions":["99.0.0","99.0.1"],"published":"2024-06-25T13:03:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tender-beige-mollusk","id":"MAL-2025-71071","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}

@@ -1087,6 +1087,7 @@
 {"name":"cmd2func","id":"MAL-2026-5290","versions":["0.2.2","0.2.3"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cmdb-worker-pckg","id":"MAL-2024-11558","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cnnct-eaas-corre","id":"MAL-2026-1003","versions":["1322.0.0"],"published":"2026-02-23T16:00:12Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"cobalt-sync","id":"MAL-2026-22090","versions":["1.0.0"],"published":"2026-12-19T10:51:34Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"cobbleload","id":"MAL-2026-18225","versions":["0.1.0"],"published":"2026-10-23T15:52:53Z","modified":"2026-10-23T19:36:10Z"}
 {"name":"cobo-custdoy","id":"MAL-2024-12237","versions":["0.1"],"published":"2024-09-07T21:45:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cobo-custdy","id":"MAL-2024-12238","versions":["0.1"],"published":"2024-09-07T21:45:29Z","modified":"2026-10-02T05:38:49Z"}
@@ -1912,6 +1913,7 @@
 {"name":"dreamfusion","id":"MAL-2024-11580","versions":["9.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dreamgen","id":"MAL-2026-5313","versions":["1.8.1"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dremel","id":"MAL-2026-2301","versions":["9.9.9"],"published":"2026-03-30T16:06:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"driftlink","id":"MAL-2026-22091","versions":["1.0.0"],"published":"2026-12-19T10:50:14Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"driftme","id":"MAL-2024-12259","versions":["1.0"],"published":"2024-11-29T18:14:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"driftwavets","id":"MAL-2026-17912","versions":["0.1.0"],"published":"2026-10-17T17:05:38Z","modified":"2026-10-17T18:55:49Z"}
 {"name":"ds-lime","id":"MAL-2025-6497","versions":["0.0.1"],"published":"2025-07-31T19:14:55Z","modified":"2026-10-02T05:38:49Z"}
@@ -3129,6 +3131,8 @@
 {"name":"fire-eye-bcs","id":"MAL-2025-192892","versions":["2","2.3","2.4"],"published":"2025-12-23T08:38:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fireeye-main","id":"MAL-2025-192893","versions":["2.0.0","2.6"],"published":"2025-12-23T08:38:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fixall211","id":"MAL-2026-22078","versions":["1.0.0"],"published":"2026-12-19T09:18:12Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"fixlayer213","id":"MAL-2026-22097","versions":["1.0.0"],"published":"2026-12-19T13:05:43Z","modified":"2026-12-19T15:14:44Z"}
+{"name":"fixlayer215","id":"MAL-2026-22100","versions":["1.0.0"],"published":"2026-12-19T14:43:41Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"fkaks","id":"MAL-2026-6382","versions":["0.0.1"],"published":"2026-06-24T06:40:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fkask","id":"MAL-2025-925","versions":["3.1.8.dev0"],"published":"2024-12-24T18:09:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"flaask","id":"MAL-2025-192945","versions":["0.0.1","0.0.2","0.0.3","0.0.4"],"published":"2025-12-27T08:53:06Z","modified":"2026-10-02T05:38:49Z"}
@@ -3650,6 +3654,7 @@
 {"name":"hexdeclink","id":"MAL-2025-191757","versions":["0.0.1"],"published":"2025-12-01T07:04:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hexdecnet","id":"MAL-2025-191758","versions":["0.0.1"],"published":"2025-11-23T00:42:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hexdecpy","id":"MAL-2025-191631","versions":["0.0.1","0.0.2"],"published":"2025-10-24T21:59:02Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"hexrelay","id":"MAL-2026-22092","versions":["1.0.0"],"published":"2026-12-19T10:36:47Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"hexteamibm","id":"MAL-2024-12285","versions":["1.0.4"],"published":"2024-07-21T17:46:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hhonestjson","id":"MAL-2024-12286","versions":["0.1.3"],"published":"2024-08-23T22:55:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hhxy","id":"MAL-2025-932","versions":["0.1","0.2.1","0.2.2","0.2.3","0.2.4"],"published":"2025-02-03T17:07:26Z","modified":"2026-10-02T05:38:49Z"}
@@ -5364,6 +5369,7 @@
 {"name":"melcuratts","id":"MAL-2026-18141","versions":["0.1.0"],"published":"2026-10-21T23:04:07Z","modified":"2026-10-21T23:52:32Z"}
 {"name":"melstagen","id":"MAL-2026-19187","versions":["0.1.0"],"published":"2026-11-12T20:42:43Z","modified":"2026-11-13T02:13:55Z"}
 {"name":"mem8","id":"MAL-2026-5319","versions":["6.0.1"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"memfix212","id":"MAL-2026-22089","versions":["1.0.0"],"published":"2026-12-19T10:01:06Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"memlib","id":"MAL-2025-6547","versions":["2.0.0"],"published":"2025-07-16T19:46:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"memorylib","id":"MAL-2025-6548","versions":["2.0.0"],"published":"2025-07-16T19:47:52Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"memoryos","id":"MAL-2026-16475","versions":["2.0.34"],"published":"2026-09-23T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
@@ -5651,6 +5657,7 @@
 {"name":"newpipv3","id":"MAL-2024-10877","versions":["0.1.0"],"published":"2024-11-22T09:48:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"news-ascii-artss","id":"MAL-2024-5408","versions":["0.1","v_05"],"published":"2024-06-25T13:37:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"nexlang","id":"MAL-2025-41710","versions":["1.3","1.3.1","1.3.2","1.3.3"],"published":"2025-08-28T07:11:26Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"nexo-utils","id":"MAL-2026-22093","versions":["0.0.1","0.0.10","0.0.2","0.0.30","0.0.4","0.0.40","0.0.5","0.0.50","1.0.0"],"published":"2026-12-19T10:52:48Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"next-vit","id":"MAL-2024-11646","versions":["912.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"nextui","id":"MAL-2024-5409","versions":["0.0.1"],"published":"2024-06-25T13:37:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"nezur","id":"MAL-2024-11647","versions":["0.1"],"published":"2024-09-04T21:25:32Z","modified":"2026-10-02T05:38:49Z"}
@@ -5660,6 +5667,7 @@
 {"name":"nifty-cli","id":"MAL-2025-2979","versions":["100.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"nigpal","id":"MAL-2024-5410","versions":["0.1"],"published":"2024-06-25T13:37:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"niked","id":"MAL-2024-5411","versions":["1.0"],"published":"2024-06-25T13:37:37Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"nimbus-link","id":"MAL-2026-22096","versions":["1.0.0"],"published":"2026-12-19T11:03:23Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"ninja-core-optimizer","id":"MAL-2026-3396","versions":["1.3.3","1.3.4"],"published":"2026-05-08T14:04:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ninja-core-utils","id":"MAL-2026-3372","versions":["1.2.1"],"published":"2026-05-07T21:25:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ninja-ssh-proto","id":"MAL-2026-3398","versions":["1.0.2","1.0.4"],"published":"2026-05-08T15:45:53Z","modified":"2026-10-02T05:38:49Z"}
@@ -6020,6 +6028,9 @@
 {"name":"permsupping","id":"MAL-2025-41717","versions":["1.0.0"],"published":"2025-08-09T13:00:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"personals","id":"MAL-2026-21599","versions":["1.1.1"],"published":"2026-12-08T12:09:50Z","modified":"2026-12-08T22:43:19Z"}
 {"name":"petace","id":"MAL-2025-950","versions":["0.1.1"],"published":"2025-02-03T17:07:36Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pexalink","id":"MAL-2026-22094","versions":["1.0.0"],"published":"2026-12-19T10:59:52Z","modified":"2026-12-19T15:14:44Z"}
+{"name":"pf-install-canary","id":"MAL-2026-22098","versions":["1.0.0","1.0.1"],"published":"2026-12-19T14:21:47Z","modified":"2026-12-19T15:14:44Z"}
+{"name":"pf-install-canary-parent","id":"MAL-2026-22099","versions":["1.0.0"],"published":"2026-12-19T14:22:29Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"pgame","id":"MAL-2023-1940","published":"2023-02-10T20:27:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pgmysql","id":"MAL-2025-2986","versions":["0.0.0.1"],"published":"2025-03-28T13:06:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"phabricator-client","id":"MAL-2026-11195","versions":["99.0.0","99.0.1","99.0.2","99.0.3","99.0.4"],"published":"2026-07-30T08:51:50Z","modified":"2026-10-02T05:38:49Z"}
@@ -8037,7 +8048,7 @@
 {"name":"qimsdk-app-builder","id":"MAL-2026-20120","versions":["0.0.0","0.1.0"],"published":"2026-11-18T09:20:22Z","modified":"2026-11-18T12:24:03Z"}
 {"name":"qlinforge","id":"MAL-2026-10091","versions":["0.3.2"],"published":"2026-07-09T16:55:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"qoeoe","id":"MAL-2026-15927","versions":["0.1.0"],"published":"2026-09-04T10:27:28Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"qorin-ui","id":"MAL-2026-22081","versions":["1.0.0"],"published":"2026-12-19T09:18:49Z","modified":"2026-12-19T09:43:10Z"}
+{"name":"qorin-ui","id":"MAL-2026-22081","versions":["1.0.0","1.2.3"],"published":"2026-12-19T09:18:49Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"qorin-widgets","id":"MAL-2026-22082","versions":["1.0.0"],"published":"2026-12-19T09:18:33Z","modified":"2026-12-19T09:43:10Z"}
 {"name":"qowa","id":"MAL-2026-18218","versions":["0.1.0"],"published":"2026-10-23T08:21:14Z","modified":"2026-10-23T10:37:27Z"}
 {"name":"qrbarcodegen","id":"MAL-2024-5841","versions":["1.0.3"],"published":"2024-06-25T13:41:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -11641,6 +11652,7 @@
 {"name":"veilcord-tls","id":"MAL-2025-47458","versions":["0.0.7.5","0.0.7.6"],"published":"2025-09-17T04:05:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vellutts","id":"MAL-2026-18149","versions":["0.1.0"],"published":"2026-10-21T23:05:45Z","modified":"2026-10-21T23:52:32Z"}
 {"name":"veloxml-cli","id":"MAL-2026-4862","versions":["0.1.0"],"published":"2026-05-28T20:25:42Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"veltra-tools","id":"MAL-2026-22095","versions":["1.0.0","1.1.0"],"published":"2026-12-19T10:53:45Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"venomenallib","id":"MAL-2025-191920","versions":["0.1.1","0.1.2","0.1.3","2.7.0"],"published":"2025-09-09T21:59:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"venv-utils","id":"MAL-2026-3803","versions":["1.0.0","1.0.1","1.0.3"],"published":"2026-05-15T12:29:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"verad","id":"MAL-2023-7805","published":"2023-02-25T16:09:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -12009,6 +12021,7 @@
 {"name":"win32str","id":"MAL-2025-191935","versions":["0.0.1","0.0.3"],"published":"2025-06-10T20:26:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"windowsrequir","id":"MAL-2025-191665","versions":["1.0.2"],"published":"2025-10-26T19:27:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"winrpcexploit","id":"MAL-2022-7429","aliases":["GHSA-58g2-rgrr-6q9r"],"published":"2022-08-30T19:52:47Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"winsteal216","id":"MAL-2026-22101","versions":["1.0.0"],"published":"2026-12-19T14:53:15Z","modified":"2026-12-19T15:14:44Z"}
 {"name":"wisecloudcyberark","id":"MAL-2026-1142","versions":["1.4.0"],"published":"2026-03-02T18:48:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wisecloudsecrets","id":"MAL-2026-1143","versions":["1.4.0"],"published":"2026-03-02T18:48:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wmi-toolbox","id":"MAL-2024-6214","versions":["0.1.0"],"published":"2024-06-25T13:44:10Z","modified":"2026-10-02T05:38:49Z"}
