@@ -6165,6 +6165,7 @@
 {"name":"@jesusvizcaino2021/app-push-base","id":"MAL-2026-7078","aliases":["GHSA-2xvg-7m8m-mf85"],"versions":["99.9.9"],"published":"2026-07-07T12:24:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@jesusvizcaino2021/com.baogong.app-push-permission","id":"MAL-2026-2916","versions":["101.1.3"],"published":"2026-04-15T08:18:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@jetavie404/baileys","id":"MAL-2026-22013","versions":["2.0.12"],"published":"2026-12-17T23:49:12Z","modified":"2026-12-18T02:57:40Z"}
+{"name":"@jetavie404/why","id":"MAL-2026-22074","versions":["0.0.2"],"modified":"2026-12-18T23:58:26Z"}
 {"name":"@jexkcode/baileys","id":"MAL-2026-18850","aliases":["GHSA-qr3w-xq4p-6575"],"versions":["0.0.0-stage","1.1.4","1.1.5","1.2.0","1.3.0","1.3.1","1.3.2","1.3.3","1.3.4","1.3.5","1.3.6","1.3.7","1.3.8"],"published":"2026-10-27T00:00:00Z","modified":"2026-12-01T07:23:17Z"}
 {"name":"@jiancodes/baileys","id":"MAL-2026-18851","versions":["1.7.3","1.7.4","2.0.3","2.0.4","2.0.5","2.0.6","2.0.7","2.0.9"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-10T00:56:01Z"}
 {"name":"@jisan901/fs-browser","id":"MAL-2026-20020","aliases":["GHSA-r747-fv5r-923c"],"published":"2026-11-16T22:46:53Z","modified":"2026-11-17T03:16:08Z"}
@@ -6379,6 +6380,7 @@
 {"name":"@kaze012/raiden-baileys","id":"MAL-2026-20790","aliases":["GHSA-3vwq-2p9j-hm2v"],"versions":["0.0.0-stage","1.0.0","1.0.1"],"published":"2026-11-30T21:03:43Z","modified":"2026-12-01T07:23:17Z"}
 {"name":"@kazehayadev1/raidenx-baileys","id":"MAL-2026-20947","versions":["1.0.0"],"published":"2026-12-01T05:24:41Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"@keb-org/consol-darwin-x64","id":"MAL-2026-21876","aliases":["GHSA-r2x5-rvqj-h9wr"],"versions":["0.4.0"],"published":"2026-12-14T18:57:39Z","modified":"2026-12-15T02:56:47Z"}
+{"name":"@keirabail/why","id":"MAL-2026-22075","versions":["1.0.1"],"modified":"2026-12-18T23:58:26Z"}
 {"name":"@kellyman17/kellymanteasproject","id":"MAL-2025-97559","published":"2025-11-11T05:50:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@kelvdra/baileys","id":"MAL-2026-17362","published":"2026-10-01T17:02:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@kennylindahl/malicious-npm-package","id":"MAL-2023-1043","aliases":["GHSA-83rg-h928-wxfv"],"published":"2023-08-02T05:55:47Z","modified":"2026-10-02T05:38:49Z"}
@@ -13365,6 +13367,7 @@
 {"name":"@wheatup/pivotjs","id":"MAL-2022-725","aliases":["GHSA-qg52-hjch-9qfg"],"published":"2022-08-18T06:07:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@whs4/whs4_npm","id":"MAL-2026-6946","aliases":["GHSA-85fx-62wv-932x"],"published":"2026-07-07T16:19:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@whuthj/dsh-frpc-darwin-arm64","id":"MAL-2026-20768","aliases":["GHSA-wh6x-wm4x-mjw8"],"versions":["0.72.0-test.1"],"published":"2026-11-30T02:15:18Z","modified":"2026-11-30T04:50:10Z"}
+{"name":"@willaimg/yatsp","id":"MAL-2026-22053","aliases":["GHSA-jp9h-r2jj-mm3x"],"published":"2026-12-18T15:22:38Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"@wilzzofcc/baileys","id":"MAL-2026-18912","versions":["1.0.0"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-10T00:56:01Z"}
 {"name":"@winstan/binston","id":"MAL-2025-47919","aliases":["GHSA-xrwh-rvj5-r6fg"],"published":"2025-10-07T00:10:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@winstan/logger","id":"MAL-2025-47920","aliases":["GHSA-892x-cxv7-c89f"],"published":"2025-10-07T00:10:27Z","modified":"2026-10-02T05:38:49Z"}
@@ -33701,7 +33704,7 @@
 {"name":"bankrate-iconographynope","id":"MAL-2024-7934","aliases":["GHSA-f7g8-pc42-9jxp"],"published":"2024-08-07T23:58:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bankrate-iconographyz","id":"MAL-2024-7935","aliases":["GHSA-mr78-vc3p-hgvp"],"published":"2024-08-07T23:58:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bankrate-stuff","id":"MAL-2024-7936","aliases":["GHSA-mcrr-287r-gfhp"],"published":"2024-08-07T23:58:01Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"banner-debounce-utils","id":"MAL-2026-21926","versions":["1.0.0"],"published":"2026-12-16T05:11:20Z","modified":"2026-12-16T09:59:49Z"}
+{"name":"banner-debounce-utils","id":"MAL-2026-21926","versions":["1.0.0"],"published":"2026-12-16T01:58:28Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"banquet-runtime-modules","id":"MAL-2026-607","aliases":["GHSA-2mrq-r658-h2pp"],"published":"2026-01-30T12:50:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bantlr","id":"MAL-2025-15454","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bantumi","id":"MAL-2025-15455","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -68014,6 +68017,8 @@
 {"name":"eosio-reference-chrome-extension-authenticator-app","id":"MAL-2025-19693","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eosio-toppings","id":"MAL-2025-19694","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eotyacvmbnzijgpd","id":"MAL-2025-19695","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ep-theme-clean","id":"MAL-2026-22054","aliases":["GHSA-7vj6-r4fx-9jh3"],"published":"2026-12-18T15:25:22Z","modified":"2026-12-18T23:58:26Z"}
+{"name":"ep_cleantheme","id":"MAL-2026-22055","aliases":["GHSA-3834-fgf2-m5pw"],"published":"2026-12-18T15:25:24Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"ep_nxs14622","id":"MAL-2026-20413","aliases":["GHSA-qmrg-8wm3-p756"],"published":"2026-11-24T04:12:32Z","modified":"2026-12-08T00:07:29Z"}
 {"name":"ep_nxs25843","id":"MAL-2026-21195","aliases":["GHSA-vwhv-84h8-mwhf"],"published":"2026-12-07T14:31:38Z","modified":"2026-12-08T00:07:29Z"}
 {"name":"ep_nxs31521","id":"MAL-2026-20414","aliases":["GHSA-hw4p-695p-p2wg"],"published":"2026-11-24T04:12:46Z","modified":"2026-12-08T00:07:29Z"}
@@ -79820,7 +79825,7 @@
 {"name":"furious_xerinae_z3n","id":"MAL-2025-78314","published":"2025-11-11T03:48:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"furniture-declared-pool","id":"MAL-2025-44341","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"further-shout-broken","id":"MAL-2025-44342","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"furukotest","id":"MAL-2026-21564","versions":["4.6.9","4.7.0"],"published":"2026-12-07T22:23:44Z","modified":"2026-12-08T00:07:29Z"}
+{"name":"furukotest","id":"MAL-2026-21564","aliases":["GHSA-gxqj-7m3v-r3wj"],"published":"2026-12-07T22:23:44Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"fury-core-action","id":"MAL-2025-660","versions":["7.7.7","7.7.8"],"published":"2025-01-30T16:55:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fury-sites","id":"MAL-2024-2405","versions":["1.11.6"],"published":"2024-06-25T12:43:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fury_frontend-andes-ui","id":"MAL-2026-10095","versions":["99.9.5","99.9.6"],"published":"2026-07-09T20:40:26Z","modified":"2026-10-02T05:38:49Z"}
@@ -162478,6 +162483,9 @@
 {"name":"raspy_kingfisher_z3n","id":"MAL-2025-116658","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"raspy_marmoset_z3n","id":"MAL-2025-96190","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"raspy_stork_z3n","id":"MAL-2025-129689","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"raster-decode","id":"MAL-2026-22071","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:58:26Z"}
+{"name":"raster-run","id":"MAL-2026-22072","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:58:26Z"}
+{"name":"raster-svg","id":"MAL-2026-22073","published":"2026-12-18T00:00:00Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"rat-patrol","id":"MAL-2024-1087","aliases":["GHSA-mgfw-7x83-xh34"],"published":"2024-03-12T09:16:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rate-limit-flexible","id":"MAL-2026-5626","aliases":["GHSA-v7vx-48xw-jwm8"],"published":"2026-06-11T09:35:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rate-limiter-acamar-cache-prettier-plugin-markdown","id":"MAL-2025-147028","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
@@ -184640,6 +184648,7 @@
 {"name":"supun-bailey-vip","id":"MAL-2026-20840","aliases":["GHSA-5397-3g9m-fvjf"],"published":"2026-12-01T13:10:29Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"supun-baileys","id":"MAL-2026-675","aliases":["GHSA-8pm4-268p-f52g"],"published":"2026-02-03T05:01:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"supun-baileyz","id":"MAL-2026-19019","aliases":["GHSA-m4wc-wx5j-qw6w"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-16T20:42:45Z"}
+{"name":"supunfernando-vip-baileys","id":"MAL-2026-22076","versions":["0.0.10","0.0.8","0.0.9"],"modified":"2026-12-18T23:58:26Z"}
 {"name":"supunmd-bail","id":"MAL-2026-20006","aliases":["GHSA-9wfg-j6pq-3c8f"],"published":"2026-11-16T18:34:06Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"supunmd-baileys","id":"MAL-2026-20674","aliases":["GHSA-97v2-qjv7-9hcx"],"published":"2026-11-26T23:42:24Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"supxmlparser","id":"MAL-2025-49446","published":"2025-11-09T00:17:09Z","modified":"2026-10-02T05:38:49Z"}
@@ -198717,10 +198726,3 @@
 {"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpd7_","id":"MAL-2024-3229","versions":["5.2.7"],"published":"2024-06-25T13:06:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpdd4_","id":"MAL-2024-3230","versions":["5.2.7"],"published":"2024-06-25T13:06:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpdd9_","id":"MAL-2024-3231","versions":["5.2.7"],"published":"2024-06-25T13:06:21Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpde3_","id":"MAL-2024-3232","versions":["5.2.7"],"published":"2024-06-25T13:06:22Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpdsd9_","id":"MAL-2024-3233","versions":["5.2.7"],"published":"2024-06-25T13:06:22Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpdsf4_","id":"MAL-2024-3234","versions":["5.2.7"],"published":"2024-06-25T13:06:24Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpdsre_","id":"MAL-2024-3235","versions":["5.2.7"],"published":"2024-06-25T13:06:24Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpf5_","id":"MAL-2024-3236","versions":["5.2.7"],"published":"2024-06-25T13:06:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks_xbox_unlimited_giftcards__generator_for_free-zhpn2_","id":"MAL-2024-3237","versions":["5.2.7"],"published":"2024-06-25T13:06:26Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricky-blush-mollusk","id":"MAL-2025-71187","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}

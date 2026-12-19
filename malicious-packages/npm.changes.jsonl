@@ -1,3 +1,15 @@
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@jetavie404/why","id":"MAL-2026-22074","versions":["0.0.2"]}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@keirabail/why","id":"MAL-2026-22075","versions":["1.0.1"]}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"@willaimg/yatsp","id":"MAL-2026-22053","aliases":["GHSA-jp9h-r2jj-mm3x"],"published":"2026-12-18T15:22:38Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"banner-debounce-utils","id":"MAL-2026-21926","versions":["1.0.0"],"published":"2026-12-16T01:58:28Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"ep-theme-clean","id":"MAL-2026-22054","aliases":["GHSA-7vj6-r4fx-9jh3"],"published":"2026-12-18T15:25:22Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"ep_cleantheme","id":"MAL-2026-22055","aliases":["GHSA-3834-fgf2-m5pw"],"published":"2026-12-18T15:25:24Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"furukotest","id":"MAL-2026-21564","aliases":["GHSA-gxqj-7m3v-r3wj"],"published":"2026-12-07T22:23:44Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-decode","id":"MAL-2026-22071","published":"2026-12-18T00:00:00Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-run","id":"MAL-2026-22072","published":"2026-12-18T00:00:00Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-svg","id":"MAL-2026-22073","published":"2026-12-18T00:00:00Z"}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"supunfernando-vip-baileys","id":"MAL-2026-22076","versions":["0.0.10","0.0.8","0.0.9"]}
+{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"udclient","id":"MAL-2026-22056","versions":["7.0.5","7.0.6"],"published":"2026-12-18T16:43:42Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"@aaasd/pocpoc","id":"MAL-2026-21052","aliases":["GHSA-8xjw-9fpp-rvjh","SNYK-JS-AAASDPOCPOC-23628840"],"published":"2026-12-03T18:14:22Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"@aronnaxlin/hop-linux-x64","id":"MAL-2026-22041","aliases":["GHSA-pghm-7jq7-9438"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T14:39:38Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"@awazevr/mfe-common.contexts.guest-auth","id":"MAL-2026-20277","aliases":["GHSA-33v7-c769-3ww7","SNYK-JS-AWAZEVRMFECOMMONCONTEXTSGUESTAUTH-22732689"],"versions":["1.0.0"],"published":"2026-11-20T02:14:27Z"}
@@ -171,7 +183,6 @@
 {"op":"upsert","modified":"2026-12-16T09:59:49Z","name":"@vitest-core/vitest","id":"MAL-2026-21903","aliases":["GHSA-vj4r-jvv5-2g25"],"published":"2026-12-13T21:00:00Z"}
 {"op":"delete","modified":"2026-12-16T09:59:49Z","name":"adorn"}
 {"op":"upsert","modified":"2026-12-16T09:59:49Z","name":"arslanmd-baileys","id":"MAL-2026-21826","versions":["1.0.1","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7","1.0.8","1.0.9"],"published":"2026-12-16T02:04:27Z"}
-{"op":"upsert","modified":"2026-12-16T09:59:49Z","name":"banner-debounce-utils","id":"MAL-2026-21926","versions":["1.0.0"],"published":"2026-12-16T05:11:20Z"}
 {"op":"upsert","modified":"2026-12-16T09:59:49Z","name":"betspace-core-ui","id":"MAL-2026-21917","versions":["9.9.9"],"published":"2026-12-16T00:45:36Z"}
 {"op":"upsert","modified":"2026-12-16T09:59:49Z","name":"email-template-generator","id":"MAL-2026-21909","versions":["1.1.0","1.1.1","1.1.2","1.1.3","1.1.4"],"published":"2026-12-16T02:03:06Z"}
 {"op":"delete","modified":"2026-12-16T09:59:49Z","name":"encrata-cli"}
@@ -702,7 +713,6 @@
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"free_film_rab_ne_bana_di_jodi_versi_indonesia_exclusive__tn","id":"MAL-2026-21301","aliases":["GHSA-8x7c-75wm-23p5"],"published":"2026-12-07T17:51:27Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"free_mp3_celine_dion_full_album_rar_exclusive__485d","id":"MAL-2026-21302","aliases":["GHSA-5j39-6qh7-r94j"],"published":"2026-12-07T17:50:32Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"full-watch-royal-crackers-season-1-episode-1-online","id":"MAL-2026-21466","aliases":["GHSA-fcc5-42cx-9x32"],"published":"2026-12-07T18:28:35Z"}
-{"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"furukotest","id":"MAL-2026-21564","versions":["4.6.9","4.7.0"],"published":"2026-12-07T22:23:44Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"ganzer-film-the-popes-exorcist-2023-stream-deutsch-kostenlos","id":"MAL-2026-21303","aliases":["GHSA-8r32-78wr-9mrm"],"published":"2026-12-07T17:39:28Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"ganzer-the-popes-exorcist-ganzer-film-complete-online","id":"MAL-2026-21304","aliases":["GHSA-wjch-2w34-jgrc"],"published":"2026-12-07T17:39:28Z"}
 {"op":"upsert","modified":"2026-12-08T00:07:29Z","name":"geheime-l-gen-stream-deutsch-kino-anpr","id":"MAL-2026-21467","aliases":["GHSA-crv6-f7pq-phhc"],"published":"2026-12-07T18:22:14Z"}
