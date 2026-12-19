@@ -340,6 +340,7 @@
 {"name":"ase-jreq","id":"MAL-2025-191684","versions":["0.0.3"],"published":"2025-07-07T08:38:56Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aseity","id":"MAL-2026-17200","versions":["0.1.0"],"published":"2026-09-27T14:15:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aseitylab","id":"MAL-2026-17240","versions":["0.1.0","0.1.1"],"published":"2026-09-28T21:24:44Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ashcombe-conditions-parser","id":"MAL-2026-22102","versions":["1.0.2"],"published":"2026-12-19T15:19:34Z","modified":"2026-12-19T19:23:51Z"}
 {"name":"aslmutetion","id":"MAL-2024-11529","versions":["98.7","99.7"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"asmutation","id":"MAL-2024-10405","versions":["99.7"],"published":"2024-11-06T08:01:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"asn1tool","id":"MAL-2024-11530","versions":["0.167.0","0.167.1"],"published":"2024-11-10T22:28:42Z","modified":"2026-10-02T05:38:49Z"}
