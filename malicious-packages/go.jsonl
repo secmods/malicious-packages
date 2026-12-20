@@ -9,6 +9,7 @@
 {"name":"github.com/BufferZoneCorp/grpc-client","id":"MAL-2026-3627","published":"2026-05-13T03:09:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"github.com/BufferZoneCorp/log-core","id":"MAL-2026-3628","published":"2026-05-13T03:09:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"github.com/BufferZoneCorp/net-helper","id":"MAL-2026-3629","published":"2026-05-13T03:09:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"github.com/asyncapi/spec-json-schemas/v6","id":"MAL-2026-22121","versions":["6.11.2"],"published":"2026-12-20T02:57:19Z","modified":"2026-12-20T13:53:21Z"}
 {"name":"github.com/belatedplanet/hypert","id":"MAL-2025-2544","published":"2025-03-19T23:58:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"github.com/boltdb-go/bolt","id":"MAL-2025-2545","published":"2025-03-19T23:54:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"github.com/dimetro-only/slv","id":"MAL-2026-21954","published":"2026-11-26T01:30:00Z","modified":"2026-12-17T07:52:17Z"}

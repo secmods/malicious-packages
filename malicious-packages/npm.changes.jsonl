@@ -1,3 +1,6 @@
+{"op":"upsert","modified":"2026-12-20T13:53:21Z","name":"magpie-privacy-cn","id":"MAL-2026-22122","aliases":["GHSA-wq6g-hg93-jv76"],"versions":["0.2.2"],"published":"2026-12-20T11:32:31Z"}
+{"op":"upsert","modified":"2026-12-20T13:53:21Z","name":"memphia","id":"MAL-2026-22123","aliases":["GHSA-xrw5-49f6-cpqq"],"versions":["1.1.0-rc.6"],"published":"2026-12-20T12:44:57Z"}
+{"op":"upsert","modified":"2026-12-20T13:53:21Z","name":"pmhq-dist-win-x64","id":"MAL-2026-19945","aliases":["GHSA-xxrh-88wg-7qf4"],"versions":["9.0.2","9.0.5","9.0.6"],"published":"2026-11-16T00:12:56Z"}
 {"op":"upsert","modified":"2026-12-20T07:17:12Z","name":"@alexa-ai/cli","id":"MAL-2026-22115","versions":["99.0.0","99.0.1"],"published":"2026-12-20T04:49:52Z"}
 {"op":"upsert","modified":"2026-12-20T07:17:12Z","name":"@awangxcode/qiro-baileys","id":"MAL-2026-22116","versions":["1.1.1","1.1.2"],"published":"2026-12-20T04:50:30Z"}
 {"op":"upsert","modified":"2026-12-20T07:17:12Z","name":"@ferzx/xbails","id":"MAL-2026-22020","versions":["0.0.1"],"published":"2026-12-20T04:56:10Z"}
@@ -1164,7 +1167,6 @@
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"nzjdb-cfzol-util","id":"MAL-2026-20989","aliases":["GHSA-xgg6-8p25-qf63"],"published":"2026-12-02T15:45:06Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"odzyk-vvtyb-util","id":"MAL-2026-20990","aliases":["GHSA-42x3-q62g-v3rm"],"published":"2026-12-02T15:45:06Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"openroaming-l402-gateway","id":"MAL-2026-20979","aliases":["GHSA-w3hw-m55c-pf8p"],"published":"2026-12-02T14:22:21Z"}
-{"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"pmhq-dist-win-x64","id":"MAL-2026-19945","aliases":["GHSA-xxrh-88wg-7qf4"],"versions":["9.0.2","9.0.6"],"published":"2026-11-16T00:12:56Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"qayra-rqvnd-util","id":"MAL-2026-20991","aliases":["GHSA-47r7-6qfx-g583"],"published":"2026-12-02T15:45:07Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"react-native-datepickerror","id":"MAL-2026-20197","aliases":["GHSA-4j84-264p-wh5w"],"published":"2026-11-18T05:32:03Z"}
 {"op":"upsert","modified":"2026-12-03T05:47:12Z","name":"remote-harness-mcp","id":"MAL-2026-20962","aliases":["GHSA-6j9r-p7q3-pvv7"],"published":"2026-12-02T11:48:30Z"}
