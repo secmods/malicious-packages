@@ -7616,6 +7616,15 @@
 {"name":"pyhrev210","id":"MAL-2026-22069","versions":["1.0.0"],"published":"2026-12-18T20:49:08Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"pyhrev211","id":"MAL-2026-22070","versions":["1.0.0"],"published":"2026-12-18T20:49:22Z","modified":"2026-12-18T23:58:26Z"}
 {"name":"pyhrev213","id":"MAL-2026-22120","versions":["1.0.0"],"published":"2026-12-20T06:38:15Z","modified":"2026-12-20T07:17:12Z"}
+{"name":"pyhrev214","id":"MAL-2026-22147","versions":["1.0.0"],"published":"2026-12-20T19:18:29Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev215","id":"MAL-2026-22148","versions":["1.0.0"],"published":"2026-12-20T19:20:16Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev216","id":"MAL-2026-22149","versions":["1.0.0"],"published":"2026-12-20T19:20:40Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev217","id":"MAL-2026-22150","versions":["1.0.0"],"published":"2026-12-20T19:27:42Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev218","id":"MAL-2026-22151","versions":["1.0.0"],"published":"2026-12-20T19:43:09Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev219","id":"MAL-2026-22152","versions":["1.0.0"],"published":"2026-12-20T19:52:38Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev220","id":"MAL-2026-22153","versions":["1.0.0"],"published":"2026-12-20T20:39:27Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev221","id":"MAL-2026-22154","versions":["1.0.0"],"published":"2026-12-20T20:43:42Z","modified":"2026-12-20T21:59:19Z"}
+{"name":"pyhrev222","id":"MAL-2026-22155","versions":["1.0.0"],"published":"2026-12-20T20:46:36Z","modified":"2026-12-20T21:59:19Z"}
 {"name":"pyhrev99","id":"MAL-2026-21934","versions":["0.0.1"],"published":"2026-12-16T19:01:02Z","modified":"2026-12-18T02:57:40Z"}
 {"name":"pyhthon","id":"MAL-2024-10117","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pyhton","id":"MAL-2024-10118","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
