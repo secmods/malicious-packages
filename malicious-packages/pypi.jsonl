@@ -10335,6 +10335,7 @@
 {"name":"textgradient","id":"MAL-2025-3473","versions":["0.1","0.2","0.3"],"published":"2025-03-28T17:41:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"textharmony","id":"MAL-2024-10830","versions":["99.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"textmesh","id":"MAL-2024-11726","versions":["9.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"textmint","id":"MAL-2026-22109","versions":["1.0.0"],"published":"2026-12-19T23:24:17Z","modified":"2026-12-20T01:30:56Z"}
 {"name":"textwrap-ext","id":"MAL-2026-3408","versions":["1.2.5"],"published":"2026-05-09T20:16:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"textwrap-formatter","id":"MAL-2026-3403","versions":["1.2.4","1.2.5"],"published":"2026-05-09T16:56:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"textwrap-toolkit","id":"MAL-2026-3407","versions":["1.2.2"],"published":"2026-05-09T19:14:44Z","modified":"2026-10-02T05:38:49Z"}

@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-20T01:30:56Z","name":"textmint","id":"MAL-2026-22109","versions":["1.0.0"],"published":"2026-12-19T23:24:17Z"}
 {"op":"upsert","modified":"2026-12-19T22:37:53Z","name":"py-frame-helper","id":"MAL-2026-22105","versions":["0.0.1"],"published":"2026-12-19T21:14:07Z"}
 {"op":"upsert","modified":"2026-12-19T19:23:51Z","name":"ashcombe-conditions-parser","id":"MAL-2026-22102","versions":["1.0.2"],"published":"2026-12-19T15:19:34Z"}
 {"op":"upsert","modified":"2026-12-19T15:14:44Z","name":"cobalt-sync","id":"MAL-2026-22090","versions":["1.0.0"],"published":"2026-12-19T10:51:34Z"}

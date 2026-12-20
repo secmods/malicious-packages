@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-20T01:30:56Z","name":"@corca-org/ceal-win32-x64","id":"MAL-2026-22110","aliases":["GHSA-mpc4-9vg3-j48w"],"versions":["1.1.3"],"published":"2026-12-20T00:19:11Z"}
 {"op":"upsert","modified":"2026-12-19T19:23:51Z","name":"@clanxdev2027/baileys","id":"MAL-2026-22103","versions":["2.0.5","2.0.6"],"published":"2026-12-19T15:47:44Z"}
 {"op":"upsert","modified":"2026-12-19T19:23:51Z","name":"@dekzypedia/baileys","id":"MAL-2026-21906","versions":["7.0.0-dekzy.6","7.2.1-dekzy.1","7.2.3-dekzy.1"],"published":"2026-12-13T15:56:28Z"}
 {"op":"upsert","modified":"2026-12-19T19:23:51Z","name":"@kazehayadev1/raidenx-baileys","id":"MAL-2026-20947","versions":["1.0.0","1.1.0"],"published":"2026-12-01T05:24:41Z"}
