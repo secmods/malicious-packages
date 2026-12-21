@@ -1,3 +1,15 @@
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_3pxicx2","id":"MAL-2024-3165","versions":["5.2.7"],"published":"2024-06-25T13:04:55Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_3pxik8","id":"MAL-2024-3166","versions":["5.2.7"],"published":"2024-06-25T13:04:56Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_3pxis3","id":"MAL-2024-3167","versions":["5.2.7"],"published":"2024-06-25T13:04:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_5gjsp51b","id":"MAL-2024-3168","versions":["1.2.34"],"published":"2024-06-25T13:04:57Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_7dm0j08t","id":"MAL-2024-3169","versions":["1.2.34"],"published":"2024-06-25T13:05:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_e5yu456","id":"MAL-2024-3170","versions":["4.2.7"],"published":"2024-06-25T13:05:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_er5yh45","id":"MAL-2024-3171","versions":["4.2.7"],"published":"2024-06-25T13:05:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_erdas4","id":"MAL-2024-3172","versions":["5.2.7"],"published":"2024-06-25T13:05:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_erdaxd4","id":"MAL-2024-3173","versions":["5.2.7"],"published":"2024-06-25T13:05:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_erdd2","id":"MAL-2024-3174","versions":["5.2.7"],"published":"2024-06-25T13:05:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_erdtg","id":"MAL-2024-3175","versions":["5.2.7"],"published":"2024-06-25T13:05:08Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_ery45","id":"MAL-2024-3176","versions":["4.2.7"],"published":"2024-06-25T13:05:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_ery478","id":"MAL-2024-3177","versions":["5.2.7"],"published":"2024-06-25T13:05:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_eryfg","id":"MAL-2024-3178","versions":["5.2.7"],"published":"2024-06-25T13:05:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks_unlimited_fa_ke_bit_coin_trans_action_generator_freee_unlimited_eryfr4","id":"MAL-2024-3179","versions":["5.2.7"],"published":"2024-06-25T13:05:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -11960,6 +11972,10 @@
 {"name":"vointea","id":"MAL-2025-91982","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"voinzaril","id":"MAL-2025-91983","published":"2025-11-11T04:25:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"voip-callkit","id":"MAL-2025-47416","aliases":["GHSA-w47j-9wvm-45xr"],"versions":["1.0.2","1.0.3"],"published":"2025-09-16T17:05:44Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"voip-core","id":"MAL-2026-22203","aliases":["GHSA-6893-h7xx-5rwv"],"published":"2026-12-21T17:37:16Z","modified":"2026-12-21T23:20:23Z"}
+{"name":"voip-plogme","id":"MAL-2026-22204","aliases":["GHSA-2cmg-2xpg-jcrf"],"published":"2026-12-21T17:37:16Z","modified":"2026-12-21T23:20:23Z"}
+{"name":"voip-tinyasr","id":"MAL-2026-22205","aliases":["GHSA-j4r3-6937-6fqp"],"published":"2026-12-21T17:37:17Z","modified":"2026-12-21T23:20:23Z"}
+{"name":"voip-tts","id":"MAL-2026-22206","aliases":["GHSA-6xc7-gh7m-c6cq"],"published":"2026-12-21T17:37:16Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"voir-rwanda-benin-en-direct-streaming","id":"MAL-2024-3829","versions":["1.0.0"],"published":"2024-06-25T13:19:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vojislav-web3-utils","id":"MAL-2025-3774","aliases":["GHSA-r4w3-6ghm-9f47"],"published":"2025-05-12T06:23:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vojmd-ajgkr-util","id":"MAL-2026-20274","aliases":["GHSA-gcx6-6r3h-7cvr"],"published":"2026-11-20T00:59:58Z","modified":"2026-11-20T01:28:50Z"}

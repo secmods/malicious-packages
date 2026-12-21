@@ -26,4 +26,5 @@
 {"name":"semantic-search-client","id":"MAL-2026-3102","versions":["99.0.1"],"published":"2026-04-27T17:20:59Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sharpnes","id":"MAL-2026-17713","published":"2026-10-09T00:00:00Z","modified":"2026-10-11T03:39:29Z"}
 {"name":"supertag","id":"MAL-2026-3129","versions":["99.1.1"],"published":"2026-04-28T13:36:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tessera-tool","id":"MAL-2026-22197","versions":["0.1.0"],"published":"2026-12-21T17:10:20Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"tinymember","id":"MAL-2026-14340","published":"2026-08-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}

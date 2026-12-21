@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"tessera-tool","id":"MAL-2026-22197","versions":["0.1.0"],"published":"2026-12-21T17:10:20Z"}
 {"op":"upsert","modified":"2026-12-20T01:30:56Z","name":"issuer-node","id":"MAL-2026-22106","versions":["1.1.0"],"published":"2026-12-19T23:13:50Z"}
 {"op":"upsert","modified":"2026-12-20T01:30:56Z","name":"numkeys-cli","id":"MAL-2026-22107","versions":["1.1.0"],"published":"2026-12-19T23:13:29Z"}
 {"op":"upsert","modified":"2026-12-20T01:30:56Z","name":"numkeys-node","id":"MAL-2026-22108","versions":["1.1.0"],"published":"2026-12-19T23:13:41Z"}
