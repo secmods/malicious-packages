@@ -7888,6 +7888,7 @@
 {"name":"python-inance","id":"MAL-2023-2124","published":"2023-02-10T20:33:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"python-kudu","id":"MAL-2025-41725","versions":["0.4.0"],"published":"2025-08-28T07:11:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"python-ledgercommon","id":"MAL-2025-47799","versions":["1.56.10","1.56.11","1.56.12","1.56.13","1.56.14","1.56.2","1.56.3","1.56.4","1.56.5","1.56.6","1.56.7","1.56.8","1.56.9","2.3.1","2.3.2"],"published":"2025-08-21T14:59:29Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"python-lib-tmobile-poptoken-builder","id":"MAL-2026-22174","versions":["0.0.1"],"published":"2026-12-21T03:22:18Z","modified":"2026-12-21T06:34:50Z"}
 {"name":"python-module-installer","id":"MAL-2026-1263","versions":["3.15.10","3.15.6","3.15.7","3.15.8","3.15.9"],"published":"2026-03-06T13:02:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"python-poller-ball","id":"MAL-2024-5786","versions":["0.1.1","0.1.2"],"published":"2024-06-25T13:40:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"python-project-wntliogu","id":"MAL-2024-12334","versions":["0.1.0"],"published":"2024-08-23T22:55:41Z","modified":"2026-10-02T05:38:49Z"}
