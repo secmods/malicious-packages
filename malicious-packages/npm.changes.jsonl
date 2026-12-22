@@ -1,10 +1,15 @@
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"@orbix12/baileyss","id":"MAL-2026-22220","versions":["2.1.0"],"published":"2026-12-22T05:02:43Z"}
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"@xzipss/baileys","id":"MAL-2026-22225","versions":["1.0.0"],"published":"2026-12-22T11:18:26Z"}
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"forge-webapp-helpers","id":"MAL-2026-22226","versions":["1.0.0","1.0.7","1.0.8"],"published":"2026-12-22T11:18:41Z"}
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"sextant-cli-darwin-amd64","id":"MAL-2026-12028","versions":["0.0.1-rc10","0.0.1-rc11","0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc17","0.0.1-rc18","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc22","0.0.1-rc23","0.0.1-rc24","0.0.1-rc25","0.0.1-rc26","0.0.1-rc27","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc31","0.0.1-rc32","0.0.1-rc33","0.0.1-rc34","0.0.1-rc35","0.0.1-rc36","0.0.1-rc37","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc6","0.0.1-rc7","0.0.1-rc8","0.0.1-rc9","0.0.1-rc99"],"published":"2026-08-05T00:09:51Z"}
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"supunfernando-baileys","id":"MAL-2026-22227","versions":["0.0.16"],"published":"2026-12-22T11:18:15Z"}
+{"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"z123-gate","id":"MAL-2026-22219","versions":["1.0.3"],"published":"2026-12-22T04:36:10Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@bebiks-npmreg-org/test-tarlink-4b00a3","id":"MAL-2026-22216","versions":["1.1.35"],"published":"2026-12-22T04:06:12Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@startvibecoding/vibe-browser-win32-x64","id":"MAL-2026-22218","aliases":["GHSA-f7h8-ccf5-65gg"],"versions":["0.1.6"],"published":"2026-12-22T03:40:29Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"b4n1-secrets","id":"MAL-2026-22215","aliases":["GHSA-7r3g-m845-wvxj"],"versions":["0.1.5"],"published":"2026-12-22T03:00:47Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"raster-decode","id":"MAL-2026-22071","aliases":["GHSA-7xj8-45vp-43j4"],"published":"2026-12-18T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"raster-svg","id":"MAL-2026-22073","aliases":["GHSA-7342-cxmc-g356"],"published":"2026-12-18T00:00:00Z"}
-{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"z123-gate","versions":["1.0.3"],"published":"2026-12-22T04:36:10Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmreg-org/test-mxss-1","id":"MAL-2026-22209","versions":["1.0.1"],"published":"2026-12-21T21:58:13Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmreg-org/test-mxss-small","id":"MAL-2026-22210","versions":["1.0.2","1.0.3"],"published":"2026-12-21T21:57:48Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmweb-org/test-npm-xss-meta","id":"MAL-2026-22211","versions":["1.0.0","1.0.2"],"published":"2026-12-21T21:57:58Z"}

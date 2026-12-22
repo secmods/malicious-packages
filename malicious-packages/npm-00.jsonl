@@ -10010,6 +10010,7 @@
 {"name":"@orbitgtbelgium/mapbox-gl-draw-scale-rotate-mode","id":"MAL-2025-190668","aliases":["GHSA-947q-3c48-844q"],"versions":["1.1.1"],"published":"2025-11-24T13:18:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@orbitgtbelgium/orbit-components","id":"MAL-2025-190669","aliases":["GHSA-vfcv-7f9v-4xqw"],"versions":["1.2.9"],"published":"2025-11-24T13:20:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@orbitgtbelgium/time-slider","id":"MAL-2025-190670","aliases":["GHSA-wgfm-v7jm-pc87"],"versions":["1.0.187"],"published":"2025-11-24T13:17:29Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@orbix12/baileyss","id":"MAL-2026-22220","versions":["2.1.0"],"published":"2026-12-22T05:02:43Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"@origindev/ethaccount","id":"MAL-2026-10455","versions":["1.0.0","1.0.1"],"published":"2026-07-13T18:09:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@orion-design-system/components","id":"MAL-2026-5522","versions":["9999.0.0","9999.0.1","9999.0.2","9999.0.3"],"published":"2026-06-10T18:22:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@orion-design-system/foundation","id":"MAL-2026-5523","versions":["9999.0.0","9999.0.1","9999.0.2","9999.0.3","9999.0.4"],"published":"2026-06-10T18:22:05Z","modified":"2026-10-02T05:38:49Z"}
@@ -13597,6 +13598,7 @@
 {"name":"@xz-bails/baileys","id":"MAL-2026-20340","aliases":["GHSA-2hp7-6vj3-6g6f"],"published":"2026-11-23T03:59:24Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"@xzips/baileys","id":"MAL-2026-21180","aliases":["GHSA-jcm4-2hvq-f4jp"],"published":"2026-12-04T05:26:46Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"@xzips/baileyz","id":"MAL-2026-21181","aliases":["GHSA-vg6f-4w53-vjq6"],"published":"2026-12-04T05:50:28Z","modified":"2026-12-21T23:20:23Z"}
+{"name":"@xzipss/baileys","id":"MAL-2026-22225","versions":["1.0.0"],"published":"2026-12-22T11:18:26Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"@xzvbailss/baileys","id":"MAL-2026-19946","aliases":["GHSA-4hv9-79qp-g8gc"],"published":"2026-11-11T00:00:00Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@xzvbailss/xz-protect","id":"MAL-2026-19965","aliases":["GHSA-wfqw-vmc4-vv5j"],"published":"2026-11-16T16:40:23Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@xzvbailss/xzgateway","id":"MAL-2026-19966","aliases":["GHSA-jggq-cwwj-m26g"],"published":"2026-11-16T16:40:22Z","modified":"2026-11-16T20:42:45Z"}
@@ -78432,6 +78434,7 @@
 {"name":"forge-jsx4","id":"MAL-2026-6279","published":"2026-06-22T12:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"forge-jsxy","id":"MAL-2026-3609","aliases":["GHSA-hm2h-78wx-fpxp"],"published":"2026-05-06T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"forge-vscode","id":"MAL-2025-20779","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"forge-webapp-helpers","id":"MAL-2026-22226","versions":["1.0.0","1.0.7","1.0.8"],"published":"2026-12-22T11:18:41Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"forgot-sent","id":"MAL-2025-20780","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"forilcuy","id":"MAL-2025-97827","published":"2025-11-11T05:50:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fork-angular-daterangepicker","id":"MAL-2026-6255","versions":["10.0.0","11.0.0","9.0.0"],"published":"2026-06-21T17:40:39Z","modified":"2026-10-02T05:38:49Z"}
@@ -175414,7 +175417,7 @@
 {"name":"sevilla-test-pkg","id":"MAL-2025-48867","versions":["99.0.0"],"published":"2025-10-23T19:46:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sew23","id":"MAL-2025-33029","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sewing-kit-plugin-quilt","id":"MAL-2025-33030","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"sextant-cli-darwin-amd64","id":"MAL-2026-12028","versions":["0.0.1-rc10","0.0.1-rc11","0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc17","0.0.1-rc18","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc22","0.0.1-rc23","0.0.1-rc24","0.0.1-rc25","0.0.1-rc26","0.0.1-rc27","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc31","0.0.1-rc32","0.0.1-rc33","0.0.1-rc34","0.0.1-rc35","0.0.1-rc36","0.0.1-rc37","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc6","0.0.1-rc7","0.0.1-rc8","0.0.1-rc9"],"published":"2026-08-05T00:09:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"sextant-cli-darwin-amd64","id":"MAL-2026-12028","versions":["0.0.1-rc10","0.0.1-rc11","0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc17","0.0.1-rc18","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc22","0.0.1-rc23","0.0.1-rc24","0.0.1-rc25","0.0.1-rc26","0.0.1-rc27","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc31","0.0.1-rc32","0.0.1-rc33","0.0.1-rc34","0.0.1-rc35","0.0.1-rc36","0.0.1-rc37","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc6","0.0.1-rc7","0.0.1-rc8","0.0.1-rc9","0.0.1-rc99"],"published":"2026-08-05T00:09:51Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"sextant-cli-darwin-arm64","id":"MAL-2026-11997","versions":["0.0.1-rc10","0.0.1-rc11","0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc17","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc22","0.0.1-rc23","0.0.1-rc24","0.0.1-rc25","0.0.1-rc26","0.0.1-rc27","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc31","0.0.1-rc32","0.0.1-rc33","0.0.1-rc34","0.0.1-rc35","0.0.1-rc36","0.0.1-rc37","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc6","0.0.1-rc7","0.0.1-rc8","0.0.1-rc9"],"published":"2026-08-05T00:00:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sextant-cli-linux-amd64","id":"MAL-2026-12029","versions":["0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc18","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc24","0.0.1-rc26","0.0.1-rc27","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc32","0.0.1-rc33","0.0.1-rc34","0.0.1-rc35","0.0.1-rc36","0.0.1-rc37","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc6","0.0.1-rc7","0.0.1-rc9"],"published":"2026-08-05T00:09:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"sextant-cli-linux-arm64","id":"MAL-2026-12043","versions":["0.0.1-rc10","0.0.1-rc11","0.0.1-rc12","0.0.1-rc13","0.0.1-rc14","0.0.1-rc15","0.0.1-rc16","0.0.1-rc17","0.0.1-rc18","0.0.1-rc19","0.0.1-rc20","0.0.1-rc21","0.0.1-rc22","0.0.1-rc23","0.0.1-rc24","0.0.1-rc25","0.0.1-rc26","0.0.1-rc28","0.0.1-rc29","0.0.1-rc30","0.0.1-rc31","0.0.1-rc32","0.0.1-rc33","0.0.1-rc35","0.0.1-rc36","0.0.1-rc38","0.0.1-rc39","0.0.1-rc5","0.0.1-rc7","0.0.1-rc8"],"published":"2026-08-05T00:57:42Z","modified":"2026-10-02T05:38:49Z"}
@@ -184722,6 +184725,7 @@
 {"name":"supun-bailey-vip","id":"MAL-2026-20840","aliases":["GHSA-5397-3g9m-fvjf"],"published":"2026-12-01T13:10:29Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"supun-baileys","id":"MAL-2026-675","aliases":["GHSA-8pm4-268p-f52g"],"published":"2026-02-03T05:01:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"supun-baileyz","id":"MAL-2026-19019","aliases":["GHSA-m4wc-wx5j-qw6w"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-16T20:42:45Z"}
+{"name":"supunfernando-baileys","id":"MAL-2026-22227","versions":["0.0.16"],"published":"2026-12-22T11:18:15Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"supunfernando-vip-baileys","id":"MAL-2026-22076","aliases":["GHSA-q5f3-vfcp-3jc7"],"published":"2026-12-19T15:47:16Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"supunmd-bail","id":"MAL-2026-20006","aliases":["GHSA-9wfg-j6pq-3c8f"],"published":"2026-11-16T18:34:06Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"supunmd-baileys","id":"MAL-2026-20674","aliases":["GHSA-97v2-qjv7-9hcx"],"published":"2026-11-26T23:42:24Z","modified":"2026-12-02T05:07:27Z"}
@@ -198739,6 +198743,3 @@
 {"name":"trick-free-spins-coin-master-march-2023-dezdzl","id":"MAL-2025-46375","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks-updated-tiktok-followers-generator-2023-mfxswe_dfd-dv","id":"MAL-2024-3156","versions":["5.2.7"],"published":"2024-06-25T13:04:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tricks-updated-tiktok-followers-generator-2023-mfxswe_dfd-sdher","id":"MAL-2024-3157","versions":["5.2.7"],"published":"2024-06-25T13:04:48Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks-updated-tiktok-followers-generator-2023-mfxswe_dfd-sdl2","id":"MAL-2024-3158","versions":["5.2.7"],"published":"2024-06-25T13:04:49Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks-updated-tiktok-followers-generator-2023-mfxswe_dfd-sdlot","id":"MAL-2024-3159","versions":["5.2.7"],"published":"2024-06-25T13:04:50Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tricks-updated-tiktok-followers-generator-2023-mfxswe_dfd-ssf4","id":"MAL-2024-3160","versions":["5.2.7"],"published":"2024-06-25T13:04:51Z","modified":"2026-10-02T05:38:49Z"}

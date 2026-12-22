@@ -21,6 +21,8 @@
 {"name":"proc-macro-en","id":"MAL-2026-14339","published":"2026-08-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proc-macro1","id":"MAL-2026-14338","published":"2026-08-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proton-pfff","id":"MAL-2026-6959","versions":["99.99.5"],"published":"2026-07-08T00:55:46Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pure-bigint-internal","id":"MAL-2026-22221","versions":["1.150.0"],"published":"2026-12-22T06:24:02Z","modified":"2026-12-22T12:15:48Z"}
+{"name":"pyapi","id":"MAL-2026-22222","versions":["0.1.1"],"published":"2026-12-22T06:24:08Z","modified":"2026-12-22T12:15:48Z"}
 {"name":"replit_ruspty","id":"MAL-2025-49350","versions":["1.0.0"],"published":"2025-11-04T04:53:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"rustdecimal","id":"MAL-2022-1","aliases":["GHSA-7pwq-f4pq-78gm"],"published":"2022-08-11T15:43:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"semantic-search-client","id":"MAL-2026-3102","versions":["99.0.1"],"published":"2026-04-27T17:20:59Z","modified":"2026-10-02T05:38:49Z"}
@@ -28,3 +30,4 @@
 {"name":"supertag","id":"MAL-2026-3129","versions":["99.1.1"],"published":"2026-04-28T13:36:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tessera-tool","id":"MAL-2026-22197","versions":["0.1.0"],"published":"2026-12-21T17:10:20Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"tinymember","id":"MAL-2026-14340","published":"2026-08-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"warm-cache","id":"MAL-2026-22223","versions":["0.1.0"],"published":"2026-12-22T06:24:22Z","modified":"2026-12-22T12:15:48Z"}
