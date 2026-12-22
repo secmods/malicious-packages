@@ -1,3 +1,10 @@
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@bebiks-npmreg-org/test-tarlink-4b00a3","id":"MAL-2026-22216","versions":["1.1.35"],"published":"2026-12-22T04:06:12Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"@startvibecoding/vibe-browser-win32-x64","id":"MAL-2026-22218","aliases":["GHSA-f7h8-ccf5-65gg"],"versions":["0.1.6"],"published":"2026-12-22T03:40:29Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"b4n1-secrets","id":"MAL-2026-22215","aliases":["GHSA-7r3g-m845-wvxj"],"versions":["0.1.5"],"published":"2026-12-22T03:00:47Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"raster-decode","id":"MAL-2026-22071","aliases":["GHSA-7xj8-45vp-43j4"],"published":"2026-12-18T00:00:00Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"raster-svg","id":"MAL-2026-22073","aliases":["GHSA-7342-cxmc-g356"],"published":"2026-12-18T00:00:00Z"}
+{"op":"upsert","modified":"2026-12-22T04:39:29Z","name":"z123-gate","versions":["1.0.3"],"published":"2026-12-22T04:36:10Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmreg-org/test-mxss-1","id":"MAL-2026-22209","versions":["1.0.1"],"published":"2026-12-21T21:58:13Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmreg-org/test-mxss-small","id":"MAL-2026-22210","versions":["1.0.2","1.0.3"],"published":"2026-12-21T21:57:48Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"@bebiks-npmweb-org/test-npm-xss-meta","id":"MAL-2026-22211","versions":["1.0.0","1.0.2"],"published":"2026-12-21T21:57:58Z"}
@@ -116,9 +123,7 @@
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"ep-theme-clean","id":"MAL-2026-22054","aliases":["GHSA-7vj6-r4fx-9jh3"],"published":"2026-12-18T15:25:22Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"ep_cleantheme","id":"MAL-2026-22055","aliases":["GHSA-3834-fgf2-m5pw"],"published":"2026-12-18T15:25:24Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"furukotest","id":"MAL-2026-21564","aliases":["GHSA-gxqj-7m3v-r3wj"],"published":"2026-12-07T22:23:44Z"}
-{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-decode","id":"MAL-2026-22071","published":"2026-12-18T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-run","id":"MAL-2026-22072","published":"2026-12-18T00:00:00Z"}
-{"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"raster-svg","id":"MAL-2026-22073","published":"2026-12-18T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-18T23:58:26Z","name":"udclient","id":"MAL-2026-22056","versions":["7.0.5","7.0.6"],"published":"2026-12-18T16:43:42Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"@aaasd/pocpoc","id":"MAL-2026-21052","aliases":["GHSA-8xjw-9fpp-rvjh","SNYK-JS-AAASDPOCPOC-23628840"],"published":"2026-12-03T18:14:22Z"}
 {"op":"upsert","modified":"2026-12-18T15:58:32Z","name":"@aronnaxlin/hop-linux-x64","id":"MAL-2026-22041","aliases":["GHSA-pghm-7jq7-9438"],"versions":["0.1.0-preview.3"],"published":"2026-12-18T14:39:38Z"}
