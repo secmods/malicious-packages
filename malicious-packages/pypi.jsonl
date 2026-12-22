@@ -7705,6 +7705,7 @@
 {"name":"pymaniac","id":"MAL-2024-5743","versions":["0.1","0.2","0.4","0.5","0.6","0.7","0.8","0.9","2.0","3.0","4.0","5.0","6.0","7.0","8.0","9.0","9.1"],"published":"2024-06-25T13:40:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pymatcha","id":"MAL-2024-12332","versions":["0.1"],"published":"2024-09-04T21:25:32Z","modified":"2026-11-16T10:16:57Z"}
 {"name":"pymem-win","id":"MAL-2026-16128","versions":["1.14.0","1.14.1","1.14.4","1.14.5","1.14.6"],"published":"2026-09-11T14:47:19Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pymilvus","id":"MAL-2026-22228","versions":["3.0.6"],"published":"2026-12-22T12:13:05Z","modified":"2026-12-22T19:43:18Z"}
 {"name":"pyminor","id":"MAL-2023-8582","aliases":["SNYK-PYTHON-PYMINOR-6069637"],"published":"2023-08-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pymnemonic","id":"MAL-2026-1438","versions":["1.1.2","1.1.3","1.2.5"],"published":"2026-03-15T22:01:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pymocks","id":"MAL-2022-7426","aliases":["GHSA-8rgr-xgx4-q7jq"],"published":"2022-08-30T19:37:30Z","modified":"2026-10-02T05:38:49Z"}
