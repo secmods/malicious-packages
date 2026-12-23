@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-23T23:53:39Z","name":"claudeeyes","id":"MAL-2026-22305","versions":["1.0.4","1.0.5","1.1.0","1.2.0"],"published":"2026-12-23T20:08:05Z"}
 {"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-host-helper-99","id":"MAL-2026-22298","versions":["0.2.1","0.2.2","0.2.3","0.2.4","0.2.5"],"published":"2026-12-23T07:22:37Z"}
 {"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-88","id":"MAL-2026-22299","versions":["1.0.0"],"published":"2026-12-23T07:26:48Z"}
 {"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-90","id":"MAL-2026-22300","versions":["0.1.0","0.1.1"],"published":"2026-12-23T07:45:18Z"}
