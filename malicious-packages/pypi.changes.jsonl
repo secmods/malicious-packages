@@ -1,3 +1,8 @@
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-host-helper-99","id":"MAL-2026-22298","versions":["0.2.1","0.2.2","0.2.3","0.2.4","0.2.5"],"published":"2026-12-23T07:22:37Z"}
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-88","id":"MAL-2026-22299","versions":["1.0.0"],"published":"2026-12-23T07:26:48Z"}
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-90","id":"MAL-2026-22300","versions":["0.1.0","0.1.1"],"published":"2026-12-23T07:45:18Z"}
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-91","id":"MAL-2026-22301","versions":["0.1.0"],"published":"2026-12-23T07:46:40Z"}
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-93","id":"MAL-2026-22302","versions":["0.1.0"],"published":"2026-12-23T08:18:26Z"}
 {"op":"upsert","modified":"2026-12-23T00:00:10Z","name":"assets-sync","id":"MAL-2026-22268","versions":["0.1.0"],"published":"2026-12-22T19:48:48Z"}
 {"op":"upsert","modified":"2026-12-23T00:00:10Z","name":"my-lib-management","id":"MAL-2026-22217","versions":["1.0.0","1.1.0","1.2.0","1.2.1"],"published":"2026-12-22T03:48:58Z"}
 {"op":"upsert","modified":"2026-12-23T00:00:10Z","name":"wsebetvsex","id":"MAL-2026-22269","versions":["1.2.0"],"published":"2026-12-22T21:09:27Z"}

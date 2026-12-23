@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"@vinzzstarid/baileys","id":"MAL-2026-22297","versions":["7.0.4"],"published":"2026-12-23T05:35:42Z"}
+{"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"supunfernando-baileys","id":"MAL-2026-22227","versions":["0.0.16","0.0.17","0.0.18","0.0.19","0.0.20","0.0.22","0.0.23","0.0.24"],"published":"2026-12-22T11:18:15Z"}
 {"op":"upsert","modified":"2026-12-23T05:02:22Z","name":"termtint","id":"MAL-2026-22296","aliases":["GHSA-rjhg-9q87-5vf8"],"versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-23T02:08:09Z"}
 {"op":"upsert","modified":"2026-12-23T00:00:10Z","name":"@okki-aireach/aireach-cli","id":"MAL-2026-22270","aliases":["GHSA-ppch-gc7x-w6j8"],"published":"2026-12-22T21:50:55Z"}
 {"op":"upsert","modified":"2026-12-23T00:00:10Z","name":"@okki-aireach/aireach-cli-darwin-arm64","id":"MAL-2026-22271","aliases":["GHSA-wxg9-8g75-vv5h"],"published":"2026-12-22T21:50:53Z"}
@@ -64,7 +66,6 @@
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"mpc-remote","id":"MAL-2026-22265","aliases":["GHSA-66qc-42g5-rm2w"],"published":"2026-12-22T18:21:11Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"paraglide","id":"MAL-2026-22229","aliases":["GHSA-j2mh-f68w-mjv4"],"published":"2026-12-22T12:12:38Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"simple-timer-util","id":"MAL-2026-22266","aliases":["GHSA-48jw-8v46-cm5w"],"published":"2026-12-22T18:21:11Z"}
-{"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"supunfernando-baileys","id":"MAL-2026-22227","versions":["0.0.16","0.0.17"],"published":"2026-12-22T11:18:15Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"test-forge-utils-helper","id":"MAL-2026-22230","versions":["1.0.4"],"published":"2026-12-22T12:39:56Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"tiny-json-format","id":"MAL-2026-22267","aliases":["GHSA-cp3p-p22x-ghq3"],"published":"2026-12-22T18:21:11Z"}
 {"op":"upsert","modified":"2026-12-22T12:15:48Z","name":"@orbix12/baileyss","id":"MAL-2026-22220","versions":["2.1.0"],"published":"2026-12-22T05:02:43Z"}
