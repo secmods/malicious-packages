@@ -348,6 +348,7 @@
 {"name":"asrdock","id":"MAL-2026-18156","versions":["0.1.0"],"published":"2026-10-22T00:28:12Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"asrloom","id":"MAL-2026-18157","versions":["0.1.0"],"published":"2026-10-22T00:55:11Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"assaulthimars","id":"MAL-2024-11531","versions":["1.3.5"],"published":"2024-08-29T10:57:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"assets-sync","id":"MAL-2026-22268","versions":["0.1.0"],"published":"2026-12-22T19:48:48Z","modified":"2026-12-23T00:00:10Z"}
 {"name":"assistant-threader","id":"MAL-2024-12208","versions":["0.1"],"published":"2024-08-19T09:59:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"assisting-threading","id":"MAL-2024-12209","versions":["0.1"],"published":"2024-08-19T09:59:22Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"assulthimars","id":"MAL-2024-11532","versions":["1.3.5"],"published":"2024-08-29T10:57:16Z","modified":"2026-10-02T05:38:49Z"}
@@ -5558,7 +5559,7 @@
 {"name":"mvdream-threestudio","id":"MAL-2024-11643","versions":["912.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"my-first-pypi-demo","id":"MAL-2025-191651","versions":["0.0.1","0.0.2","0.0.3","0.0.4"],"published":"2025-08-20T16:33:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"my-fun-tools","id":"MAL-2025-6552","versions":["0.1.1","0.1.2"],"published":"2025-06-09T11:26:07Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"my-lib-management","id":"MAL-2026-22217","versions":["1.2.0","1.2.1"],"published":"2026-12-22T03:48:58Z","modified":"2026-12-22T12:15:48Z"}
+{"name":"my-lib-management","id":"MAL-2026-22217","versions":["1.0.0","1.1.0","1.2.0","1.2.1"],"published":"2026-12-22T03:48:58Z","modified":"2026-12-23T00:00:10Z"}
 {"name":"my-main-manager","id":"MAL-2024-12308","versions":["1.0.11","1.0.12","1.0.8","1.0.9"],"published":"2024-12-01T16:55:36Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"my-mcp-server-driving-license-ocr","id":"MAL-2026-19204","versions":["0.1.3"],"published":"2026-11-13T00:49:20Z","modified":"2026-11-13T02:13:55Z"}
 {"name":"my-package-jiecub3","id":"MAL-2026-2962","versions":["1.0.0","1.1.0","1.2.0","1.3.0","1.4.0","1.5.0","1.6.0"],"published":"2026-04-21T06:45:18Z","modified":"2026-10-02T05:38:49Z"}
@@ -12057,6 +12058,7 @@
 {"name":"worldnex","id":"MAL-2025-47813","versions":["1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7","1.1.0","2.0.0","2.0.1"],"published":"2025-09-26T09:14:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wouki-lipok","id":"MAL-2026-20309","versions":["1.0.0"],"published":"2026-11-20T19:26:16Z","modified":"2026-11-21T00:24:58Z"}
 {"name":"wr-test","id":"MAL-2025-1008","versions":["100.1337","101.1337"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"wsebetvsex","id":"MAL-2026-22269","versions":["1.2.0"],"published":"2026-12-22T21:09:27Z","modified":"2026-12-23T00:00:10Z"}
 {"name":"wue","id":"MAL-2024-6215","versions":["1.0"],"published":"2024-06-25T13:44:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wweb","id":"MAL-2024-10217","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wweb3","id":"MAL-2024-10218","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}

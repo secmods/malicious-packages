@@ -1,52 +1,52 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-22T19:43:18Z",
+  "generated_at": "2026-12-23T00:00:10Z",
   "upstream_repo": "https://github.com/ossf/malicious-packages.git",
-  "upstream_commit": "a104d63f5a056f0aa955404c713336cb5b57ac81",
+  "upstream_commit": "9c4f742020c443bac8e380b2670011706a1d5553",
   "changes_since": "2026-10-02T05:38:49Z",
   "changes_window_days": 180,
   "shard_max_bytes": 26214400,
-  "total_records": 243522,
+  "total_records": 243550,
   "ecosystems": {
     "npm": {
       "files": [
         {
           "file": "npm-00.jsonl",
-          "sha256": "a001c7e56434192711a5d4666de4b25e3557ccc3b18fcdfcf73cb403b4f7ed80",
-          "bytes": 26214369,
-          "records": 198738
+          "sha256": "9fa461f3c597603d7a2790d63f2cfc085a88bd3b3e52989223c8f7d70799a55d",
+          "bytes": 26214356,
+          "records": 198727
         },
         {
           "file": "npm-01.jsonl",
-          "sha256": "e569b17bd74c30e1bb7fd60e317203d09844ae088a7dc1325b895f4999361312",
-          "bytes": 3560694,
-          "records": 27286
+          "sha256": "edebc0ed0fdd10e63ae9f458917d42c9592a262cc89f66e32239cf620ae1fa10",
+          "bytes": 3565108,
+          "records": 27323
         }
       ],
-      "records": 226024,
-      "bytes": 29775063,
+      "records": 226050,
+      "bytes": 29779464,
       "changes_file": "npm.changes.jsonl",
-      "changes_sha256": "0705e72797782cce3fe01bf88ddbe9ce932a752cd091ba4d7c4db7636093b970",
-      "changes_bytes": 1045156,
-      "changes_records": 5679,
-      "max_modified": "2026-12-22T19:43:18Z"
+      "changes_sha256": "488a8ea9b82cf30832a710bc18c7ee5b75a0448979e591cb597a192de13b05b8",
+      "changes_bytes": 1049921,
+      "changes_records": 5705,
+      "max_modified": "2026-12-23T00:00:10Z"
     },
     "pypi": {
       "files": [
         {
           "file": "pypi.jsonl",
-          "sha256": "1caddbd620a103da883d10293101d62092c17121c807a861e8e716756b9888c7",
-          "bytes": 1597971,
-          "records": 12250
+          "sha256": "eb89c6d1d7c254ee00387a1c34546fc6c51a98f92d66d964bfdea872081d3110",
+          "bytes": 1598256,
+          "records": 12252
         }
       ],
-      "records": 12250,
-      "bytes": 1597971,
+      "records": 12252,
+      "bytes": 1598256,
       "changes_file": "pypi.changes.jsonl",
-      "changes_sha256": "e194cb170aaa977ec37d915812433ea61a092939f1ca6918b341eada03ea4c56",
-      "changes_bytes": 79505,
-      "changes_records": 520,
-      "max_modified": "2026-12-22T19:43:18Z"
+      "changes_sha256": "8d85f9d349918f87412757d65d0ef6101b1f2394b1ac97f246478a308d080aa0",
+      "changes_bytes": 79818,
+      "changes_records": 522,
+      "max_modified": "2026-12-23T00:00:10Z"
     },
     "go": {
       "files": [
