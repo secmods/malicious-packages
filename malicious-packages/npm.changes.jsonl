@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-24T03:54:53Z","name":"@invulnerabile/baileys","id":"MAL-2026-22310","versions":["1.0.0"],"published":"2026-12-24T02:10:55Z"}
+{"op":"upsert","modified":"2026-12-24T03:54:53Z","name":"mzazibaileys","id":"MAL-2026-22311","versions":["2.3.0","2.3.1","2.3.2"],"published":"2026-12-24T02:12:25Z"}
 {"op":"upsert","modified":"2026-12-23T23:53:39Z","name":"lane-m-snackager-clean","id":"MAL-2026-21739","aliases":["GHSA-m7qj-jjq2-f352"],"published":"2026-12-09T22:34:32Z"}
 {"op":"upsert","modified":"2026-12-23T23:53:39Z","name":"lane-m-snackager-clean2","id":"MAL-2026-21740","aliases":["GHSA-cfcf-pm7c-67pf"],"published":"2026-12-09T22:33:57Z"}
 {"op":"upsert","modified":"2026-12-23T23:53:39Z","name":"lane-m-snackager-probe","id":"MAL-2026-21741","aliases":["GHSA-8p5g-2jx8-x9j8"],"published":"2026-12-09T22:34:04Z"}
