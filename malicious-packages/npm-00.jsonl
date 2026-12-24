@@ -3503,7 +3503,7 @@
 {"name":"@cygnus-dao/core","id":"MAL-2026-19982","aliases":["GHSA-xvg5-r28q-w3wm"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@cygnus-finance/sdk","id":"MAL-2026-19983","aliases":["GHSA-c644-r8pf-rm6g"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@cygnusfi/sdk","id":"MAL-2026-19984","aliases":["GHSA-4457-ccp3-7jpx"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
-{"name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z","modified":"2026-12-22T04:39:29Z"}
+{"name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"@d0ug_dc_1/fulfillment-cuprum-auth-widget","id":"MAL-2026-21177","versions":["0.0.1"],"published":"2026-12-04T04:23:12Z","modified":"2026-12-07T10:39:21Z"}
 {"name":"@dadaai/common","id":"MAL-2026-21659","aliases":["GHSA-f6r4-pq37-9p6g"],"published":"2026-12-08T20:53:29Z","modified":"2026-12-08T22:43:19Z"}
 {"name":"@daffaadev/baileys","id":"MAL-2026-18813","versions":["1.0.1"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-10T00:56:01Z"}
@@ -6423,6 +6423,7 @@
 {"name":"@keyv/sqlite","id":"MAL-2026-12023","aliases":["GHSA-4wfp-qcf3-mgqp"],"versions":["6.0.0"],"published":"2026-08-04T13:02:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@keyv/test-suite","id":"MAL-2026-12024","aliases":["GHSA-j45w-h5m8-v3cq"],"versions":["6.0.0"],"published":"2026-08-04T13:01:24Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@keyv/valkey","id":"MAL-2026-12025","aliases":["GHSA-2x7p-3882-mgcg"],"versions":["6.0.0"],"published":"2026-08-04T13:02:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@khafaxyz2010/baileys","id":"MAL-2026-22334","aliases":["GHSA-h5mm-c65m-7jjg"],"published":"2026-12-24T16:48:12Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"@khaznatech/common","id":"MAL-2026-13973","versions":["99.0.0"],"published":"2026-08-13T21:08:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@khaznatech/core","id":"MAL-2026-13974","versions":["99.0.0"],"published":"2026-08-13T21:08:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@khaznatech/utils","id":"MAL-2026-13975","versions":["99.0.0"],"published":"2026-08-13T21:08:51Z","modified":"2026-10-02T05:38:49Z"}
@@ -13037,6 +13038,7 @@
 {"name":"@validator-sdk/pubkey","id":"MAL-2026-5498","aliases":["GHSA-w9ch-gj3p-2cj9"],"published":"2026-06-10T12:16:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@vallensofficial/baileys","id":"MAL-2026-16067","aliases":["GHSA-gg93-mm5f-23v8"],"published":"2026-09-09T02:04:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@vampirchik147/libxmljs2","id":"MAL-2026-1643","versions":["0.19.7"],"published":"2026-03-18T12:35:09Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@vantaloom/plugin-conversations","id":"MAL-2026-22335","aliases":["GHSA-qhhp-j634-xjq4"],"versions":["3.3.0-win32-x64"],"published":"2026-12-24T16:30:04Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"@vantuz/sdk-core","id":"MAL-2026-5886","aliases":["GHSA-pxhh-8x7x-7g7j"],"published":"2026-06-16T14:49:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@vanzky/baileys","id":"MAL-2026-19055","aliases":["GHSA-5g25-2vc4-7gfh"],"published":"2026-11-20T19:25:14Z","modified":"2026-11-21T00:24:58Z"}
 {"name":"@vanzxy/baileys","id":"MAL-2026-18529","aliases":["GHSA-p29j-8jqp-jx9c"],"published":"2026-11-03T15:23:58Z","modified":"2026-11-03T16:41:28Z"}
@@ -63223,6 +63225,7 @@
 {"name":"dsh-vm-tester","id":"MAL-2026-18345","aliases":["GHSA-84fw-gj66-p5v3"],"versions":["0.1.2","0.1.3","0.1.4","0.1.5"],"published":"2026-10-27T20:02:26Z","modified":"2026-11-17T03:16:08Z"}
 {"name":"dsh-volcengine-provider","id":"MAL-2026-18374","aliases":["GHSA-8hr2-m7vq-fhpg"],"versions":["0.2.11","0.2.3","0.2.5","0.2.7","0.2.8"],"published":"2026-10-29T09:28:33Z","modified":"2026-12-15T22:26:54Z"}
 {"name":"dsh-waste-market","id":"MAL-2026-15879","aliases":["GHSA-h4p9-qw93-r884"],"published":"2026-09-03T16:53:38Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"dsh-whaley","id":"MAL-2026-22333","aliases":["GHSA-xq7x-pqmx-c786"],"versions":["0.6.0","0.6.1"],"published":"2026-12-24T16:10:41Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"dshella","id":"MAL-2025-18935","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dshellb","id":"MAL-2025-18936","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dshelld","id":"MAL-2025-18937","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -99653,6 +99656,7 @@
 {"name":"iotspaces","id":"MAL-2022-3948","aliases":["GHSA-jhcj-f4rq-2cqp"],"published":"2022-06-20T20:09:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ip-checking","id":"MAL-2025-42013","published":"2025-08-29T18:55:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ip-checks","id":"MAL-2025-42014","published":"2025-08-29T18:55:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ip-simple-helper","id":"MAL-2026-22325","versions":["1.0.0"],"published":"2026-12-24T14:24:02Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"ipadcalc","id":"MAL-2025-23334","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ipatra","id":"MAL-2025-23335","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ipavowels","id":"MAL-2025-23336","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -130504,6 +130508,10 @@
 {"name":"mtrtestinglalalal","id":"MAL-2025-5040","versions":["0.0.1-security"],"published":"2025-06-11T22:11:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mtsinai-staging","id":"MAL-2023-8316","aliases":["GHSA-75q3-rgvp-4pf8"],"published":"2023-10-09T17:27:52Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mtslink-depconf-probe-profileusername","id":"MAL-2026-14137","versions":["1.0.0"],"published":"2026-08-18T23:04:24Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"mtsso-identity-skills-official","id":"MAL-2026-22326","versions":["10.1.0"],"published":"2026-12-24T14:23:30Z","modified":"2026-12-24T17:59:55Z"}
+{"name":"mtsso-introspect-token","id":"MAL-2026-22327","versions":["10.1.0"],"published":"2026-12-24T14:23:13Z","modified":"2026-12-24T17:59:55Z"}
+{"name":"mtsso-skills-official","id":"MAL-2026-22328","versions":["10.1.0"],"published":"2026-12-24T14:23:39Z","modified":"2026-12-24T17:59:55Z"}
+{"name":"mtsso-token-exchange","id":"MAL-2026-22329","versions":["1.0.0","3.4.0","99.0.0"],"published":"2026-12-24T14:24:32Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"mttdocs","id":"MAL-2025-5637","aliases":["GHSA-wf3w-qmfr-rvjv"],"published":"2025-07-05T15:32:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mtvr3","id":"MAL-2025-26858","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mtvtur-devapptea","id":"MAL-2025-105989","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -142814,6 +142822,7 @@
 {"name":"o7nyfinished","id":"MAL-2022-4997","aliases":["GHSA-x4wg-v6pf-2g8x"],"published":"2022-08-19T03:55:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"o7rcyti43qv","id":"MAL-2025-3912","aliases":["GHSA-p82q-4wmh-78cj","SNYK-JS-O7RCYTI43QV-10177439"],"published":"2025-05-16T05:52:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oa-crm-webapi","id":"MAL-2026-5745","versions":["9.9.99"],"published":"2026-06-13T20:11:58Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"oa-skill","id":"MAL-2026-22330","versions":["10.1.0"],"published":"2026-12-24T14:23:47Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"oabcipqvkhelzmrn","id":"MAL-2022-4998","aliases":["GHSA-qxc9-68w7-h3cg"],"published":"2022-07-11T21:18:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oaevsmpdgjlzuhqi","id":"MAL-2025-27982","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oah922","id":"MAL-2025-27983","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -198707,16 +198716,3 @@
 {"name":"trevora-cir53","id":"MAL-2025-169249","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir54","id":"MAL-2025-169250","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir55","id":"MAL-2025-169251","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir56","id":"MAL-2025-169252","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir57","id":"MAL-2025-169253","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir58","id":"MAL-2025-169254","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir59","id":"MAL-2025-169255","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir6","id":"MAL-2025-169256","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir60","id":"MAL-2025-169257","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir61","id":"MAL-2025-169258","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir62","id":"MAL-2025-169259","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir63","id":"MAL-2025-169260","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir64","id":"MAL-2025-169261","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir65","id":"MAL-2025-169262","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir66","id":"MAL-2025-169263","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir67","id":"MAL-2025-169264","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}

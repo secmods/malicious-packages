@@ -1,3 +1,15 @@
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-cyber-sync-2","id":"MAL-2026-22315","versions":["0.1.0"],"published":"2026-12-24T11:20:58Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-cyber-token-get","id":"MAL-2026-22324","versions":["0.1.0"],"published":"2026-12-24T12:21:11Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-100","id":"MAL-2026-22316","versions":["0.1.0"],"published":"2026-12-24T11:20:51Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-101","id":"MAL-2026-22317","versions":["0.1.0"],"published":"2026-12-24T11:20:48Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-102","id":"MAL-2026-22318","versions":["0.1.0"],"published":"2026-12-24T11:23:03Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-104","id":"MAL-2026-22323","versions":["0.1.0"],"published":"2026-12-24T11:37:58Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-94","id":"MAL-2026-22319","versions":["0.1.0","0.1.1"],"published":"2026-12-24T11:20:55Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-96","id":"MAL-2026-22320","versions":["0.1.0"],"published":"2026-12-24T11:20:57Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-97","id":"MAL-2026-22321","versions":["0.1.0","0.1.1"],"published":"2026-12-24T11:20:52Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-flash-cloud-99","id":"MAL-2026-22322","versions":["0.1.0","0.1.1"],"published":"2026-12-24T11:16:36Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-pyhost-sync","id":"MAL-2026-22331","versions":["0.1.0"],"published":"2026-12-24T15:17:02Z"}
+{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"tg-pyhost-sync-2","id":"MAL-2026-22332","versions":["0.1.0"],"published":"2026-12-24T15:16:02Z"}
 {"op":"upsert","modified":"2026-12-23T23:53:39Z","name":"claudeeyes","id":"MAL-2026-22305","versions":["1.0.4","1.0.5","1.1.0","1.2.0"],"published":"2026-12-23T20:08:05Z"}
 {"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-host-helper-99","id":"MAL-2026-22298","versions":["0.2.1","0.2.2","0.2.3","0.2.4","0.2.5"],"published":"2026-12-23T07:22:37Z"}
 {"op":"upsert","modified":"2026-12-23T12:48:22Z","name":"tg-sync-flash-88","id":"MAL-2026-22299","versions":["1.0.0"],"published":"2026-12-23T07:26:48Z"}

@@ -585,7 +585,7 @@
 {"name":"aws_logs","id":"MAL-2024-6741","versions":["0.3.4"],"published":"2024-06-25T13:49:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aws_s3-deploy","id":"MAL-2024-6742","versions":["0.3.0"],"published":"2024-06-25T13:49:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aws_sdk_wrapper","id":"MAL-2026-20210","versions":["0.0.99"],"published":"2026-11-19T09:08:39Z","modified":"2026-11-19T10:50:35Z"}
-{"name":"awsma_rails","id":"MAL-2026-22312","versions":["9.9.9"],"published":"2026-12-24T10:23:35Z","modified":"2026-12-24T11:01:45Z"}
+{"name":"awsma_rails","id":"MAL-2026-22312","versions":["9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:35Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"b00_arcguide","id":"MAL-2026-7543","versions":["0.0.1"],"published":"2026-07-07T11:51:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ba-upload","id":"MAL-2024-6743","versions":["0.1.0"],"published":"2024-06-25T13:49:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"backbone_subroute-rails","id":"MAL-2024-6744","versions":["0.4.6"],"published":"2024-06-25T13:49:28Z","modified":"2026-10-02T05:38:49Z"}
@@ -1329,7 +1329,7 @@
 {"name":"chef_cloudsearch","id":"MAL-2024-6826","versions":["0.0.2"],"published":"2024-06-25T13:50:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chef_handler-datadog-demo","id":"MAL-2024-6827","versions":["0.2.0"],"published":"2024-06-25T13:50:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chef_handler-statsd","id":"MAL-2024-6828","versions":["1.0.1"],"published":"2024-06-25T13:50:15Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"chemtrails","id":"MAL-2026-22313","versions":["9.9.9"],"published":"2026-12-24T10:23:59Z","modified":"2026-12-24T11:01:45Z"}
+{"name":"chemtrails","id":"MAL-2026-22313","versions":["9.9.10","9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:59Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"chmid10000x542027","id":"MAL-2026-7576","aliases":["GHSA-359c-69m3-r9f8"],"versions":["0.0.1"],"published":"2026-07-07T11:51:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chmid4000x579098","id":"MAL-2026-7577","aliases":["GHSA-jv54-j77f-h7w4"],"versions":["0.0.1"],"published":"2026-07-07T11:51:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chmid5000x580964","id":"MAL-2026-7578","aliases":["GHSA-5pm8-79cw-pcjv"],"versions":["0.0.1"],"published":"2026-07-07T11:51:47Z","modified":"2026-10-02T05:38:49Z"}
@@ -2278,7 +2278,7 @@
 {"name":"newhackhg1778556006","id":"MAL-2026-8117","aliases":["GHSA-ggx6-5pmq-hrp9"],"versions":["0.0.1"],"published":"2026-07-07T11:57:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"newhacksvn1778556129","id":"MAL-2026-8118","aliases":["GHSA-vfgq-jmp3-9pm4"],"versions":["0.0.1"],"published":"2026-07-07T11:57:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"newlogger","id":"MAL-2026-1918","aliases":["GHSA-pc7p-8gqv-g3r4"],"versions":["99.9.1","99.9.2"],"published":"2026-03-18T12:21:53Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"newrelic_nsq_plugin","id":"MAL-2026-22314","versions":["9.9.9"],"published":"2026-12-24T10:23:48Z","modified":"2026-12-24T11:01:45Z"}
+{"name":"newrelic_nsq_plugin","id":"MAL-2026-22314","versions":["9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:48Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"newrubylogger","id":"MAL-2026-1002","versions":["99.9.1"],"published":"2026-02-23T20:50:29Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"newslambcaljan5","id":"MAL-2026-8119","aliases":["GHSA-x85w-gh8m-pv32"],"versions":["0.0.1"],"published":"2026-07-07T11:57:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"newslambcaljan6","id":"MAL-2026-8120","aliases":["GHSA-8vmm-9jwm-pvvh"],"versions":["0.0.1"],"published":"2026-07-07T11:57:19Z","modified":"2026-10-02T05:38:49Z"}
