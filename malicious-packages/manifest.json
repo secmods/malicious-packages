@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-24T03:54:53Z",
+  "generated_at": "2026-12-24T11:01:45Z",
   "upstream_repo": "https://github.com/ossf/malicious-packages.git",
-  "upstream_commit": "9e568e0d8156e660e8fc4449fdf39b606d4195b7",
+  "upstream_commit": "8d4e934420403f5ae0f26d72230a7821ac4ede69",
   "changes_since": "2026-10-02T05:38:49Z",
   "changes_window_days": 180,
   "shard_max_bytes": 26214400,
-  "total_records": 243566,
+  "total_records": 243569,
   "ecosystems": {
     "npm": {
       "files": [
@@ -120,18 +120,18 @@
       "files": [
         {
           "file": "rubygems.jsonl",
-          "sha256": "cee9a66bdbef7724cc59ca93e39774c047e2db35450e890a2a0a2c4df287f340",
-          "bytes": 698546,
-          "records": 4380
+          "sha256": "330bf29d63b76b70587b18ed4d18c15a2d1d854cbd9dbffecf7fbf25e31d28e8",
+          "bytes": 698958,
+          "records": 4383
         }
       ],
-      "records": 4380,
-      "bytes": 698546,
+      "records": 4383,
+      "bytes": 698958,
       "changes_file": "rubygems.changes.jsonl",
-      "changes_sha256": "29d0ff21d639834fa4ca31d431677202e0e4fe19fd5aef42f22ed93cc00a035e",
-      "changes_bytes": 19598,
-      "changes_records": 142,
-      "max_modified": "2026-12-18T02:57:40Z"
+      "changes_sha256": "e957d9b14b610e11dd5dd5680c721994b1cc8f9b3a4140dbd8d7a766269df0d1",
+      "changes_bytes": 20052,
+      "changes_records": 145,
+      "max_modified": "2026-12-24T11:01:45Z"
     },
     "vscode": {
       "files": [
