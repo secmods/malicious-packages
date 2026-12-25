@@ -641,6 +641,10 @@
 {"name":"bitcooinlib","id":"MAL-2023-1666","published":"2023-02-09T18:57:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bitensor-cli","id":"MAL-2025-47748","versions":["9.9.0"],"published":"2025-09-26T09:13:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bitforger","id":"MAL-2024-11536","versions":["0","0.0","0.1.0","1.1.2","1.1.3","2.3.4","2.3.5","5.1","5.1.4","6.1.2","8.1"],"published":"2024-09-28T09:22:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bitget-wallet-cli","id":"MAL-2026-22347","versions":["1.0.0"],"published":"2026-12-25T02:59:51Z","modified":"2026-12-25T09:38:47Z"}
+{"name":"bitget-wallet-mcp","id":"MAL-2026-22350","versions":["1.0.0"],"published":"2026-12-25T03:01:55Z","modified":"2026-12-25T09:38:47Z"}
+{"name":"bitget-wallet-skill","id":"MAL-2026-22348","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-25T02:56:34Z","modified":"2026-12-25T09:38:47Z"}
+{"name":"bitget-wallet-skill-cli","id":"MAL-2026-22351","versions":["1.0.0"],"published":"2026-12-25T03:03:14Z","modified":"2026-12-25T09:38:47Z"}
 {"name":"bitocinlib","id":"MAL-2023-1667","published":"2023-02-09T18:57:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bitoinlib","id":"MAL-2023-1668","published":"2023-02-09T18:54:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bitranox-coloredlogs","id":"MAL-2025-6463","versions":["0.0.1"],"published":"2025-07-31T19:14:21Z","modified":"2026-10-02T05:38:49Z"}
@@ -987,6 +991,7 @@
 {"name":"celery-flower","id":"MAL-2025-6475","versions":["0.0.1"],"published":"2025-07-31T19:14:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"celery-routr","id":"MAL-2025-41628","versions":["1.0.0"],"published":"2025-08-28T07:10:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"celium-collateral-upgrade","id":"MAL-2026-52","versions":["1.1.7"],"published":"2026-01-05T17:29:10Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"centaur-sdk","id":"MAL-2026-22354","versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"],"published":"2026-12-25T08:33:01Z","modified":"2026-12-25T09:38:47Z"}
 {"name":"centerprint","id":"MAL-2024-4885","versions":["2.1","2.2","2.3"],"published":"2024-06-25T13:33:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cephlib","id":"MAL-2023-8310","versions":["0.0.2"],"published":"2023-10-09T06:10:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ceritfi","id":"MAL-2025-41629","versions":["2022.12.7"],"published":"2025-08-28T07:10:43Z","modified":"2026-10-02T05:38:49Z"}

@@ -1,3 +1,8 @@
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"bitget-wallet-cli","id":"MAL-2026-22347","versions":["1.0.0"],"published":"2026-12-25T02:59:51Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"bitget-wallet-mcp","id":"MAL-2026-22350","versions":["1.0.0"],"published":"2026-12-25T03:01:55Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"bitget-wallet-skill","id":"MAL-2026-22348","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-25T02:56:34Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"bitget-wallet-skill-cli","id":"MAL-2026-22351","versions":["1.0.0"],"published":"2026-12-25T03:03:14Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"centaur-sdk","id":"MAL-2026-22354","versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"],"published":"2026-12-25T08:33:01Z"}
 {"op":"upsert","modified":"2026-12-25T02:50:23Z","name":"acme-internal","id":"MAL-2026-22342","versions":["1.0.0"],"published":"2026-12-24T23:51:09Z"}
 {"op":"upsert","modified":"2026-12-25T02:50:23Z","name":"adalflow","id":"MAL-2026-22343","versions":["1.1.10","1.1.11","1.1.12","1.1.13","1.1.5","1.1.6","1.1.7","1.1.8","1.1.9"],"published":"2026-12-24T23:54:20Z"}
 {"op":"upsert","modified":"2026-12-25T02:50:23Z","name":"adalflow-common","id":"MAL-2026-22344","versions":["0.1798155361.0"],"published":"2026-12-24T23:53:04Z"}

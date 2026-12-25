@@ -1,3 +1,6 @@
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"@gcss/win32-x64","id":"MAL-2026-22349","aliases":["GHSA-rj92-q3fg-83hh"],"versions":["1.0.1"],"published":"2026-12-25T02:55:13Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39"],"published":"2026-12-25T06:46:35Z"}
+{"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"@zervonexdev/baileys","id":"MAL-2026-22352","versions":["6.0.4"],"published":"2026-12-25T03:45:54Z"}
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"@divineubg/divine","id":"MAL-2026-14043","versions":["1.0.5","1.1.3"],"published":"2026-08-14T16:32:21Z"}
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"@exla/rudder","id":"MAL-2026-21875","aliases":["GHSA-f8wm-jh3r-5jcj"],"versions":["5.1.49","5.1.57","6.0.0","6.2.0","6.4.0"],"published":"2026-12-14T18:57:56Z"}
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"dsh-plugin-realtime-agent","id":"MAL-2026-22336","aliases":["GHSA-6cvj-q4mm-j86v"],"versions":["0.0.3"],"published":"2026-12-24T17:30:38Z"}
