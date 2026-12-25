@@ -12515,7 +12515,7 @@
 {"name":"@testsecuiitytestme/cache-helper","id":"MAL-2026-18358","versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7"],"published":"2026-10-29T13:12:02Z","modified":"2026-11-13T10:13:34Z"}
 {"name":"@texashealth/fetlife-assets","id":"MAL-2022-635","aliases":["GHSA-4vp3-9mj4-4366"],"published":"2022-06-20T18:20:35Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@tezign/html-webpack-plugin","id":"MAL-2025-190916","published":"2025-11-24T16:19:35Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39"],"published":"2026-12-25T06:46:35Z","modified":"2026-12-25T09:38:47Z"}
+{"name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39","1.0.55"],"published":"2026-12-25T06:46:35Z","modified":"2026-12-25T16:55:51Z"}
 {"name":"@than-xs/libsignal-node","id":"MAL-2026-2848","aliases":["GHSA-5gf4-hf7c-gxxp"],"published":"2026-04-17T14:11:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@than1st/baileys","id":"MAL-2026-2849","aliases":["GHSA-hcw6-3v33-4gw3"],"versions":["2.0.5","2.0.6"],"published":"2026-04-17T14:08:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@thangved/callback-window","id":"MAL-2025-47281","aliases":["GHSA-25vf-ff9j-37cq"],"versions":["1.1.4","1.1.4-0","1.1.5","1.1.5-0"],"published":"2025-09-16T17:05:44Z","modified":"2026-10-02T05:38:49Z"}
@@ -31976,6 +31976,7 @@
 {"name":"awake_swallow_requirement","id":"MAL-2025-93324","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"awake_tahr_z3n","id":"MAL-2025-93325","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"awake_tiger_z3n","id":"MAL-2025-55275","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"awan-baileys","id":"MAL-2026-22356","versions":["1.0.0"],"published":"2026-12-25T14:37:16Z","modified":"2026-12-25T16:55:51Z"}
 {"name":"aware-aqua-louse","id":"MAL-2025-66902","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aware-coffee-sparrow","id":"MAL-2025-66903","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aware-coral-swift","id":"MAL-2025-66904","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -198712,4 +198713,3 @@
 {"name":"trevora-cir42","id":"MAL-2025-169237","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir43","id":"MAL-2025-169238","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir44","id":"MAL-2025-169239","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir45","id":"MAL-2025-169240","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
