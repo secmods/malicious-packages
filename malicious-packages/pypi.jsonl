@@ -37,6 +37,7 @@
 {"name":"acloud-client","id":"MAL-2025-2929","aliases":["SNYK-PYTHON-ACLOUDCLIENT-12201342"],"versions":["1.0.0","1.0.1"],"published":"2025-02-25T18:18:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"acloud-client-uses","id":"MAL-2025-191672","versions":["1.0.0"],"published":"2025-02-25T18:18:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"acloud-clients","id":"MAL-2025-191673","versions":["1.0.0","1.0.1"],"published":"2025-02-25T18:18:21Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"acme-internal","id":"MAL-2026-22342","versions":["1.0.0"],"published":"2026-12-24T23:51:09Z","modified":"2026-12-25T02:50:23Z"}
 {"name":"acme-widget-layout-utils","id":"MAL-2026-5545","versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-06-11T01:46:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"acoustichub","id":"MAL-2026-18155","versions":["0.1.0"],"published":"2026-10-22T00:58:24Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"acousticpack","id":"MAL-2026-18152","versions":["0.1.0"],"published":"2026-10-22T00:20:52Z","modified":"2026-10-22T02:11:22Z"}
@@ -45,6 +46,9 @@
 {"name":"adad","id":"MAL-2023-2476","published":"2023-02-24T16:45:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"adafruit-display-text","id":"MAL-2024-12187","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"adafruit-imageload","id":"MAL-2024-9935","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"adalflow","id":"MAL-2026-22343","versions":["1.1.10","1.1.11","1.1.12","1.1.13","1.1.5","1.1.6","1.1.7","1.1.8","1.1.9"],"published":"2026-12-24T23:54:20Z","modified":"2026-12-25T02:50:23Z"}
+{"name":"adalflow-common","id":"MAL-2026-22344","versions":["0.1798155361.0"],"published":"2026-12-24T23:53:04Z","modified":"2026-12-25T02:50:23Z"}
+{"name":"adalflow-runtime","id":"MAL-2026-22345","versions":["0.1798150875.0","0.1798153140.0","0.1798153224.0","0.1798153762.0","0.1798154024.0","0.499485.0","0.499486.0"],"published":"2026-12-24T23:42:26Z","modified":"2026-12-25T02:50:23Z"}
 {"name":"adanbu","id":"MAL-2024-10578","versions":["92.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"adandu","id":"MAL-2024-10579","versions":["92.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"adandv","id":"MAL-2024-10580","versions":["912.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
@@ -12268,4 +12272,5 @@
 {"name":"zydnitro","id":"MAL-2024-6263","versions":["1.0"],"published":"2024-06-25T13:44:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zyqnuutupjerllnbxaeq","id":"MAL-2024-6264","versions":["0.0.1"],"published":"2024-06-25T13:44:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"zyto","id":"MAL-2026-18582","versions":["0.2.0","0.2.1","0.2.2","0.2.3"],"published":"2026-11-03T21:46:44Z","modified":"2026-11-04T02:48:36Z"}
+{"name":"zz-probe-387217693","id":"MAL-2026-22346","versions":["0.0.1"],"published":"2026-12-24T23:44:53Z","modified":"2026-12-25T02:50:23Z"}
 {"name":"zzzzthisisitwantsafecheckitzzzz","id":"MAL-2026-2309","versions":["1.0.0"],"published":"2026-03-31T03:35:47Z","modified":"2026-10-02T05:38:49Z"}
