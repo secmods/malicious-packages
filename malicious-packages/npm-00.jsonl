@@ -31976,7 +31976,7 @@
 {"name":"awake_swallow_requirement","id":"MAL-2025-93324","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"awake_tahr_z3n","id":"MAL-2025-93325","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"awake_tiger_z3n","id":"MAL-2025-55275","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"awan-baileys","id":"MAL-2026-22356","versions":["1.0.0"],"published":"2026-12-25T14:37:16Z","modified":"2026-12-25T16:55:51Z"}
+{"name":"awan-baileys","id":"MAL-2026-22356","versions":["1.0.0","1.0.2","1.0.3"],"published":"2026-12-25T14:37:16Z","modified":"2026-12-25T21:44:27Z"}
 {"name":"aware-aqua-louse","id":"MAL-2025-66902","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aware-coffee-sparrow","id":"MAL-2025-66903","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aware-coral-swift","id":"MAL-2025-66904","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
