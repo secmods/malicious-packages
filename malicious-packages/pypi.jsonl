@@ -6216,6 +6216,7 @@
 {"name":"piynstaller","id":"MAL-2023-1947","published":"2023-02-10T17:36:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pjllow","id":"MAL-2024-5550","aliases":["SNYK-PYTHON-PJLLOW-6513685"],"versions":["1.0.0"],"published":"2024-06-25T13:38:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pkg-fallback","id":"MAL-2026-6557","published":"2026-06-28T06:01:28Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pkgdiagpygl6ybc","id":"MAL-2026-22360","versions":["0.0.1","0.0.2"],"published":"2026-12-26T22:43:11Z","modified":"2026-12-26T23:12:32Z"}
 {"name":"pkgreg-buildprobe-16c409218045","id":"MAL-2026-20308","versions":["0.0.1","0.0.2"],"published":"2026-11-20T19:27:33Z","modified":"2026-11-21T00:24:58Z"}
 {"name":"pkproxy","id":"MAL-2025-41718","versions":["6.9.2"],"published":"2025-08-28T07:11:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"plasticswampbubble","id":"MAL-2024-5551","versions":["99.0"],"published":"2024-06-25T13:38:43Z","modified":"2026-10-02T05:38:49Z"}

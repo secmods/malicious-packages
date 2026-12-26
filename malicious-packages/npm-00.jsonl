@@ -68389,6 +68389,7 @@
 {"name":"epimetheus-yakutsk-cors-cassini","id":"MAL-2025-142113","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"epimetheus-zephyr-cygnus-cypress","id":"MAL-2025-142114","published":"2025-11-12T04:29:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"epiro","id":"MAL-2025-6799","versions":["1.0.0"],"published":"2025-08-07T03:00:34Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"epismo","id":"MAL-2026-22359","aliases":["GHSA-h7vp-6jqg-xxgm"],"versions":["1.42.0"],"published":"2026-12-26T18:42:23Z","modified":"2026-12-26T23:12:32Z"}
 {"name":"episode-free-gems-and-passes-300","id":"MAL-2025-19718","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"episode-free-gems-passes-tool-home-facebook","id":"MAL-2025-19719","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"eplectron","id":"MAL-2025-19720","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -198711,4 +198712,3 @@
 {"name":"trevora-cir4","id":"MAL-2025-169234","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir40","id":"MAL-2025-169235","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir41","id":"MAL-2025-169236","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir42","id":"MAL-2025-169237","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
