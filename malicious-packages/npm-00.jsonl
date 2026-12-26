@@ -144802,6 +144802,7 @@
 {"name":"oh-aireport","id":"MAL-2026-20853","aliases":["GHSA-369c-3c9c-qc28"],"published":"2026-12-01T14:12:13Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"oh-langfuse","id":"MAL-2026-4625","aliases":["GHSA-pcq8-pw4w-668j"],"published":"2026-05-21T08:17:27Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"oh-my-ashclaw","id":"MAL-2026-5751","versions":["4.11.2"],"published":"2026-06-13T20:59:00Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"oh-my-gigabytes-win32-x64","id":"MAL-2026-22357","aliases":["GHSA-4jfx-7h3v-m2v4"],"versions":["0.4.1"],"published":"2026-12-26T01:41:18Z","modified":"2026-12-26T07:55:12Z"}
 {"name":"oh-my-got","id":"MAL-2022-5036","aliases":["GHSA-9h82-r97q-p98p"],"published":"2022-06-20T20:12:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oh-no","id":"MAL-2025-28170","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"oh-skillhub","id":"MAL-2026-20854","aliases":["GHSA-9xcc-9pq9-r55j"],"published":"2026-12-01T14:12:13Z","modified":"2026-12-02T05:07:27Z"}
@@ -198711,5 +198712,3 @@
 {"name":"trevora-cir40","id":"MAL-2025-169235","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir41","id":"MAL-2025-169236","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir42","id":"MAL-2025-169237","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir43","id":"MAL-2025-169238","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir44","id":"MAL-2025-169239","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}

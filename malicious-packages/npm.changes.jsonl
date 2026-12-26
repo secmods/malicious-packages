@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-26T07:55:12Z","name":"oh-my-gigabytes-win32-x64","id":"MAL-2026-22357","aliases":["GHSA-4jfx-7h3v-m2v4"],"versions":["0.4.1"],"published":"2026-12-26T01:41:18Z"}
 {"op":"upsert","modified":"2026-12-25T21:44:27Z","name":"awan-baileys","id":"MAL-2026-22356","versions":["1.0.0","1.0.2","1.0.3"],"published":"2026-12-25T14:37:16Z"}
 {"op":"upsert","modified":"2026-12-25T16:55:51Z","name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39","1.0.55"],"published":"2026-12-25T06:46:35Z"}
 {"op":"upsert","modified":"2026-12-25T09:38:47Z","name":"@gcss/win32-x64","id":"MAL-2026-22349","aliases":["GHSA-rj92-q3fg-83hh"],"versions":["1.0.1"],"published":"2026-12-25T02:55:13Z"}
