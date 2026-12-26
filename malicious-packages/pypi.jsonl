@@ -3725,6 +3725,7 @@
 {"name":"httpcpu","id":"MAL-2023-3725","published":"2023-02-23T23:51:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpcraft","id":"MAL-2023-3726","published":"2023-02-24T16:54:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpcv","id":"MAL-2023-3727","published":"2023-02-24T17:00:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"httpfetch","id":"MAL-2026-22358","versions":["1.0.0","1.1.0","2.0.0","2.1.0"],"published":"2026-12-26T14:32:42Z","modified":"2026-12-26T19:11:15Z"}
 {"name":"httpfluent","id":"MAL-2025-933","versions":["0.1"],"published":"2024-12-14T16:26:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpgame","id":"MAL-2023-3728","published":"2023-02-24T16:42:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"httpgayasfunigga","id":"MAL-2024-5217","versions":["4.4.9"],"published":"2024-06-25T13:36:03Z","modified":"2026-10-02T05:38:49Z"}
