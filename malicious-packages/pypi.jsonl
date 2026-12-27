@@ -10398,6 +10398,7 @@
 {"name":"tg-hosting-utils","id":"MAL-2026-22207","versions":["0.1.5","0.1.7"],"published":"2026-12-21T20:08:44Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"tg-pyhost-sync","id":"MAL-2026-22331","versions":["0.1.0"],"published":"2026-12-24T15:17:02Z","modified":"2026-12-24T17:59:55Z"}
 {"name":"tg-pyhost-sync-2","id":"MAL-2026-22332","versions":["0.1.0"],"published":"2026-12-24T15:16:02Z","modified":"2026-12-24T17:59:55Z"}
+{"name":"tg-rizzu-sync","id":"MAL-2026-22380","versions":["0.1.0"],"published":"2026-12-27T20:05:45Z","modified":"2026-12-27T21:39:02Z"}
 {"name":"tg-sync-flash-88","id":"MAL-2026-22299","versions":["1.0.0"],"published":"2026-12-23T07:26:48Z","modified":"2026-12-23T12:48:22Z"}
 {"name":"tg-sync-flash-90","id":"MAL-2026-22300","versions":["0.1.0","0.1.1"],"published":"2026-12-23T07:45:18Z","modified":"2026-12-23T12:48:22Z"}
 {"name":"tg-sync-flash-91","id":"MAL-2026-22301","versions":["0.1.0"],"published":"2026-12-23T07:46:40Z","modified":"2026-12-23T12:48:22Z"}

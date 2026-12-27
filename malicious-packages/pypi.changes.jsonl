@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"tg-rizzu-sync","id":"MAL-2026-22380","versions":["0.1.0"],"published":"2026-12-27T20:05:45Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-alternative","id":"MAL-2026-22367","versions":["1.0.0"],"published":"2026-12-27T11:30:04Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-down","id":"MAL-2026-22368","versions":["1.0.0"],"published":"2026-12-27T11:32:55Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-fixtures","id":"MAL-2026-22369","versions":["1.0.0","1.0.1","1.1.0","1.1.1","1.1.2"],"published":"2026-12-27T11:41:59Z"}
