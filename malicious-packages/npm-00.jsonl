@@ -74230,7 +74230,7 @@
 {"name":"fantastic_wolf_z3n","id":"MAL-2025-113906","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fantasy-android-react-native","id":"MAL-2022-2965","aliases":["GHSA-f5j2-f6gj-hfj2"],"published":"2022-06-20T20:24:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fantasy-react-native","id":"MAL-2022-2966","aliases":["GHSA-r39r-fmqq-q484"],"published":"2022-06-20T20:24:18Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"fanza-baileys","id":"MAL-2026-22362","versions":["7.3.2"],"published":"2026-12-26T23:13:54Z","modified":"2026-12-27T03:08:23Z"}
+{"name":"fanza-baileys","id":"MAL-2026-22362","versions":["7.3.2","7.3.3"],"published":"2026-12-26T23:13:54Z","modified":"2026-12-27T10:47:38Z"}
 {"name":"fapshi","id":"MAL-2026-19077","aliases":["GHSA-frmh-w7mm-6h56"],"versions":["1.1.4"],"published":"2026-11-10T15:48:08Z","modified":"2026-11-10T21:31:41Z"}
 {"name":"far-aquamarine-parakeet","id":"MAL-2025-68247","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"far-cyan-mite","id":"MAL-2025-68248","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -184819,7 +184819,7 @@
 {"name":"supun-bailey-vip","id":"MAL-2026-20840","aliases":["GHSA-5397-3g9m-fvjf"],"published":"2026-12-01T13:10:29Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"supun-baileys","id":"MAL-2026-675","aliases":["GHSA-8pm4-268p-f52g"],"published":"2026-02-03T05:01:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"supun-baileyz","id":"MAL-2026-19019","aliases":["GHSA-m4wc-wx5j-qw6w"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-16T20:42:45Z"}
-{"name":"supunfernando-bail","id":"MAL-2026-22364","versions":["0.0.27"],"published":"2026-12-26T23:14:28Z","modified":"2026-12-27T03:08:23Z"}
+{"name":"supunfernando-bail","id":"MAL-2026-22364","versions":["0.0.27","0.0.28"],"published":"2026-12-26T23:14:28Z","modified":"2026-12-27T10:47:38Z"}
 {"name":"supunfernando-baileys","id":"MAL-2026-22227","aliases":["GHSA-vjxg-5m5g-7rq5"],"published":"2026-12-22T11:18:15Z","modified":"2026-12-23T19:22:59Z"}
 {"name":"supunfernando-vip-baileys","id":"MAL-2026-22076","aliases":["GHSA-q5f3-vfcp-3jc7"],"published":"2026-12-19T15:47:16Z","modified":"2026-12-21T23:20:23Z"}
 {"name":"supunmd-bail","id":"MAL-2026-20006","aliases":["GHSA-9wfg-j6pq-3c8f"],"published":"2026-11-16T18:34:06Z","modified":"2026-11-16T20:42:45Z"}
@@ -198710,4 +198710,3 @@
 {"name":"trevora-cir34","id":"MAL-2025-169228","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir35","id":"MAL-2025-169229","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir36","id":"MAL-2025-169230","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir37","id":"MAL-2025-169231","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}

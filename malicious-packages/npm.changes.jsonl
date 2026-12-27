@@ -1,7 +1,8 @@
+{"op":"upsert","modified":"2026-12-27T10:47:38Z","name":"fanza-baileys","id":"MAL-2026-22362","versions":["7.3.2","7.3.3"],"published":"2026-12-26T23:13:54Z"}
+{"op":"upsert","modified":"2026-12-27T10:47:38Z","name":"supunfernando-bail","id":"MAL-2026-22364","versions":["0.0.27","0.0.28"],"published":"2026-12-26T23:14:28Z"}
+{"op":"upsert","modified":"2026-12-27T10:47:38Z","name":"vega-player-demos","id":"MAL-2026-22365","versions":["4.7.13"],"published":"2026-12-27T06:18:39Z"}
 {"op":"upsert","modified":"2026-12-27T03:08:23Z","name":"ati-scrolls-popups","id":"MAL-2026-22361","versions":["9.10.10"],"published":"2026-12-26T23:14:11Z"}
-{"op":"upsert","modified":"2026-12-27T03:08:23Z","name":"fanza-baileys","id":"MAL-2026-22362","versions":["7.3.2"],"published":"2026-12-26T23:13:54Z"}
 {"op":"upsert","modified":"2026-12-27T03:08:23Z","name":"relax.7","id":"MAL-2026-22363","versions":["0.1.10","0.1.11","0.1.12","0.1.13","0.1.14","0.1.15","0.1.9"],"published":"2026-12-26T23:14:22Z"}
-{"op":"upsert","modified":"2026-12-27T03:08:23Z","name":"supunfernando-bail","id":"MAL-2026-22364","versions":["0.0.27"],"published":"2026-12-26T23:14:28Z"}
 {"op":"upsert","modified":"2026-12-26T23:12:32Z","name":"epismo","id":"MAL-2026-22359","aliases":["GHSA-h7vp-6jqg-xxgm"],"versions":["1.42.0"],"published":"2026-12-26T18:42:23Z"}
 {"op":"upsert","modified":"2026-12-26T19:11:15Z","name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39","1.0.50","1.0.55"],"published":"2026-12-25T06:46:35Z"}
 {"op":"upsert","modified":"2026-12-26T07:55:12Z","name":"oh-my-gigabytes-win32-x64","id":"MAL-2026-22357","aliases":["GHSA-4jfx-7h3v-m2v4"],"versions":["0.4.1"],"published":"2026-12-26T01:41:18Z"}

@@ -992,6 +992,7 @@
 {"name":"celery-routr","id":"MAL-2025-41628","versions":["1.0.0"],"published":"2025-08-28T07:10:42Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"celium-collateral-upgrade","id":"MAL-2026-52","versions":["1.1.7"],"published":"2026-01-05T17:29:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"centaur-sdk","id":"MAL-2026-22354","versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"],"published":"2026-12-25T08:33:01Z","modified":"2026-12-25T09:38:47Z"}
+{"name":"centaur-sdk-py","id":"MAL-2026-22366","versions":["0.0.2","0.1.2","0.2.1","1.0.2"],"published":"2026-12-27T06:17:55Z","modified":"2026-12-27T10:47:38Z"}
 {"name":"centerprint","id":"MAL-2024-4885","versions":["2.1","2.2","2.3"],"published":"2024-06-25T13:33:21Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cephlib","id":"MAL-2023-8310","versions":["0.0.2"],"published":"2023-10-09T06:10:45Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ceritfi","id":"MAL-2025-41629","versions":["2022.12.7"],"published":"2025-08-28T07:10:43Z","modified":"2026-10-02T05:38:49Z"}
