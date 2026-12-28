@@ -1,3 +1,6 @@
+{"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"ebay-order-management-python-sdk","versions":["0.0.1","0.0.2"],"published":"2026-12-28T19:27:09.111417Z"}
+{"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5"],"published":"2026-12-28T17:04:26Z"}
+{"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"ya-dlsc0rd","id":"MAL-2026-22382","versions":["0.1.0"],"published":"2026-12-28T16:14:35Z"}
 {"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"tg-rizzu-sync","id":"MAL-2026-22380","versions":["0.1.0"],"published":"2026-12-27T20:05:45Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-alternative","id":"MAL-2026-22367","versions":["1.0.0"],"published":"2026-12-27T11:30:04Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-down","id":"MAL-2026-22368","versions":["1.0.0"],"published":"2026-12-27T11:32:55Z"}
