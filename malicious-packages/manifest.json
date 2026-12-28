@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-28T01:46:39Z",
+  "generated_at": "2026-12-28T08:57:11Z",
   "upstream_repo": "https://github.com/ossf/malicious-packages.git",
   "upstream_commit": "85d50fc5d5c97e36d55c42e9fdae50c731dcf7d0",
   "changes_since": "2026-10-02T05:38:49Z",
