@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-28T01:46:39Z","name":"magpie-privacy-jp","id":"MAL-2026-22381","aliases":["GHSA-gp39-w24w-j327"],"versions":["0.1.0"],"published":"2026-12-28T00:09:39Z"}
 {"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"@rixxcodexyz/baileys","id":"MAL-2026-22377","versions":["7.3.1","7.3.2"],"published":"2026-12-27T20:07:03Z"}
 {"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"@rudyrustam/cobalt","id":"MAL-2026-22376","aliases":["GHSA-cqv2-v487-6x6m"],"versions":["6.0.1"],"published":"2026-12-27T18:16:38Z"}
 {"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"@shvmkj/shipsy-child-canary","id":"MAL-2026-22378","versions":["1.0.2"],"published":"2026-12-27T20:06:44Z"}

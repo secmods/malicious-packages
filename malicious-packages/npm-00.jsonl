@@ -120947,6 +120947,7 @@
 {"name":"magnificent_woodpecker_z3n","id":"MAL-2025-95353","published":"2025-11-11T05:18:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magpie-monitor","id":"MAL-2025-2685","aliases":["GHSA-h5cc-f6jr-m6hf"],"published":"2025-03-25T07:16:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magpie-privacy-cn","id":"MAL-2026-22122","aliases":["GHSA-wq6g-hg93-jv76"],"versions":["0.2.2"],"published":"2026-12-20T11:32:31Z","modified":"2026-12-20T13:53:21Z"}
+{"name":"magpie-privacy-jp","id":"MAL-2026-22381","aliases":["GHSA-gp39-w24w-j327"],"versions":["0.1.0"],"published":"2026-12-28T00:09:39Z","modified":"2026-12-28T01:46:39Z"}
 {"name":"magpie_rose-91-tisubasah","id":"MAL-2025-98091","published":"2025-11-11T05:50:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magsdk-core","id":"MAL-2025-25780","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magshimim","id":"MAL-2025-25781","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -198707,5 +198708,3 @@
 {"name":"trevora-cir28","id":"MAL-2025-169221","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir29","id":"MAL-2025-169222","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir3","id":"MAL-2025-169223","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir30","id":"MAL-2025-169224","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir31","id":"MAL-2025-169225","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
