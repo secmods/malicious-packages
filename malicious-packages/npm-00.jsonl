@@ -151954,6 +151954,7 @@
 {"name":"pixel-bloom","id":"MAL-2025-191580","aliases":["SNYK-JS-PIXELBLOOM-14152280"],"versions":["10.29.1","10.29.11","10.29.4"],"published":"2025-12-01T13:20:52Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pixel-map-testmetest","id":"MAL-2026-18180","versions":["0.0.1","0.0.2","0.0.3"],"published":"2026-10-21T18:00:00Z","modified":"2026-10-22T08:02:08Z"}
 {"name":"pixel-percent","id":"MAL-2025-3694","aliases":["GHSA-9hpw-3r8p-gxcw"],"published":"2025-05-07T03:53:15Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pixel-shell-assets-c5ee22","id":"MAL-2026-22430","versions":["1.0.0"],"published":"2026-12-29T03:33:26Z","modified":"2026-12-29T10:11:05Z"}
 {"name":"pixelary","id":"MAL-2025-2230","aliases":["GHSA-7f7w-5c45-7wqj","SNYK-JS-PIXELARY-9459928"],"published":"2025-03-11T04:30:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pixelblm","id":"MAL-2025-49263","aliases":["GHSA-vmr5-frwv-4v29","SNYK-JS-PIXELBLM-13782847"],"published":"2025-10-30T23:58:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pixelchat","id":"MAL-2025-29336","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -198691,5 +198692,3 @@
 {"name":"trevora-cir114","id":"MAL-2025-169167","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir115","id":"MAL-2025-169168","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trevora-cir116","id":"MAL-2025-169169","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir117","id":"MAL-2025-169170","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"trevora-cir118","id":"MAL-2025-169171","published":"2025-11-12T16:47:05Z","modified":"2026-10-02T05:38:49Z"}

@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-29T10:11:05Z","name":"pixel-shell-assets-c5ee22","id":"MAL-2026-22430","versions":["1.0.0"],"published":"2026-12-29T03:33:26Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"@habibicox10/zapo-id","id":"MAL-2026-21824","aliases":["GHSA-cv92-x29h-v8cw"],"published":"2026-12-28T20:25:15Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"@id-verne/bb-browser","id":"MAL-2026-22411","aliases":["GHSA-7p5w-wx8g-cgwv"],"versions":["2026.1225.122415","2026.1226.145050"],"published":"2026-12-28T19:47:19Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"@mnemon-dev/mneko","id":"MAL-2026-22412","aliases":["GHSA-vxhr-95mh-5pg8"],"versions":["1.0.0-win32-x64"],"published":"2026-12-28T19:52:58Z"}
