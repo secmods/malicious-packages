@@ -1,3 +1,12 @@
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"@ironwallet/mcp-server","id":"MAL-2026-22491","versions":["1.3.1","1.3.2"],"published":"2026-12-30T03:16:46Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"bender-i2l-loader","id":"MAL-2026-22483","aliases":["GHSA-7m4r-4m3m-6gm8"],"published":"2026-12-29T23:47:15Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"npmkoopwwww","id":"MAL-2026-22484","aliases":["GHSA-hq8x-cvc4-hhv7"],"published":"2026-12-29T23:38:38Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"npmkoopxxx","id":"MAL-2026-22485","aliases":["GHSA-w9w8-r886-xm46"],"published":"2026-12-29T23:38:37Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"npmkoopxxxz","id":"MAL-2026-22486","aliases":["GHSA-6j46-hh23-882f"],"published":"2026-12-29T23:38:37Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"opnqqqqqq","id":"MAL-2026-22487","aliases":["GHSA-8crf-6pg9-jjmw"],"published":"2026-12-29T23:38:38Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"opnqsqqq","id":"MAL-2026-22488","aliases":["GHSA-48r7-mch7-j93x"],"published":"2026-12-29T23:38:38Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"opnqxxxxq","id":"MAL-2026-22489","aliases":["GHSA-j547-gv39-c4mj"],"published":"2026-12-29T23:38:38Z"}
+{"op":"upsert","modified":"2026-12-30T04:57:20Z","name":"opnxxxxxxxxxxxxxxx","id":"MAL-2026-22490","aliases":["GHSA-cxvr-fxgx-p8x4"],"published":"2026-12-29T23:38:38Z"}
 {"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"7bitsoft","id":"MAL-2026-21916","aliases":["GHSA-v59f-5cxh-5chw"],"published":"2026-12-16T00:45:32Z"}
 {"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"@huangshuisheng/components","id":"MAL-2026-22441","aliases":["GHSA-hcqm-9f5v-h27p"],"published":"2026-12-29T17:18:09Z"}
 {"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"@huangshuisheng/hooks","id":"MAL-2026-22442","aliases":["GHSA-2mcc-87x4-rc29"],"published":"2026-12-29T17:18:09Z"}

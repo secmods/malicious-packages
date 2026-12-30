@@ -6138,6 +6138,7 @@
 {"name":"@iphouse/api","id":"MAL-2026-10949","published":"2026-07-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@iphouse/core","id":"MAL-2026-10950","published":"2026-07-20T00:00:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@iptm-components/intl","id":"MAL-2025-8078","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@ironwallet/mcp-server","id":"MAL-2026-22491","versions":["1.3.1","1.3.2"],"published":"2026-12-30T03:16:46Z","modified":"2026-12-30T04:57:20Z"}
 {"name":"@irys-solutions/odesa-main","id":"MAL-2026-10881","aliases":["GHSA-hmhf-84x5-f526"],"versions":["1.0.0"],"published":"2026-07-20T10:22:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@is24at/react-tracking","id":"MAL-2022-364","aliases":["GHSA-h35h-24h7-636w"],"versions":["3.2.5"],"published":"2022-06-20T20:26:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@isfe-common/image-minimizer","id":"MAL-2024-11272","versions":["9.1.30"],"published":"2024-12-08T21:59:08Z","modified":"2026-10-02T05:38:49Z"}
@@ -35733,6 +35734,7 @@
 {"name":"benchmark-refactor-secure-scale-array","id":"MAL-2025-185777","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"benchmark-view-mu-cat-virtualize","id":"MAL-2025-185778","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bender-event-definition-loader","id":"MAL-2022-1500","aliases":["GHSA-mmpq-85jh-2j9j"],"published":"2022-06-20T20:09:43Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"bender-i2l-loader","id":"MAL-2026-22483","aliases":["GHSA-7m4r-4m3m-6gm8"],"published":"2026-12-29T23:47:15Z","modified":"2026-12-30T04:57:20Z"}
 {"name":"bender-lyaml-loader","id":"MAL-2022-1501","aliases":["GHSA-rmvq-gx98-gxp5"],"published":"2022-06-20T20:18:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bender-rspack-config","id":"MAL-2026-16221","versions":["1.0.0"],"published":"2026-09-15T17:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"bender-webpack","id":"MAL-2022-1502","aliases":["GHSA-9cc7-h3ch-5489"],"published":"2022-06-20T20:23:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -140893,6 +140895,9 @@
 {"name":"npmjs_web3-common","id":"MAL-2026-5510","aliases":["GHSA-56rf-jfpx-gqf8"],"published":"2026-06-10T13:34:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"npmjs_web3-util","id":"MAL-2026-3768","aliases":["GHSA-qjvc-v9v6-xh96"],"published":"2026-05-14T19:24:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"npmkekw","id":"MAL-2026-6363","versions":["2.0.0","2.0.1","2.0.3","2.0.5"],"published":"2026-06-24T02:37:21Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"npmkoopwwww","id":"MAL-2026-22484","aliases":["GHSA-hq8x-cvc4-hhv7"],"published":"2026-12-29T23:38:38Z","modified":"2026-12-30T04:57:20Z"}
+{"name":"npmkoopxxx","id":"MAL-2026-22485","aliases":["GHSA-w9w8-r886-xm46"],"published":"2026-12-29T23:38:37Z","modified":"2026-12-30T04:57:20Z"}
+{"name":"npmkoopxxxz","id":"MAL-2026-22486","aliases":["GHSA-6j46-hh23-882f"],"published":"2026-12-29T23:38:37Z","modified":"2026-12-30T04:57:20Z"}
 {"name":"npmnewtest-avisheknayal","id":"MAL-2024-1517","aliases":["GHSA-pqwp-9p9c-8pcp"],"published":"2024-06-03T18:53:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"npmnewtest-avisheknayal1","id":"MAL-2024-1518","aliases":["GHSA-9vcm-qgfm-5mgr"],"published":"2024-06-03T18:53:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"npmnewtest-avisheknayal122","id":"MAL-2024-1519","aliases":["GHSA-8f6q-73xm-239c"],"published":"2024-06-03T18:53:28Z","modified":"2026-10-02T05:38:49Z"}
@@ -147058,6 +147063,10 @@
 {"name":"opium-contracts","id":"MAL-2023-656","aliases":["GHSA-rwxj-2jmw-fgvv"],"published":"2023-03-06T00:47:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opiumbest","id":"MAL-2026-15575","aliases":["GHSA-pwqr-5gcr-9rc4"],"published":"2026-08-30T05:03:03Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opiumoee","id":"MAL-2025-69724","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"opnqqqqqq","id":"MAL-2026-22487","aliases":["GHSA-8crf-6pg9-jjmw"],"published":"2026-12-29T23:38:38Z","modified":"2026-12-30T04:57:20Z"}
+{"name":"opnqsqqq","id":"MAL-2026-22488","aliases":["GHSA-48r7-mch7-j93x"],"published":"2026-12-29T23:38:38Z","modified":"2026-12-30T04:57:20Z"}
+{"name":"opnqxxxxq","id":"MAL-2026-22489","aliases":["GHSA-j547-gv39-c4mj"],"published":"2026-12-29T23:38:38Z","modified":"2026-12-30T04:57:20Z"}
+{"name":"opnxxxxxxxxxxxxxxx","id":"MAL-2026-22490","aliases":["GHSA-cxvr-fxgx-p8x4"],"published":"2026-12-29T23:38:38Z","modified":"2026-12-30T04:57:20Z"}
 {"name":"oppo_web_app","id":"MAL-2022-5106","aliases":["GHSA-v23m-r9vx-3x9g"],"published":"2022-06-20T20:23:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opportunity-pain-bat","id":"MAL-2025-45469","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"opposite-beige-ptarmigan","id":"MAL-2025-138913","published":"2025-11-12T03:04:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -198672,14 +198681,3 @@
 {"name":"tremendous-coffee-mollusk","id":"MAL-2025-71181","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tremendous-harlequin-krill","id":"MAL-2025-71182","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tremendous-jade-albatross","id":"MAL-2025-71183","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous-plum-peacock","id":"MAL-2025-71184","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous-scarlet-goldfish","id":"MAL-2025-71185","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous-tan-koi","id":"MAL-2025-71186","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_badger_0xrequest","id":"MAL-2025-109816","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_beaver-silentdev","id":"MAL-2025-109817","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_bovid_z3n","id":"MAL-2025-130675","published":"2025-11-11T20:46:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_buzzard-appteadev","id":"MAL-2025-109818","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_caribou_z3n","id":"MAL-2025-109819","published":"2025-11-11T07:31:13Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_cattle_z3n","id":"MAL-2025-58997","published":"2025-11-10T17:21:43Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_chickadee_z3n","id":"MAL-2025-117533","published":"2025-11-11T15:19:32Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous_gorilla_z3n","id":"MAL-2025-81751","published":"2025-11-11T03:48:15Z","modified":"2026-10-02T05:38:49Z"}
