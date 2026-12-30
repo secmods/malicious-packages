@@ -1,3 +1,8 @@
+{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"ishanx-helper","id":"MAL-2026-22513","versions":["1.0.0","1.0.1","1.0.2","1.0.3"],"published":"2026-12-30T19:42:03Z"}
+{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"metamask-mcp","id":"MAL-2026-22514","versions":["0.1.0","0.1.1"],"published":"2026-12-30T19:41:42Z"}
+{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"okx-mcp","id":"MAL-2026-22515","versions":["0.1.0"],"published":"2026-12-30T19:41:56Z"}
+{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"phantom-mcp","id":"MAL-2026-22516","versions":["0.1.0"],"published":"2026-12-30T19:41:33Z"}
+{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"rabby-mcp","id":"MAL-2026-22517","versions":["0.1.0"],"published":"2026-12-30T19:41:26Z"}
 {"op":"upsert","modified":"2026-12-30T12:29:01Z","name":"fastfetch","id":"MAL-2026-22500","versions":["0.1.3","0.1.8"],"published":"2026-12-30T07:19:52Z"}
 {"op":"upsert","modified":"2026-12-30T12:29:01Z","name":"neofetch","id":"MAL-2026-22501","versions":["0.1.8"],"published":"2026-12-30T11:39:47Z"}
 {"op":"upsert","modified":"2026-12-30T12:29:01Z","name":"recursive-common","id":"MAL-2026-22493","versions":["99.0.0"],"published":"2026-12-30T04:55:12Z"}
