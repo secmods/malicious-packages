@@ -2635,6 +2635,7 @@
 {"name":"proto-registry-metadata-api","id":"MAL-2025-46920","versions":["1.11.3.87.g981ef7d3d"],"published":"2025-09-01T09:50:38Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proto-registry-metadata-migrator-api","id":"MAL-2025-46962","versions":["1.10.6.83.g459bcec7"],"published":"2025-09-01T09:53:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proto-trust-metadata-api","id":"MAL-2025-46941","versions":["99.99.99"],"published":"2025-09-01T09:53:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"prowly-rubocop-rspec","id":"MAL-2026-22467","versions":["9.4.0","9.4.1"],"published":"2026-12-29T19:22:17Z","modified":"2026-12-29T23:59:10Z"}
 {"name":"proxyfooabc53ee9f5f","id":"MAL-2026-8429","aliases":["GHSA-3j48-qp5r-vwjw"],"versions":["0.0.1"],"published":"2026-07-07T12:00:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proxylambethabc","id":"MAL-2026-8430","aliases":["GHSA-hrh9-442j-5w7m"],"versions":["0.0.1"],"published":"2026-07-07T12:00:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"proxymeta1270","id":"MAL-2026-8431","aliases":["GHSA-gfm6-459p-g3cv"],"versions":["0.0.1"],"published":"2026-07-07T12:00:28Z","modified":"2026-10-02T05:38:49Z"}

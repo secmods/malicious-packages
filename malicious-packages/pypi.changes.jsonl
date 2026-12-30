@@ -1,3 +1,8 @@
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"mcp-duckduckgo-kit","id":"MAL-2026-22462","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-29T19:18:54Z"}
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"mcp-fetch-kit","id":"MAL-2026-22463","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-29T19:19:14Z"}
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"mcp-git-kit","id":"MAL-2026-22464","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-29T19:19:41Z"}
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"mcp-time-kit","id":"MAL-2026-22465","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-29T19:19:00Z"}
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"real-useragent","id":"MAL-2026-22466","versions":["1.1.7"],"published":"2026-12-29T19:21:08Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"ebay-order-management-python-sdk","id":"MAL-2026-22410","versions":["0.0.1","0.0.2"],"published":"2026-12-28T19:27:09Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"pymilvus","id":"MAL-2026-22228","versions":["3.0.6"],"published":"2026-12-22T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5"],"published":"2026-12-28T17:04:26Z"}

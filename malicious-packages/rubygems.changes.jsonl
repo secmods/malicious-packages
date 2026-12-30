@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"prowly-rubocop-rspec","id":"MAL-2026-22467","versions":["9.4.0","9.4.1"],"published":"2026-12-29T19:22:17Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"awsma_rails","id":"MAL-2026-22312","versions":["9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:35Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"chemtrails","id":"MAL-2026-22313","versions":["9.9.10","9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:59Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"newrelic_nsq_plugin","id":"MAL-2026-22314","versions":["9.9.11","9.9.12","9.9.9"],"published":"2026-12-24T10:23:48Z"}
