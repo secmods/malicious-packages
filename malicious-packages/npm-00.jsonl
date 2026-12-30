@@ -11799,6 +11799,7 @@
 {"name":"@stackgridline/layout-ui-utils","id":"MAL-2026-20861","aliases":["GHSA-hq2p-xgrc-q3v5"],"published":"2026-12-01T14:50:18Z","modified":"2026-12-02T05:07:27Z"}
 {"name":"@stackweave/www-ui-transition","id":"MAL-2026-20960","aliases":["GHSA-j2w2-252h-whqv"],"published":"2026-12-02T11:56:03Z","modified":"2026-12-03T05:47:12Z"}
 {"name":"@stageflight-testbed/a","id":"MAL-2026-13365","versions":["0.1.7"],"published":"2026-08-05T18:15:58Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@stainn/baileys","id":"MAL-2026-22497","versions":["0.1.0"],"published":"2026-12-30T05:55:01Z","modified":"2026-12-30T12:29:01Z"}
 {"name":"@staked/fetlife-assets","id":"MAL-2022-611","aliases":["GHSA-729x-39f6-7j5g"],"published":"2022-06-20T18:20:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@stamus/common","id":"MAL-2026-21720","aliases":["GHSA-c6v6-rwwv-w5fx"],"published":"2026-12-08T20:53:40Z","modified":"2026-12-08T22:43:19Z"}
 {"name":"@stamus/common_css","id":"MAL-2026-21721","aliases":["GHSA-95vm-8cq7-6hpw"],"published":"2026-12-08T20:53:40Z","modified":"2026-12-08T22:43:19Z"}
@@ -75614,6 +75615,7 @@
 {"name":"fca-zeus-tan","id":"MAL-2025-20317","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fca-zour","id":"MAL-2025-20318","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fca-zour-qlam","id":"MAL-2025-20319","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"fca-zynx","id":"MAL-2026-22492","versions":["1.0.0","1.0.1"],"published":"2026-12-30T04:54:45Z","modified":"2026-12-30T12:29:01Z"}
 {"name":"fca-zyx","id":"MAL-2025-20320","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fca_ivan","id":"MAL-2023-434","aliases":["GHSA-mrv5-5j3v-mrhv"],"published":"2023-07-27T23:44:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"fca_kaizen","id":"MAL-2023-8135","aliases":["GHSA-m4f3-6h9v-h93w","SNYK-JS-FCAKAIZEN-5904258"],"published":"2023-09-18T04:41:40Z","modified":"2026-10-02T05:38:49Z"}
@@ -198679,5 +198681,3 @@
 {"name":"tremendous-aquamarine-takin","id":"MAL-2025-71180","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tremendous-chocolate-snake","id":"MAL-2025-139083","published":"2025-11-12T03:04:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tremendous-coffee-mollusk","id":"MAL-2025-71181","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous-harlequin-krill","id":"MAL-2025-71182","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tremendous-jade-albatross","id":"MAL-2025-71183","published":"2025-11-11T00:41:25Z","modified":"2026-10-02T05:38:49Z"}
