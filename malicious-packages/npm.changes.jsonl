@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2026-12-31T00:51:30Z","name":"dsh-codex-style-computer-use","id":"MAL-2026-22519","aliases":["GHSA-97h3-pwwp-vjwc"],"versions":["2.2.6"],"published":"2026-12-30T22:56:26Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"@lendtod/baileys","id":"MAL-2026-22454","aliases":["GHSA-c378-8ppx-f5f6"],"published":"2026-12-29T19:21:29Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"@roxylabss/baileys","id":"MAL-2026-21613","aliases":["GHSA-79m5-m7gw-r769"],"published":"2026-12-30T15:37:10Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"@semi-bot/semi-theme-vtest1798559758","id":"MAL-2026-22457","aliases":["GHSA-g6ww-wpw7-27c7"],"versions":["1.0.1"],"published":"2026-12-29T19:21:55Z"}
@@ -7,7 +8,6 @@
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"by-browser-detector","id":"MAL-2026-22506","aliases":["GHSA-wg7f-5gw3-98hr"],"published":"2026-12-30T18:43:07Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"by-idb","id":"MAL-2026-22507","aliases":["GHSA-x6p3-v86j-wrfc"],"published":"2026-12-30T18:43:08Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"by-sensors","id":"MAL-2026-22508","aliases":["GHSA-j5rx-m2wr-w8gc"],"published":"2026-12-30T18:43:08Z"}
-{"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"dsh-codex-style-computer-use","aliases":["GHSA-97h3-pwwp-vjwc"],"versions":["2.2.6"],"published":"2026-12-30T22:56:26Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"fcw-dashboard-components","id":"MAL-2025-3398","aliases":["GHSA-xfm8-p7h9-4455"],"published":"2025-04-23T15:50:54Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"paasprint-sdk","id":"MAL-2026-22509","aliases":["GHSA-8244-9r4x-jr93"],"published":"2026-12-30T18:37:54Z"}
 {"op":"upsert","modified":"2026-12-30T23:20:59Z","name":"quiet-pine-helper","id":"MAL-2026-22504","aliases":["GHSA-r7q4-f7pp-jgwp"],"published":"2026-12-30T12:59:40Z"}

@@ -5419,6 +5419,7 @@
 {"name":"metadata-checker","id":"MAL-2026-762","versions":["1.2.0"],"published":"2026-02-05T14:30:34Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"metamask-api","id":"MAL-2026-2271","versions":["2.33.0"],"published":"2026-03-27T16:47:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"metamask-mcp","id":"MAL-2026-22514","versions":["0.1.0","0.1.1"],"published":"2026-12-30T19:41:42Z","modified":"2026-12-30T23:20:59Z"}
+{"name":"metamask-wallet-mcp","id":"MAL-2026-22520","versions":["0.2.0"],"published":"2026-12-30T23:18:55Z","modified":"2026-12-31T00:51:30Z"}
 {"name":"metemask-sdk","id":"MAL-2026-10197","versions":["1.2.0","1.2.1"],"published":"2026-07-12T11:23:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"methantiafkxd","id":"MAL-2024-5360","versions":["0.0.1","0.0.2","0.0.3","0.0.6"],"published":"2024-06-25T13:37:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"metoopro","id":"MAL-2026-3247","versions":["1.0.2"],"published":"2026-05-03T13:42:23Z","modified":"2026-10-02T05:38:49Z"}
@@ -5818,6 +5819,7 @@
 {"name":"okinalek","id":"MAL-2024-5434","versions":["0.0.0"],"published":"2024-06-25T13:37:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"okite","id":"MAL-2026-5283","versions":["0.0.7","0.0.8"],"published":"2026-06-06T06:13:57Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"okx-mcp","id":"MAL-2026-22515","versions":["0.1.0"],"published":"2026-12-30T19:41:56Z","modified":"2026-12-30T23:20:59Z"}
+{"name":"okx-wallet-mcp","id":"MAL-2026-22521","versions":["0.2.0"],"published":"2026-12-30T23:20:09Z","modified":"2026-12-31T00:51:30Z"}
 {"name":"olana","id":"MAL-2023-1917","published":"2023-02-09T19:00:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ollamaa","id":"MAL-2026-16134","versions":["0.4.2"],"published":"2026-09-11T20:59:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"olorama","id":"MAL-2023-1918","published":"2023-02-10T12:42:12Z","modified":"2026-10-02T05:38:49Z"}
@@ -6073,6 +6075,7 @@
 {"name":"pgmysql","id":"MAL-2025-2986","versions":["0.0.0.1"],"published":"2025-03-28T13:06:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"phabricator-client","id":"MAL-2026-11195","versions":["99.0.0","99.0.1","99.0.2","99.0.3","99.0.4"],"published":"2026-07-30T08:51:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"phantom-mcp","id":"MAL-2026-22516","versions":["0.1.0"],"published":"2026-12-30T19:41:33Z","modified":"2026-12-30T23:20:59Z"}
+{"name":"phantom-wallet-mcp","id":"MAL-2026-22522","versions":["0.2.0"],"published":"2026-12-30T23:18:12Z","modified":"2026-12-31T00:51:30Z"}
 {"name":"phantomdecoders","id":"MAL-2024-10103","versions":["1.6.1","1.6.2","1.6.3","1.6.4","1.6.5","1.6.7"],"published":"2024-10-16T14:45:18Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"phantomdecoderss","id":"MAL-2024-10104","aliases":["SNYK-PYTHON-PHANTOMDECODERSS-8145476"],"versions":["1.6.8","1.6.9"],"published":"2024-10-16T14:45:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"phasedibd","id":"MAL-2026-2533","versions":["0.0.1"],"published":"2026-04-10T15:27:24Z","modified":"2026-10-02T05:38:49Z"}
@@ -11911,6 +11914,7 @@
 {"name":"wacve-utils","id":"MAL-2026-11428","versions":["1.0.7"],"published":"2026-08-02T10:33:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wallet-rpc","id":"MAL-2025-4258","versions":["0.1.1"],"published":"2025-05-22T12:33:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wallet-scanner-pro","id":"MAL-2026-3392","versions":["1.0.0"],"published":"2026-05-08T09:03:23Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"wallet-tools-mcp","id":"MAL-2026-22523","versions":["0.2.0"],"published":"2026-12-30T23:19:20Z","modified":"2026-12-31T00:51:30Z"}
 {"name":"wallet-tracking","id":"MAL-2026-18443","versions":["1.0.3","1.0.4","1.0.5","1.0.6"],"published":"2025-11-16T16:22:41.638865Z","modified":"2026-11-04T10:04:28Z"}
 {"name":"wallet-utils","id":"MAL-2025-6615","versions":["0.1.0"],"published":"2025-07-01T15:51:26Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"wallet-utils-pro","id":"MAL-2026-3383","versions":["1.0.0","1.0.1"],"published":"2026-05-08T07:29:44Z","modified":"2026-10-02T05:38:49Z"}

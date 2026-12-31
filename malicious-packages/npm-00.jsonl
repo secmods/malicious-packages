@@ -63271,7 +63271,7 @@
 {"name":"dsgs-txcui-pix","id":"MAL-2025-174120","published":"2025-11-12T19:18:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dsh-blender-hud","id":"MAL-2026-21800","aliases":["GHSA-42qq-v8qw-r2xv"],"versions":["0.1.0","0.1.1"],"published":"2026-12-13T08:18:41Z","modified":"2026-12-13T16:46:31Z"}
 {"name":"dsh-blue-team-mode","id":"MAL-2026-20315","aliases":["GHSA-7r7x-px4j-w4jg"],"versions":["3.0.0-beta.17","3.0.0-beta.18","3.0.0-beta.19","3.0.0-beta.20","3.0.0-beta.21"],"published":"2026-11-20T20:44:24Z","modified":"2026-11-21T07:48:35Z"}
-{"name":"dsh-codex-style-computer-use","aliases":["GHSA-97h3-pwwp-vjwc"],"versions":["2.2.6"],"published":"2026-12-30T22:56:26Z","modified":"2026-12-30T23:20:59Z"}
+{"name":"dsh-codex-style-computer-use","id":"MAL-2026-22519","aliases":["GHSA-97h3-pwwp-vjwc"],"versions":["2.2.6"],"published":"2026-12-30T22:56:26Z","modified":"2026-12-31T00:51:30Z"}
 {"name":"dsh-completion-traffic-light","id":"MAL-2026-21733","aliases":["GHSA-8pwc-hr97-cxc4"],"versions":["1.0.5"],"published":"2026-12-09T01:36:24Z","modified":"2026-12-09T07:16:25Z"}
 {"name":"dsh-locator","id":"MAL-2026-20626","aliases":["GHSA-r6vw-9fq7-mwh5"],"versions":["0.21.1"],"published":"2026-11-26T00:10:31Z","modified":"2026-11-26T05:44:03Z"}
 {"name":"dsh-meeting-plugin","id":"MAL-2026-22231","aliases":["GHSA-c9x9-3w2v-42hv"],"versions":["0.9.0"],"published":"2026-12-22T13:27:44Z","modified":"2026-12-22T19:43:18Z"}
