@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2026-12-31T15:51:26Z","name":"ankitx-helper","id":"MAL-2026-22537","versions":["1.0.0","1.0.1"],"published":"2026-12-31T12:41:13Z"}
+{"op":"upsert","modified":"2026-12-31T15:51:26Z","name":"litespan","id":"MAL-2026-22538","versions":["2.4.7"],"published":"2026-12-31T12:57:26Z"}
 {"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"chain-wallet-mcp","id":"MAL-2026-22528","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:53:20Z"}
 {"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"coinbase-mcp","id":"MAL-2026-22529","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:56:18Z"}
 {"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"evm-mcp","id":"MAL-2026-22524","versions":["0.3.0"],"published":"2026-12-31T01:09:55Z"}

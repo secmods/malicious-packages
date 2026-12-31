@@ -238,6 +238,7 @@
 {"name":"animated-octo-spoon","id":"MAL-2026-10985","versions":["0.1.0","0.1.1"],"published":"2026-07-21T15:24:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"aniresolve","id":"MAL-2026-1543","versions":["0.0.1"],"published":"2026-03-18T06:20:16Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"anistream","id":"MAL-2026-1499","versions":["0.0.1","0.0.2","0.0.3","0.0.4"],"published":"2026-03-17T23:11:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"ankitx-helper","id":"MAL-2026-22537","versions":["1.0.0","1.0.1"],"published":"2026-12-31T12:41:13Z","modified":"2026-12-31T15:51:26Z"}
 {"name":"anku1-rce","id":"MAL-2025-6432","versions":["0.0.1"],"published":"2025-07-16T10:52:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"anku2-rce","id":"MAL-2025-6433","versions":["0.0.1","0.0.2"],"published":"2025-07-16T10:50:59Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"anontest123","id":"MAL-2026-1339","versions":["1.0.1"],"published":"2026-03-11T07:44:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -5120,6 +5121,7 @@
 {"name":"lindze","id":"MAL-2024-5329","aliases":["SNYK-PYTHON-LINDZE-5885046"],"versions":["0.1"],"published":"2024-06-25T13:36:58Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"linting","id":"MAL-2026-2177","versions":["99.0.0"],"published":"2026-03-25T05:07:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"litellm","id":"MAL-2026-2144","aliases":["PYSEC-2026-2"],"versions":["1.107.0","1.82.7","1.82.8"],"published":"2026-03-24T11:15:14Z","modified":"2026-10-21T23:52:32Z"}
+{"name":"litespan","id":"MAL-2026-22538","versions":["2.4.7"],"published":"2026-12-31T12:57:26Z","modified":"2026-12-31T15:51:26Z"}
 {"name":"littelbitx0","id":"MAL-2025-42","versions":["1.1.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"lium-4-96","id":"MAL-2026-54","versions":["0.0.3"],"published":"2026-01-05T17:34:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"lium-io-gztensor","id":"MAL-2026-55","versions":["0.0.3","0.0.5","4.96"],"published":"2026-01-05T17:36:06Z","modified":"2026-10-02T05:38:49Z"}
