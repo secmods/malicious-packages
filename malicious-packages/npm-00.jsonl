@@ -10987,7 +10987,7 @@
 {"name":"@roosterbank/shared-utils","id":"MAL-2025-9269","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@rootenterprise/rootrename","id":"MAL-2026-21757","versions":["1.0.4","1.0.9"],"published":"2026-12-10T19:45:30Z","modified":"2026-12-11T03:58:33Z"}
 {"name":"@rootenterprise/rootrework","id":"MAL-2026-21758","versions":["1.0.1"],"published":"2026-12-10T19:45:13Z","modified":"2026-12-11T03:58:33Z"}
-{"name":"@rosyn/whats","id":"MAL-2026-22481","versions":["0.1.10"],"published":"2026-12-29T23:22:29Z","modified":"2026-12-29T23:59:10Z"}
+{"name":"@rosyn/whats","id":"MAL-2026-22481","versions":["0.1.10","0.1.12"],"published":"2026-12-29T23:22:29Z","modified":"2026-12-31T21:38:05Z"}
 {"name":"@rothaus/falcologgerinternalstate","id":"MAL-2026-1303","aliases":["GHSA-3hwm-q5v7-wc64"],"published":"2026-03-10T01:04:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@row-components/pricing-embedded-sui","id":"MAL-2026-526","aliases":["GHSA-22mf-gpfv-j3x3"],"published":"2026-01-27T08:01:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@roxylabss/baileys","id":"MAL-2026-21613","aliases":["GHSA-79m5-m7gw-r769"],"published":"2026-12-30T15:37:10Z","modified":"2026-12-30T23:20:59Z"}
