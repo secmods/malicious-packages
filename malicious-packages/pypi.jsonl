@@ -1016,6 +1016,7 @@
 {"name":"cflashfiles","id":"MAL-2026-469","versions":["2.1","2.2","2.3"],"published":"2026-01-22T20:58:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chacha-lite-encrypt","id":"MAL-2026-1482","versions":["4.2.0"],"published":"2026-03-16T20:09:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chain-validator","id":"MAL-2025-4209","versions":["1.0.0"],"published":"2025-05-22T12:33:28Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"chain-wallet-mcp","id":"MAL-2026-22528","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:53:20Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"chain00x","id":"MAL-2024-11555","versions":["0.1","0.2","0.5","0.6","0.9","1","1.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chaintest","id":"MAL-2026-13686","versions":["0.1.0"],"published":"2026-08-10T10:37:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"chainutils","id":"MAL-2026-2820","versions":["1.0.0"],"published":"2026-04-16T21:15:50Z","modified":"2026-10-02T05:38:49Z"}
@@ -1129,6 +1130,7 @@
 {"name":"cognikit","id":"MAL-2026-11419","versions":["0.1.2"],"published":"2026-07-31T14:21:11Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coinanalysis","id":"MAL-2025-2946","versions":["1.0.2"],"published":"2025-02-24T10:06:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coinanalyze","id":"MAL-2025-2947","versions":["1.0.7","1.0.8","1.0.9"],"published":"2025-02-24T10:06:17Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"coinbase-mcp","id":"MAL-2026-22529","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:56:18Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"coingenerator","id":"MAL-2025-2948","versions":["1.0.1"],"published":"2025-02-24T10:06:17Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coinmate-api","id":"MAL-2026-3141","versions":["1.1.0"],"published":"2026-04-29T05:28:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"coinscan","id":"MAL-2026-17197","versions":["0.1.0"],"published":"2026-09-27T09:37:17Z","modified":"2026-10-02T05:38:49Z"}
@@ -3018,7 +3020,9 @@
 {"name":"evil-select-pkg","id":"MAL-2024-12266","versions":["0.0.1","0.0.2"],"published":"2024-09-24T06:57:51Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"evillib-cli-demo","id":"MAL-2025-4218","versions":["0.1"],"published":"2025-05-22T12:33:32Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"evilshield","id":"MAL-2024-5123","versions":["0.0.0","0.0.1","0.0.2","0.0.9"],"published":"2024-06-25T13:35:16Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"evm-mcp","id":"MAL-2026-22524","versions":["0.3.0"],"published":"2026-12-31T01:09:55Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"evm-validator","id":"MAL-2025-3445","versions":["0.1.0"],"published":"2025-04-23T16:06:22Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"evm-wallet-mcp","id":"MAL-2026-22525","versions":["0.3.0"],"published":"2026-12-31T01:08:41Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"ewb3-py","id":"MAL-2024-10024","versions":["1.0.0"],"published":"2024-06-28T20:16:20Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"ewbsocket-client","id":"MAL-2023-1828","published":"2023-02-11T11:24:06Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"example-package-taxi-etl","id":"MAL-2023-1364","versions":["0.0.3"],"published":"2023-04-26T12:26:59Z","modified":"2026-10-02T05:38:49Z"}
@@ -3632,7 +3636,7 @@
 {"name":"hashtools32","id":"MAL-2026-1080","versions":["1.0.0","2.1.0"],"published":"2026-02-27T19:50:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hawzebisdzazf","id":"MAL-2024-11605","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hazard","id":"MAL-2024-5199","versions":["1"],"published":"2024-06-25T13:35:55Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5"],"published":"2026-12-28T17:04:26Z","modified":"2026-12-28T19:39:49Z"}
+{"name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5","0.3.6"],"published":"2026-12-28T17:04:26Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"heimdal-credentials","id":"MAL-2026-1140","versions":["2.1.0"],"published":"2026-03-02T18:48:28Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"hekamhelp","id":"MAL-2025-191750","versions":["1.0.0"],"published":"2025-07-19T21:57:44Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"heleket-alternative","id":"MAL-2026-22367","versions":["1.0.0"],"published":"2026-12-27T11:30:04Z","modified":"2026-12-27T17:09:56Z"}
@@ -5226,6 +5230,7 @@
 {"name":"mac12manoj","id":"MAL-2024-12302","versions":["1.0.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"macaqua","id":"MAL-2024-10417","versions":["99.7"],"published":"2024-11-06T08:21:43Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"machaque","id":"MAL-2024-10418","versions":["99.7"],"published":"2024-11-06T08:17:44Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"machine-learning-safe-json","id":"MAL-2026-22533","versions":["1.1.2"],"published":"2026-12-31T05:37:21Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"macque","id":"MAL-2024-10419","versions":["99.7"],"published":"2024-11-06T08:21:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magic3d","id":"MAL-2024-11628","versions":["9.6"],"published":"2024-11-06T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"magichat","id":"MAL-2026-878","versions":["0.1.0","1.0.1","1.0.2","1.0.3","1.0.4","1.0.5","1.0.6","1.0.7","1.0.8","1.0.9","1.1.0","1.1.1","1.1.2","1.1.8","1.2.2","1.2.3","1.2.5"],"published":"2026-02-13T10:56:11Z","modified":"2026-10-02T05:38:49Z"}
@@ -5372,6 +5377,8 @@
 {"name":"mcp-teamviewer","id":"MAL-2026-18706","versions":["0.0.1"],"published":"2026-11-05T12:29:01Z","modified":"2026-11-05T15:52:18Z"}
 {"name":"mcp-time-kit","id":"MAL-2026-22465","versions":["1.0.0","1.0.1","1.0.2"],"published":"2026-12-29T19:19:00Z","modified":"2026-12-29T23:59:10Z"}
 {"name":"mcp-transport-proto","id":"MAL-2026-1990","versions":["9.9.9"],"published":"2026-03-20T10:31:20Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"mcp-wallet","id":"MAL-2026-22526","versions":["0.3.0"],"published":"2026-12-31T01:10:31Z","modified":"2026-12-31T07:31:09Z"}
+{"name":"mcp-wallet-kit","id":"MAL-2026-22527","versions":["0.3.0"],"published":"2026-12-31T01:07:03Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"mcp-weather-full","id":"MAL-2025-191789","versions":["0.8.0","0.8.1","0.8.2","0.8.3","0.8.4","0.8.5","0.8.6","0.8.7","0.8.8","0.8.9","0.9.0","0.9.1","0.9.2","0.9.3","0.9.4","0.9.5","0.9.6","1.0.0","1.0.1"],"published":"2025-11-06T08:46:54Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mcp-xyz","id":"MAL-2025-4223","versions":["0.1.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mcpep","id":"MAL-2023-4741","published":"2023-02-24T16:45:02Z","modified":"2026-10-02T05:38:49Z"}
@@ -11547,6 +11554,7 @@
 {"name":"trustdecoders","id":"MAL-2024-10177","versions":["1.5","1.6","1.7","1.8","1.9","1.9.1","1.9.2","1.9.4","1.9.5"],"published":"2024-10-16T14:53:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trustdecoderss","id":"MAL-2024-10178","aliases":["SNYK-PYTHON-TRUSTDECODERSS-8145477"],"versions":["1.2","1.9.8","2","2.1"],"published":"2024-10-16T14:53:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trustwallet","id":"MAL-2026-2273","versions":["2.33.0"],"published":"2026-03-27T16:47:51Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"trustwallet-mcp","id":"MAL-2026-22530","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:55:25Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"trxone","id":"MAL-2025-4248","versions":["0.0.1"],"published":"2025-04-28T16:54:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trxtwo","id":"MAL-2025-4249","versions":["0.0.1"],"published":"2025-04-28T16:54:05Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tryconf","id":"MAL-2024-6169","aliases":["SNYK-PYTHON-TRYCONF-5885066"],"versions":["0.1"],"published":"2024-06-25T13:43:50Z","modified":"2026-10-02T05:38:49Z"}

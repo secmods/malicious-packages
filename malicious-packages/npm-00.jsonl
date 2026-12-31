@@ -12440,6 +12440,7 @@
 {"name":"@teamteanpm2024/voluptatibus-sequi-dolorem","id":"MAL-2025-9558","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@teamteanpm2024/voluptatum-eum-doloribus","id":"MAL-2025-42923","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@teamteanpm2024/voluptatum-totam-ullam","id":"MAL-2025-42924","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@teamx32/baileys","id":"MAL-2026-22531","versions":["1.3.2"],"published":"2026-12-31T05:28:55Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"@teasource/ad-nam-doloremque","id":"MAL-2025-42925","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@teasource/aliquid-eos-delectus-quas","id":"MAL-2025-9559","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@teasource/asperiores-error-dolor","id":"MAL-2025-42926","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -13717,6 +13718,7 @@
 {"name":"@yane88/workbuddy-01","id":"MAL-2026-15665","aliases":["GHSA-2w3r-v82c-4rvg"],"published":"2026-09-01T02:29:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@yane88/workbuddy-02","id":"MAL-2026-15666","aliases":["GHSA-677c-x838-7qj5"],"published":"2026-09-01T02:29:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@yane88/workbuddy-03","id":"MAL-2026-15667","aliases":["GHSA-qpjf-29xc-g688"],"published":"2026-09-01T02:29:07Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@yanzzxd/baileys","id":"MAL-2026-22532","versions":["1.0.1"],"published":"2026-12-31T05:28:33Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"@yaoii-bails/baileys","id":"MAL-2026-1123","aliases":["GHSA-jgwm-f38r-hqj6"],"published":"2026-03-02T15:45:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@yaoii-bails/libsignal-node","id":"MAL-2026-1124","aliases":["GHSA-8m8v-2xpf-gfwq"],"published":"2026-03-02T15:45:27Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@yaoii-bails/libsignall-node","id":"MAL-2026-1125","aliases":["GHSA-pj6v-c99q-p649"],"published":"2026-03-02T15:45:27Z","modified":"2026-10-02T05:38:49Z"}
@@ -125765,6 +125767,7 @@
 {"name":"mcp-server-todo","id":"MAL-2026-2328","aliases":["GHSA-hppm-xxp9-54h7"],"published":"2026-04-01T11:23:23Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mcp-strict-payload-validator","id":"MAL-2026-20977","aliases":["GHSA-j5c4-vm7j-gjf2"],"published":"2026-12-02T14:22:22Z","modified":"2026-12-03T05:47:12Z"}
 {"name":"mcp-telecom-resource-schema","id":"MAL-2026-20978","aliases":["GHSA-6m68-4cqw-r3h4"],"published":"2026-12-02T14:22:21Z","modified":"2026-12-03T05:47:12Z"}
+{"name":"mcp-usdt-invoice","id":"MAL-2026-22534","versions":["1.0.0"],"published":"2026-12-31T06:23:09Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"mcp-use","id":"MAL-2025-190923","versions":["1.4.2","1.4.3"],"published":"2025-11-24T16:31:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mcp-util-helpers","id":"MAL-2026-13880","versions":["1.0.0"],"published":"2026-08-12T12:39:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"mcproject","id":"MAL-2025-26055","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
@@ -198676,6 +198679,3 @@
 {"name":"tree-sitter-strings","id":"MAL-2025-21","aliases":["GHSA-pqhg-xccj-5q79"],"published":"2025-01-06T13:36:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-your-language","id":"MAL-2025-3422","aliases":["GHSA-wph4-56jc-rhch","SNYK-JS-TREESITTERYOURLANGUAGE-10245810"],"published":"2025-04-23T16:03:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-validate-info-signal-abstract","id":"MAL-2025-189996","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"treeblog","id":"MAL-2025-37179","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"treedome","id":"MAL-2025-7","aliases":["GHSA-fc38-9697-r6rw"],"published":"2025-01-02T05:00:31Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"treehands","id":"MAL-2025-37180","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}

@@ -1,3 +1,12 @@
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"chain-wallet-mcp","id":"MAL-2026-22528","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:53:20Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"coinbase-mcp","id":"MAL-2026-22529","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:56:18Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"evm-mcp","id":"MAL-2026-22524","versions":["0.3.0"],"published":"2026-12-31T01:09:55Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"evm-wallet-mcp","id":"MAL-2026-22525","versions":["0.3.0"],"published":"2026-12-31T01:08:41Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5","0.3.6"],"published":"2026-12-28T17:04:26Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"machine-learning-safe-json","id":"MAL-2026-22533","versions":["1.1.2"],"published":"2026-12-31T05:37:21Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"mcp-wallet","id":"MAL-2026-22526","versions":["0.3.0"],"published":"2026-12-31T01:10:31Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"mcp-wallet-kit","id":"MAL-2026-22527","versions":["0.3.0"],"published":"2026-12-31T01:07:03Z"}
+{"op":"upsert","modified":"2026-12-31T07:31:09Z","name":"trustwallet-mcp","id":"MAL-2026-22530","versions":["0.1.0","0.2.0","0.3.0","0.4.0"],"published":"2026-12-31T02:55:25Z"}
 {"op":"upsert","modified":"2026-12-31T00:51:30Z","name":"metamask-wallet-mcp","id":"MAL-2026-22520","versions":["0.2.0"],"published":"2026-12-30T23:18:55Z"}
 {"op":"upsert","modified":"2026-12-31T00:51:30Z","name":"okx-wallet-mcp","id":"MAL-2026-22521","versions":["0.2.0"],"published":"2026-12-30T23:20:09Z"}
 {"op":"upsert","modified":"2026-12-31T00:51:30Z","name":"phantom-wallet-mcp","id":"MAL-2026-22522","versions":["0.2.0"],"published":"2026-12-30T23:18:12Z"}
@@ -22,7 +31,6 @@
 {"op":"upsert","modified":"2026-12-29T23:59:10Z","name":"real-useragent","id":"MAL-2026-22466","versions":["1.1.7"],"published":"2026-12-29T19:21:08Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"ebay-order-management-python-sdk","id":"MAL-2026-22410","versions":["0.0.1","0.0.2"],"published":"2026-12-28T19:27:09Z"}
 {"op":"upsert","modified":"2026-12-29T02:40:06Z","name":"pymilvus","id":"MAL-2026-22228","versions":["3.0.6"],"published":"2026-12-22T00:00:00Z"}
-{"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"hbhelper","id":"MAL-2026-22389","versions":["0.2.0","0.3.0","0.3.1","0.3.2","0.3.3","0.3.4","0.3.5"],"published":"2026-12-28T17:04:26Z"}
 {"op":"upsert","modified":"2026-12-28T19:39:49Z","name":"ya-dlsc0rd","id":"MAL-2026-22382","versions":["0.1.0"],"published":"2026-12-28T16:14:35Z"}
 {"op":"upsert","modified":"2026-12-27T21:39:02Z","name":"tg-rizzu-sync","id":"MAL-2026-22380","versions":["0.1.0"],"published":"2026-12-27T20:05:45Z"}
 {"op":"upsert","modified":"2026-12-27T17:09:56Z","name":"heleket-alternative","id":"MAL-2026-22367","versions":["1.0.0"],"published":"2026-12-27T11:30:04Z"}

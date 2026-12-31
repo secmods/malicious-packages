@@ -1,3 +1,6 @@
+{"name":"treeblog","id":"MAL-2025-37179","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"treedome","id":"MAL-2025-7","aliases":["GHSA-fc38-9697-r6rw"],"published":"2025-01-02T05:00:31Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"treehands","id":"MAL-2025-37180","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"treehouse-downloader","id":"MAL-2025-37181","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"treehouse-icons","id":"MAL-2025-37182","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"treeing-cur-content","id":"MAL-2022-6638","aliases":["GHSA-9558-pp6x-r6w8"],"published":"2022-07-26T09:49:14Z","modified":"2026-10-02T05:38:49Z"}
@@ -5975,6 +5978,7 @@
 {"name":"updated-gen-erator-producer-h-a-c-k-gen-erat-or-g8pi55","id":"MAL-2026-18568","aliases":["GHSA-pr94-qp59-m2wm"],"published":"2026-11-03T17:35:22Z","modified":"2026-11-03T22:07:25Z"}
 {"name":"updated-gen-erator-rainbow-six-mobile-h-a-c-k-gen-erat-or-1179lh","id":"MAL-2026-18569","aliases":["GHSA-hr7m-jr7f-x5cp"],"published":"2026-11-03T17:35:22Z","modified":"2026-11-03T22:07:25Z"}
 {"name":"updated-gen-erator-shadow-brides-h-a-c-k-gen-erat-or-wr1gf9","id":"MAL-2026-20935","aliases":["GHSA-2c7c-c486-3jg4"],"published":"2026-12-01T22:25:53Z","modified":"2026-12-02T05:07:27Z"}
+{"name":"updated-license-checker","id":"MAL-2026-22535","versions":["1.0.0"],"published":"2026-12-31T06:22:32Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"updated-object-diff","id":"MAL-2022-6802","aliases":["GHSA-mvm3-2gcw-6v29"],"published":"2022-06-20T20:16:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"updated-script-50-50-pick-a-door-script-rooms-check-vr6en2","id":"MAL-2024-9193","aliases":["GHSA-xr34-r83m-4pjr"],"published":"2024-10-09T07:04:41Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"updated-script-poop-with-friends-script-0rxgqp","id":"MAL-2024-9194","aliases":["GHSA-c8gh-3v5j-h3r9"],"published":"2024-10-09T07:04:42Z","modified":"2026-10-02T05:38:49Z"}
@@ -7032,6 +7036,7 @@
 {"name":"usbcan","id":"MAL-2025-37961","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"uscpi-one-adapter","id":"MAL-2022-6862","aliases":["GHSA-h8x2-h2hw-6fqc"],"published":"2022-06-20T20:12:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"usdc.js","id":"MAL-2024-11223","aliases":["GHSA-g378-7q3m-xhjh"],"published":"2024-12-07T06:03:28Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"usdt-invoice-no-kyc","id":"MAL-2026-22536","versions":["1.2.1"],"published":"2026-12-31T06:23:17Z","modified":"2026-12-31T07:31:09Z"}
 {"name":"use-feature-flags-plugin","id":"MAL-2026-2660","aliases":["GHSA-jccf-63c2-rpf3"],"published":"2026-04-14T11:47:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"use-form-builder-plugin","id":"MAL-2026-2529","aliases":["GHSA-pj48-5mp2-8r94"],"published":"2026-04-06T16:16:50Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"use-http-2","id":"MAL-2024-3804","versions":["1.0.0"],"published":"2024-06-25T13:18:34Z","modified":"2026-10-02T05:38:49Z"}
