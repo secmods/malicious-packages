@@ -1498,6 +1498,7 @@
 {"name":"cryptographymethods","id":"MAL-2025-2951","versions":["0.0.0.1"],"published":"2025-03-28T13:05:30Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptolibs","id":"MAL-2024-5004","aliases":["SNYK-PYTHON-CRYPTOLIBS-5932121"],"versions":["1.0.0","1.2.0"],"published":"2024-06-25T13:34:19Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptolock","id":"MAL-2026-5089","versions":["1.0.0","1.0.1"],"published":"2026-05-30T14:36:55Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"cryptonia","id":"MAL-2027-8","versions":["0.0.1"],"published":"2027-01-01T17:04:08.424634Z","modified":"2027-01-01T18:37:55Z"}
 {"name":"cryptoo","id":"MAL-2025-6489","versions":["2.8.2"],"published":"2025-07-09T14:20:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptoocmpare","id":"MAL-2023-1740","published":"2023-02-09T18:51:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptoocompare","id":"MAL-2023-1741","published":"2023-02-09T18:51:06Z","modified":"2026-10-02T05:38:49Z"}
@@ -11879,6 +11880,7 @@
 {"name":"vocabblend","id":"MAL-2026-18174","versions":["0.1.0"],"published":"2026-10-22T00:34:53Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"voicekit","id":"MAL-2026-18175","versions":["0.1.0"],"published":"2026-10-22T00:33:57Z","modified":"2026-10-22T02:11:22Z"}
 {"name":"voicemetterr","id":"MAL-2025-191921","versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4","1.0.5"],"published":"2025-11-21T19:23:01Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"voidx-helper","id":"MAL-2027-9","versions":["1.0.0"],"published":"2027-01-01T16:23:16Z","modified":"2027-01-01T18:37:55Z"}
 {"name":"voipms-service","id":"MAL-2025-191922","versions":["0.1"],"published":"2025-03-09T19:00:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"voltswannts","id":"MAL-2026-17920","versions":["0.1.0"],"published":"2026-10-17T17:04:54Z","modified":"2026-10-17T18:55:49Z"}
 {"name":"voto3","id":"MAL-2024-11746","versions":["0.1","0.2","0.2.0","0.3","0.3.0","0.7.0","0.9.0"],"published":"2024-07-26T16:53:30Z","modified":"2026-10-02T05:38:49Z"}

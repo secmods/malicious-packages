@@ -1,3 +1,5 @@
+{"op":"upsert","modified":"2027-01-01T18:37:55Z","name":"cryptonia","id":"MAL-2027-6","versions":["0.1.0"],"published":"2027-01-01T17:07:39Z"}
+{"op":"upsert","modified":"2027-01-01T18:37:55Z","name":"kryptonia","id":"MAL-2027-7","versions":["0.1.0"],"published":"2027-01-01T17:07:09Z"}
 {"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"@kestiro/cli-linux-arm64","id":"MAL-2027-4","aliases":["GHSA-h7f5-hmcx-h4rr"],"versions":["0.1.1"],"published":"2027-01-01T04:04:01Z"}
 {"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"chatly-sdk","id":"MAL-2027-5","aliases":["GHSA-2jcw-6jv3-39qf"],"versions":["3.1.0"],"published":"2027-01-01T04:26:45Z"}
 {"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"ssrce-pkgpub-probe-cec9d9","id":"MAL-2027-1","versions":["1.1.15"],"published":"2027-01-01T03:03:25Z"}

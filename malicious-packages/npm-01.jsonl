@@ -1,3 +1,4 @@
+{"name":"tree-sitter-r","id":"MAL-2024-12100","aliases":["GHSA-hhhw-6fm7-r8ff"],"published":"2024-12-23T08:36:48Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-sqlite","id":"MAL-2025-1234","aliases":["GHSA-rfm2-v2p9-mvrh","SNYK-JS-TREESITTERSQLITE-10170802"],"published":"2025-02-03T17:25:15Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-strings","id":"MAL-2025-21","aliases":["GHSA-pqhg-xccj-5q79"],"published":"2025-01-06T13:36:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-your-language","id":"MAL-2025-3422","aliases":["GHSA-wph4-56jc-rhch","SNYK-JS-TREESITTERYOURLANGUAGE-10245810"],"published":"2025-04-23T16:03:46Z","modified":"2026-10-02T05:38:49Z"}

@@ -52732,6 +52732,7 @@
 {"name":"cryptolib-js","id":"MAL-2022-2257","aliases":["GHSA-xfvg-7rg8-xvvf"],"published":"2022-06-20T20:24:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptomkt-adapter","id":"MAL-2022-2258","aliases":["GHSA-hpqj-j324-jwgc"],"published":"2022-06-20T20:11:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptomus-aurora-kit","id":"MAL-2025-2347","aliases":["GHSA-36qj-m59j-7wcr"],"published":"2025-03-14T16:11:03Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"cryptonia","id":"MAL-2027-6","versions":["0.1.0"],"published":"2027-01-01T17:07:39Z","modified":"2027-01-01T18:37:55Z"}
 {"name":"cryptonote-util","id":"MAL-2025-47884","aliases":["GHSA-jxrv-9rqc-qjgf"],"published":"2025-10-02T14:28:00Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptopapi","id":"MAL-2026-1945","aliases":["GHSA-3qf9-476p-8j7f"],"published":"2026-03-20T04:47:49Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"cryptopay-button","id":"MAL-2025-4170","aliases":["GHSA-qrw3-xrg5-5rq2","SNYK-JS-CRYPTOPAYBUTTON-10223406"],"published":"2025-05-22T05:35:48Z","modified":"2026-10-02T05:38:49Z"}
@@ -110808,6 +110809,7 @@
 {"name":"krsduh-devapptea","id":"MAL-2025-104898","published":"2025-11-11T07:44:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kruit","id":"MAL-2022-4227","aliases":["GHSA-99mh-x2jv-9924"],"published":"2022-06-08T09:01:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"krypton_toolkit_4_3_2_cracked_best__1ll6","id":"MAL-2026-21334","aliases":["GHSA-2c9h-7m69-v7h7"],"published":"2026-12-07T17:37:49Z","modified":"2026-12-08T00:07:29Z"}
+{"name":"kryptonia","id":"MAL-2027-7","versions":["0.1.0"],"published":"2027-01-01T17:07:09Z","modified":"2027-01-01T18:37:55Z"}
 {"name":"kryptonite_5c0w5_iu9lc_jade","id":"MAL-2025-24782","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kryptonite_hwt6p_qwc2v_fern","id":"MAL-2025-44903","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"kryptonite_kpbw1_peo9r_crown","id":"MAL-2025-44904","published":"2025-09-05T17:10:25Z","modified":"2026-10-02T05:38:49Z"}
@@ -198677,4 +198679,3 @@
 {"name":"tree-sitter-forth","id":"MAL-2026-6297","versions":["9999.99.99"],"published":"2026-06-23T14:10:12Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-hcl","id":"MAL-2025-622","aliases":["GHSA-jhrc-75rv-6g23","SNYK-JS-TREESITTERHCL-10006688"],"published":"2025-01-30T16:35:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-pkl","id":"MAL-2025-253","aliases":["GHSA-9q26-q9wf-56g3","SNYK-JS-TREESITTERPKL-8648366"],"published":"2025-01-20T07:26:42Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-sitter-r","id":"MAL-2024-12100","aliases":["GHSA-hhhw-6fm7-r8ff"],"published":"2024-12-23T08:36:48Z","modified":"2026-10-02T05:38:49Z"}
