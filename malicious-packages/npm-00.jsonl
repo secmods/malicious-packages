@@ -3511,7 +3511,7 @@
 {"name":"@cygnus-dao/core","id":"MAL-2026-19982","aliases":["GHSA-xvg5-r28q-w3wm"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@cygnus-finance/sdk","id":"MAL-2026-19983","aliases":["GHSA-c644-r8pf-rm6g"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
 {"name":"@cygnusfi/sdk","id":"MAL-2026-19984","aliases":["GHSA-4457-ccp3-7jpx"],"published":"2026-11-16T18:14:23Z","modified":"2026-11-16T20:42:45Z"}
-{"name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z","modified":"2026-12-24T17:59:55Z"}
+{"name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.11","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z","modified":"2027-01-01T02:17:41Z"}
 {"name":"@d0ug_dc_1/fulfillment-cuprum-auth-widget","id":"MAL-2026-21177","versions":["0.0.1"],"published":"2026-12-04T04:23:12Z","modified":"2026-12-07T10:39:21Z"}
 {"name":"@dadaai/common","id":"MAL-2026-21659","aliases":["GHSA-f6r4-pq37-9p6g"],"published":"2026-12-08T20:53:29Z","modified":"2026-12-08T22:43:19Z"}
 {"name":"@daffaadev/baileys","id":"MAL-2026-18813","versions":["1.0.1"],"published":"2026-10-27T00:00:00Z","modified":"2026-11-10T00:56:01Z"}

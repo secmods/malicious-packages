@@ -1,3 +1,4 @@
+{"op":"upsert","modified":"2027-01-01T02:17:41Z","name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.11","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z"}
 {"op":"upsert","modified":"2026-12-31T21:38:05Z","name":"@rosyn/whats","id":"MAL-2026-22481","versions":["0.1.10","0.1.12"],"published":"2026-12-29T23:22:29Z"}
 {"op":"upsert","modified":"2026-12-31T15:51:26Z","name":"@pasqua-dev/baileys","id":"MAL-2026-22456","versions":["2.1.1","2.1.3"],"published":"2026-12-29T19:22:02Z"}
 {"op":"upsert","modified":"2026-12-31T15:51:26Z","name":"@tfnb666/taffy-ver","id":"MAL-2026-22353","aliases":["GHSA-m72c-vwr4-86vf"],"versions":["1.0.39","1.0.43","1.0.50","1.0.55"],"published":"2026-12-25T06:46:35Z"}
@@ -181,7 +182,6 @@
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"mtsso-client-credentials","id":"MAL-2026-22338","versions":["10.1.0"],"published":"2026-12-24T20:12:58Z"}
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"mtsso-moa-feature-probe","id":"MAL-2026-22339","versions":["10.1.0"],"published":"2026-12-24T20:12:38Z"}
 {"op":"upsert","modified":"2026-12-24T22:31:52Z","name":"sophia-ctf-probe-7f3c","id":"MAL-2026-22340","versions":["1.0.0"],"published":"2026-12-24T20:12:44Z"}
-{"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"@khafaxyz2010/baileys","id":"MAL-2026-22334","aliases":["GHSA-h5mm-c65m-7jjg"],"published":"2026-12-24T16:48:12Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"dsh-whaley","id":"MAL-2026-22333","aliases":["GHSA-xq7x-pqmx-c786"],"versions":["0.6.0","0.6.1"],"published":"2026-12-24T16:10:41Z"}
 {"op":"upsert","modified":"2026-12-24T17:59:55Z","name":"mtsso-identity-skills-official","id":"MAL-2026-22326","versions":["10.1.0"],"published":"2026-12-24T14:23:30Z"}
