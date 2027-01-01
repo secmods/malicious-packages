@@ -1,3 +1,7 @@
+{"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"@kestiro/cli-linux-arm64","id":"MAL-2027-4","aliases":["GHSA-h7f5-hmcx-h4rr"],"versions":["0.1.1"],"published":"2027-01-01T04:04:01Z"}
+{"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"chatly-sdk","id":"MAL-2027-5","aliases":["GHSA-2jcw-6jv3-39qf"],"versions":["3.1.0"],"published":"2027-01-01T04:26:45Z"}
+{"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"ssrce-pkgpub-probe-cec9d9","id":"MAL-2027-1","versions":["1.1.15"],"published":"2027-01-01T03:03:25Z"}
+{"op":"upsert","modified":"2027-01-01T10:25:26Z","name":"vite-plugin-asset-stamp","id":"MAL-2027-2","versions":["1.0.0","1.0.1"],"published":"2027-01-01T02:57:46Z"}
 {"op":"upsert","modified":"2027-01-01T02:17:41Z","name":"@cynb666/taffy-ver","id":"MAL-2026-22214","aliases":["GHSA-8p3v-m52w-32qj"],"versions":["1.0.10","1.0.11","1.0.20","1.0.8","1.0.9"],"published":"2026-12-22T02:37:17Z"}
 {"op":"upsert","modified":"2026-12-31T21:38:05Z","name":"@rosyn/whats","id":"MAL-2026-22481","versions":["0.1.10","0.1.12"],"published":"2026-12-29T23:22:29Z"}
 {"op":"upsert","modified":"2026-12-31T15:51:26Z","name":"@pasqua-dev/baileys","id":"MAL-2026-22456","versions":["2.1.1","2.1.3"],"published":"2026-12-29T19:22:02Z"}

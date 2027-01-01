@@ -1,3 +1,6 @@
+{"name":"tree-sitter-sqlite","id":"MAL-2025-1234","aliases":["GHSA-rfm2-v2p9-mvrh","SNYK-JS-TREESITTERSQLITE-10170802"],"published":"2025-02-03T17:25:15Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-sitter-strings","id":"MAL-2025-21","aliases":["GHSA-pqhg-xccj-5q79"],"published":"2025-01-06T13:36:13Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-sitter-your-language","id":"MAL-2025-3422","aliases":["GHSA-wph4-56jc-rhch","SNYK-JS-TREESITTERYOURLANGUAGE-10245810"],"published":"2025-04-23T16:03:46Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-validate-info-signal-abstract","id":"MAL-2025-189996","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"treeblog","id":"MAL-2025-37179","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"treedome","id":"MAL-2025-7","aliases":["GHSA-fc38-9697-r6rw"],"published":"2025-01-02T05:00:31Z","modified":"2026-10-02T05:38:49Z"}
@@ -11918,6 +11921,7 @@
 {"name":"vite-next-loggers","id":"MAL-2025-48269","aliases":["GHSA-9jr2-f8vx-r54j"],"published":"2025-10-09T23:53:52Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vite-parse","id":"MAL-2025-38510","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vite-paypal","id":"MAL-2025-717","aliases":["GHSA-mj5w-p5w9-4433","SNYK-JS-VITEPAYPAL-8685261"],"published":"2025-01-31T03:01:05Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"vite-plugin-asset-stamp","id":"MAL-2027-2","versions":["1.0.0","1.0.1"],"published":"2027-01-01T02:57:46Z","modified":"2027-01-01T10:25:26Z"}
 {"name":"vite-plugin-bar-plus","id":"MAL-2026-20289","aliases":["GHSA-vmmc-x74g-99g3"],"published":"2026-11-20T03:47:27Z","modified":"2026-12-03T05:47:12Z"}
 {"name":"vite-plugin-bug-tracker","id":"MAL-2026-14479","versions":["1.0.0","1.1.0"],"published":"2026-08-25T08:10:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"vite-plugin-chunk","id":"MAL-2025-47837","aliases":["GHSA-pcm6-376f-m9g4"],"published":"2025-09-29T05:32:02Z","modified":"2026-10-02T05:38:49Z"}
