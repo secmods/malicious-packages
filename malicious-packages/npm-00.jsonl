@@ -5510,6 +5510,8 @@
 {"name":"@goriv/eux","id":"MAL-2026-21056","aliases":["GHSA-54p3-wmgf-5v8r","SNYK-JS-GORIVEUX-23628850"],"published":"2026-12-03T18:17:33Z","modified":"2026-12-18T15:58:32Z"}
 {"name":"@gpbw-fcop-ui-packages/theme","id":"MAL-2026-7071","aliases":["GHSA-58hw-p2r5-7crv"],"versions":["10.0.9"],"published":"2026-07-07T12:23:37Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@gpsu/common","id":"MAL-2022-293","aliases":["GHSA-wp4p-mxx3-w9q3"],"published":"2022-05-31T13:08:18Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@gpzhang2001/sharpkit-tools-darwin-arm64","id":"MAL-2027-10","aliases":["GHSA-pjvj-x52f-32rw"],"versions":["0.4.0"],"published":"2027-01-01T19:46:51Z","modified":"2027-01-02T00:21:26Z"}
+{"name":"@gpzhang2001/sharpkit-tools-win32-x64","id":"MAL-2027-11","aliases":["GHSA-mf6g-8rv3-cwp4"],"versions":["0.4.0"],"published":"2027-01-01T19:46:51Z","modified":"2027-01-02T00:21:26Z"}
 {"name":"@gqb333/baileys","id":"MAL-2026-18781","aliases":["GHSA-h5vw-cqfg-mwhp"],"published":"2026-11-09T14:50:23Z","modified":"2026-11-09T17:54:30Z"}
 {"name":"@gqb333/based","id":"MAL-2026-18782","aliases":["GHSA-f562-w3mr-phwc"],"published":"2026-11-09T14:50:23Z","modified":"2026-11-09T17:54:30Z"}
 {"name":"@gr-common/async","id":"MAL-2025-191559","versions":["1.0.0","99.0.0"],"published":"2025-12-01T12:57:01Z","modified":"2026-10-02T05:38:49Z"}
@@ -198677,5 +198679,3 @@
 {"name":"tree-sitter-dockerfile","id":"MAL-2024-12112","aliases":["GHSA-qh4w-63qg-r4x5"],"published":"2024-12-23T17:58:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-erlang","id":"MAL-2025-2604","aliases":["GHSA-rphw-c8qj-jv84"],"published":"2025-03-21T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-forth","id":"MAL-2026-6297","versions":["9999.99.99"],"published":"2026-06-23T14:10:12Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-sitter-hcl","id":"MAL-2025-622","aliases":["GHSA-jhrc-75rv-6g23","SNYK-JS-TREESITTERHCL-10006688"],"published":"2025-01-30T16:35:08Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-sitter-pkl","id":"MAL-2025-253","aliases":["GHSA-9q26-q9wf-56g3","SNYK-JS-TREESITTERPKL-8648366"],"published":"2025-01-20T07:26:42Z","modified":"2026-10-02T05:38:49Z"}
