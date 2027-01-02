@@ -1,3 +1,7 @@
+{"op":"upsert","modified":"2027-01-02T14:54:46Z","name":"@mantitup/repro-win32-x64","id":"MAL-2027-17","aliases":["GHSA-fjq5-g6qj-vprw"],"versions":["0.7.0"],"published":"2027-01-02T10:27:24Z"}
+{"op":"upsert","modified":"2027-01-02T14:54:46Z","name":"dentsuxyz","id":"MAL-2027-15","versions":["1.3.1","1.3.2","1.3.3"],"published":"2027-01-02T10:26:23Z"}
+{"op":"upsert","modified":"2027-01-02T14:54:46Z","name":"jeobts","id":"MAL-2027-18","aliases":["GHSA-h7fr-6pxx-9gw4"],"versions":["0.0.7"],"published":"2027-01-02T11:33:35Z"}
+{"op":"upsert","modified":"2027-01-02T14:54:46Z","name":"pdf-fontmatrix-sample-7f3a","id":"MAL-2027-16","versions":["1.0.1","1.0.2"],"published":"2027-01-02T10:25:59Z"}
 {"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"@devtools-hub/fmt-lite","id":"MAL-2027-13","versions":["1.4.0"],"published":"2027-01-02T05:08:59Z"}
 {"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"amazon-payment-services","id":"MAL-2027-12","versions":["0.0.2"],"published":"2027-01-02T01:42:04Z"}
 {"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"dsh-meeting-plugin","id":"MAL-2026-22231","aliases":["GHSA-c9x9-3w2v-42hv"],"versions":["0.8.0","0.9.0"],"published":"2026-12-22T13:27:44Z"}

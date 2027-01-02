@@ -1,3 +1,8 @@
+{"name":"tree-function-kappa-decrypt-assert","id":"MAL-2025-189992","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-notify-fire-resolve-scale","id":"MAL-2025-189993","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-notify-report-decrypt-scale","id":"MAL-2025-189994","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-nu-throw-kappa-warn","id":"MAL-2025-37178","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"tree-psi-air-moon-air","id":"MAL-2025-189995","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-dockerfile","id":"MAL-2024-12112","aliases":["GHSA-qh4w-63qg-r4x5"],"published":"2024-12-23T17:58:08Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-erlang","id":"MAL-2025-2604","aliases":["GHSA-rphw-c8qj-jv84"],"published":"2025-03-21T18:46:10Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-sitter-forth","id":"MAL-2026-6297","versions":["9999.99.99"],"published":"2026-06-23T14:10:12Z","modified":"2026-10-02T05:38:49Z"}

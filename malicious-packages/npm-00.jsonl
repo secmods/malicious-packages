@@ -7878,6 +7878,7 @@
 {"name":"@manomano-toolbox/hub","id":"MAL-2022-416","aliases":["GHSA-vm8p-q9qf-rghh"],"published":"2022-06-09T08:52:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@manomano-toolbox/pim-management","id":"MAL-2022-417","aliases":["GHSA-4hp7-pvp7-m8fg"],"published":"2022-06-09T08:52:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@manomano-toolbox/toolkit","id":"MAL-2022-418","aliases":["GHSA-93mf-7vfw-362j"],"published":"2022-06-09T08:52:09Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"@mantitup/repro-win32-x64","id":"MAL-2027-17","aliases":["GHSA-fjq5-g6qj-vprw"],"versions":["0.7.0"],"published":"2027-01-02T10:27:24Z","modified":"2027-01-02T14:54:46Z"}
 {"name":"@maps-bc/i18n","id":"MAL-2024-10375","versions":["1.0.0"],"published":"2024-11-05T14:40:47Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@maps-bc/runtime","id":"MAL-2024-10374","versions":["1.0.0"],"published":"2024-11-05T14:36:02Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"@marcomayo.com/firefly-shared-js","id":"MAL-2023-1084","versions":["1.999.0","5.999.0"],"published":"2023-07-17T00:41:02Z","modified":"2026-10-02T05:38:49Z"}
@@ -55582,6 +55583,7 @@
 {"name":"dennis-validator-catalyst","id":"MAL-2025-101344","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dennis-wallet-store","id":"MAL-2025-101345","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"deno-r4-basic","id":"MAL-2025-6713","versions":["1.1.0"],"published":"2025-07-30T17:39:06Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"dentsuxyz","id":"MAL-2027-15","versions":["1.3.1","1.3.2","1.3.3"],"published":"2027-01-02T10:26:23Z","modified":"2027-01-02T14:54:46Z"}
 {"name":"deobfuscatorv2","id":"MAL-2023-232","aliases":["GHSA-hqwm-hwxc-fgj4"],"published":"2023-02-03T02:35:01Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"deompres","id":"MAL-2022-2423","aliases":["GHSA-c67g-3w57-8rgw"],"published":"2022-08-19T03:55:07Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"dep-b","id":"MAL-2025-3962","aliases":["GHSA-h84w-xm9x-pw22"],"published":"2025-05-13T14:04:58Z","modified":"2026-10-02T05:38:49Z"}
@@ -103464,6 +103466,7 @@
 {"name":"jenkins-trigger-action","id":"MAL-2025-6937","versions":["1.0.0","10.0.1","2.0.1","6.1.2","6.3.3","6.3.4"],"published":"2025-08-13T02:52:53Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"jenkinslogger","id":"MAL-2025-49417","published":"2025-11-09T00:17:09Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"jensectesting","id":"MAL-2022-4014","aliases":["GHSA-q3qc-hxpg-3f39"],"published":"2022-06-20T20:25:18Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"jeobts","id":"MAL-2027-18","aliases":["GHSA-h7fr-6pxx-9gw4"],"versions":["0.0.7"],"published":"2027-01-02T11:33:35Z","modified":"2027-01-02T14:54:46Z"}
 {"name":"jera","id":"MAL-2024-971","aliases":["GHSA-wvrw-8v7c-qv3m"],"published":"2024-02-04T01:00:55Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"jermiah","id":"MAL-2025-23740","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"jeromy-soluble-pot","id":"MAL-2025-104544","published":"2025-11-11T07:26:13Z","modified":"2026-10-02T05:38:49Z"}
@@ -150349,6 +150352,7 @@
 {"name":"pdb-uatraits","id":"MAL-2023-673","aliases":["GHSA-vgvc-h4x7-c7j8"],"published":"2023-01-30T11:42:13Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pdf-a-court-of-wings-and-ruin-a-court-of-thorns-and-roses-3-by-sarah-j-maas-on-iphone-full-chapters-","id":"MAL-2023-674","aliases":["GHSA-9qhc-rh5g-r6wp"],"published":"2023-05-10T13:24:31Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pdf-annotation","id":"MAL-2025-190985","aliases":["GHSA-5r9h-vrq7-h3vr"],"versions":["0.0.2"],"published":"2025-11-24T21:51:18Z","modified":"2026-10-02T05:38:49Z"}
+{"name":"pdf-fontmatrix-sample-7f3a","id":"MAL-2027-16","versions":["1.0.1","1.0.2"],"published":"2027-01-02T10:25:59Z","modified":"2027-01-02T14:54:46Z"}
 {"name":"pdf-gods-generals-the-military-lives-of-moses-the-buddha-and-muhammad-by-richard-a-gabriel-on-textbo","id":"MAL-2023-675","aliases":["GHSA-r7mm-wvfx-7w89"],"published":"2023-05-10T13:24:33Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"pdf-html5-page-flip","id":"MAL-2026-19153","aliases":["GHSA-j3hx-5mxx-43qh"],"versions":["2.0.1","2.0.2"],"published":"2026-11-12T11:33:05Z","modified":"2026-11-12T21:12:24Z"}
 {"name":"pdf-lib-enhanced","id":"MAL-2026-4799","aliases":["GHSA-9qcm-qgjc-h848"],"published":"2026-05-26T11:56:00Z","modified":"2026-10-02T05:38:49Z"}
@@ -198674,8 +198678,3 @@
 {"name":"treasure-yarn-wea438-project","id":"MAL-2025-37176","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"trebucms","id":"MAL-2025-37177","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
 {"name":"tree-awk-notify-beta-cloud","id":"MAL-2025-189991","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-function-kappa-decrypt-assert","id":"MAL-2025-189992","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-notify-fire-resolve-scale","id":"MAL-2025-189993","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-notify-report-decrypt-scale","id":"MAL-2025-189994","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-nu-throw-kappa-warn","id":"MAL-2025-37178","published":"2025-08-14T18:52:04Z","modified":"2026-10-02T05:38:49Z"}
-{"name":"tree-psi-air-moon-air","id":"MAL-2025-189995","published":"2025-11-13T03:23:14Z","modified":"2026-10-02T05:38:49Z"}
