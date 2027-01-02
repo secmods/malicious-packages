@@ -1,3 +1,8 @@
+{"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"@devtools-hub/fmt-lite","id":"MAL-2027-13","versions":["1.4.0"],"published":"2027-01-02T05:08:59Z"}
+{"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"amazon-payment-services","id":"MAL-2027-12","versions":["0.0.2"],"published":"2027-01-02T01:42:04Z"}
+{"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"dsh-meeting-plugin","id":"MAL-2026-22231","aliases":["GHSA-c9x9-3w2v-42hv"],"versions":["0.8.0","0.9.0"],"published":"2026-12-22T13:27:44Z"}
+{"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"fmt-lite","id":"MAL-2027-14","versions":["1.4.0"],"published":"2027-01-02T06:56:13Z"}
+{"op":"upsert","modified":"2027-01-02T07:19:22Z","name":"mayx-blog","id":"MAL-2026-20296","aliases":["GHSA-gmwr-j73c-6xw3"],"versions":["0.0.0-g0938411","0.0.0-gab12cbe","0.0.0-gc020e39","1.0.0"],"published":"2026-11-20T09:49:26Z"}
 {"op":"upsert","modified":"2027-01-02T00:21:26Z","name":"@gpzhang2001/sharpkit-tools-darwin-arm64","id":"MAL-2027-10","aliases":["GHSA-pjvj-x52f-32rw"],"versions":["0.4.0"],"published":"2027-01-01T19:46:51Z"}
 {"op":"upsert","modified":"2027-01-02T00:21:26Z","name":"@gpzhang2001/sharpkit-tools-win32-x64","id":"MAL-2027-11","aliases":["GHSA-mf6g-8rv3-cwp4"],"versions":["0.4.0"],"published":"2027-01-01T19:46:51Z"}
 {"op":"upsert","modified":"2027-01-01T18:37:55Z","name":"cryptonia","id":"MAL-2027-6","versions":["0.1.0"],"published":"2027-01-01T17:07:39Z"}
@@ -282,7 +287,6 @@
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"chrome-devtoosl-mcp","id":"MAL-2026-22259","aliases":["GHSA-g3vp-842p-q43j"],"published":"2026-12-22T18:21:12Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"chrome-dvtools-mcp","id":"MAL-2026-22260","aliases":["GHSA-rwjg-p9hw-fpm3"],"published":"2026-12-22T18:21:13Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"chrrome-devtools-mcp","id":"MAL-2026-22261","aliases":["GHSA-8c9h-f7f3-mmqf"],"published":"2026-12-22T18:21:13Z"}
-{"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"dsh-meeting-plugin","id":"MAL-2026-22231","aliases":["GHSA-c9x9-3w2v-42hv"],"versions":["0.9.0"],"published":"2026-12-22T13:27:44Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"hrome-devtools-mcp","id":"MAL-2026-22263","aliases":["GHSA-rxxh-6vjg-g4p5"],"published":"2026-12-22T18:21:13Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"mpc-handler","id":"MAL-2026-22264","aliases":["GHSA-37wm-g9fh-8gr2"],"published":"2026-12-22T18:21:12Z"}
 {"op":"upsert","modified":"2026-12-22T19:43:18Z","name":"mpc-remote","id":"MAL-2026-22265","aliases":["GHSA-66qc-42g5-rm2w"],"published":"2026-12-22T18:21:11Z"}
@@ -309,7 +313,6 @@
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"catafra-petal","id":"MAL-2026-22192","aliases":["GHSA-q8q2-rx2f-gjcx"],"published":"2026-12-21T16:33:22Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"cdloger","id":"MAL-2026-22199","aliases":["GHSA-jgqj-cqjg-27j4"],"published":"2026-12-21T17:37:16Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"dopplerlaziza","id":"MAL-2026-22212","versions":["1.0.0"],"published":"2026-12-21T21:37:35Z"}
-{"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"mayx-blog","id":"MAL-2026-20296","aliases":["GHSA-gmwr-j73c-6xw3"],"versions":["0.0.0-g0938411","0.0.0-gc020e39","1.0.0"],"published":"2026-11-20T09:49:26Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"plogme","id":"MAL-2026-16199","aliases":["GHSA-x74q-3hfh-q3hm"],"published":"2026-09-08T00:00:00Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"pro-tg","id":"MAL-2026-22200","aliases":["GHSA-4q5x-96jh-7v5c"],"published":"2026-12-21T17:37:16Z"}
 {"op":"upsert","modified":"2026-12-21T23:20:23Z","name":"public-js-1c","id":"MAL-2026-22193","aliases":["GHSA-m58r-7hmv-45w7"],"published":"2026-12-21T16:33:22Z"}

@@ -1,35 +1,35 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2027-01-02T00:21:26Z",
+  "generated_at": "2027-01-02T07:19:22Z",
   "upstream_repo": "https://github.com/ossf/malicious-packages.git",
-  "upstream_commit": "f12accdfa4ea11583a561b41ffa0cb97d4eb7ec4",
+  "upstream_commit": "0f8868f10010cd8230baade0dcd60d65e3539de9",
   "changes_since": "2026-10-02T05:38:49Z",
   "changes_window_days": 180,
   "shard_max_bytes": 26214400,
-  "total_records": 243805,
+  "total_records": 243808,
   "ecosystems": {
     "npm": {
       "files": [
         {
           "file": "npm-00.jsonl",
-          "sha256": "21e925a3535b154d9e99abb202cd6128a666b105e6e1b2c483d29926859a522e",
-          "bytes": 26214361,
+          "sha256": "dfe420a2408c2490ed1faada66f8b85c7118babfc0cfe1db26d75f79e0d0f80d",
+          "bytes": 26214344,
           "records": 198681
         },
         {
           "file": "npm-01.jsonl",
-          "sha256": "5fbe070315d886b23faec5daea480ed27dca658570dfaee231be51385e5621e3",
-          "bytes": 3592151,
-          "records": 27538
+          "sha256": "99f831c0cea601fbc067f8fc2b5cd97886c8a51252fde6b557fb8f30e79ce83f",
+          "bytes": 3592609,
+          "records": 27541
         }
       ],
-      "records": 226219,
-      "bytes": 29806512,
+      "records": 226222,
+      "bytes": 29806953,
       "changes_file": "npm.changes.jsonl",
-      "changes_sha256": "c44d75564995f33bf48559937fc5df05b65fd409df2c94d60c8165a5706ffaf3",
-      "changes_bytes": 1081751,
-      "changes_records": 5887,
-      "max_modified": "2027-01-02T00:21:26Z"
+      "changes_sha256": "75640552f9f27d21e0ccb037ff1ec315e41ef0c53f22e666421c836b60fd9dbb",
+      "changes_bytes": 1082234,
+      "changes_records": 5890,
+      "max_modified": "2027-01-02T07:19:22Z"
     },
     "pypi": {
       "files": [
